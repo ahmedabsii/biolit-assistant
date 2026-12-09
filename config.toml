@@ -1,0 +1,51 @@
+# BioLit configuration. No secrets here: the OpenRouter key lives in .env.
+
+[corpus]
+topic = "tissue engineering"
+# Europe PMC query: term in title/abstract, open access, CC BY licence, full text available, English.
+query = 'TITLE_ABS:"tissue engineering" AND OPEN_ACCESS:y AND LICENSE:"cc by" AND HAS_FT:y AND LANG:eng'
+# Most-cited first (appended to the query as `sort_cited:y`). Gives core papers instead of the newest ones.
+sort_cited = true
+target_papers = 500        # papers kept in the final corpus
+fetch_limit = 560          # metadata records fetched (extra covers failures and short papers)
+min_body_words = 1000      # papers with less body text are dropped
+# Publication types that are not research content.
+exclude_pub_types = ["editorial", "erratum", "correction", "retraction", "letter", "comment", "news", "corrigendum"]
+workers = 6                # parallel full-text downloads (each call takes 5-40 s server-side)
+
+[http]
+connect_timeout_s = 15
+read_timeout_s = 180      # cited-sorted searches can take >60 s
+retries = 3
+max_requests_per_s = 5     # Europe PMC allows 10/s; stay well below
+user_agent = "BioLit-student-project/0.1 (academic RAG prototype)"
+
+[index]
+embedding_model = "BAAI/bge-small-en-v1.5"
+query_prefix = "Represent this sentence for searching relevant passages: "
+collection = "biolit_r1"
+chunk_words = 300
+overlap_words = 50
+min_chunk_words = 15
+embed_batch_size = 64
+top_k = 5
+
+[llm]
+base_url = "https://openrouter.ai/api/v1"
+# Tried in order. Free models are removed without notice: check_sources.py reports if one disappears.
+# Gemma free is often rate-limited upstream (shared Google AI Studio pool), so other free models follow.
+# Note: NVIDIA free endpoints may use prompts for training; prompts contain only the question + CC BY passages
+# (personal medical questions never leave the machine).
+models = [
+  "google/gemma-4-31b-it:free",
+  "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "openrouter/free",
+]
+temperature = 0
+max_tokens = 2000         # headroom: some free models still reason before answering
+max_requests_per_min = 15
+max_retries_per_model = 2
+
+[guard]
+min_question_chars = 3
+max_question_chars = 500

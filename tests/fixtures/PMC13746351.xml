@@ -1,0 +1,574 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="feb470366" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">FEBS Open Bio</journal-id><journal-id journal-id-type="iso-abbrev">FEBS Open Bio</journal-id><journal-id journal-id-type="pmc-domain-id">2013</journal-id><journal-id journal-id-type="pmc-domain">febsopenbio</journal-id><journal-id journal-id-type="nlm-id">101580716</journal-id><journal-id journal-id-type="publisher-id">FEB4</journal-id><journal-title-group><journal-title>FEBS Open Bio</journal-title></journal-title-group><issn pub-type="epub">2211-5463</issn><?publisher_abbrev blackwell?><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13746351</article-id><article-id pub-id-type="pmcid-ver">PMC13746351.1</article-id><article-id pub-id-type="pmcaid">13746351</article-id><article-id pub-id-type="pmcaiid">13746351</article-id><article-id pub-id-type="pmid">43001660</article-id><article-id pub-id-type="doi">10.1002/2211-5463.70366</article-id><article-id pub-id-type="publisher-id">FEB470366</article-id><article-id pub-id-type="other">FEBSOPEN-26-0454.R1</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="article-subject-classification"><subject>3D Culture and Organoids</subject></subj-group><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Surface modification of <styled-content style="fixed-case" toggle="no">3D</styled-content>‐printed polycaprolactone scaffolds with silk fibroin for bone tissue engineering</article-title><alt-title alt-title-type="right-running-head">SF‐modified PCL scaffolds for bone repair</alt-title><alt-title alt-title-type="left-running-head">H. Koeini <italic toggle="no">et al.</italic>
+</alt-title></title-group><contrib-group><contrib id="feb470366-cr-0001" contrib-type="author"><name name-style="western"><surname>Koeini</surname><given-names initials="H">Hamed</given-names></name><xref rid="feb470366-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="feb470366-cr-0002" contrib-type="author" corresp="yes"><name name-style="western"><surname>Biazar</surname><given-names initials="E">Esmaeil</given-names></name><xref rid="feb470366-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>es.biazar@iau.ac.ir</email><email>kia_esm@yahoo.com</email></address></contrib><contrib id="feb470366-cr-0003" contrib-type="author"><name name-style="western"><surname>Zaeifi</surname><given-names initials="D">Davood</given-names></name><xref rid="feb470366-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="feb470366-cr-0004" contrib-type="author"><name name-style="western"><surname>Zeinali</surname><given-names initials="R">Reza</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1026-0327</contrib-id><xref rid="feb470366-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="feb470366-cr-0005" contrib-type="author"><name name-style="western"><surname>Heidari‐Keshel</surname><given-names initials="S">Saeed</given-names></name><xref rid="feb470366-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="feb470366-cr-0006" contrib-type="author"><name name-style="western"><surname>Hassanour</surname><given-names initials="A">Amimasoud</given-names></name><xref rid="feb470366-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="feb470366-cr-0007" contrib-type="author"><name name-style="western"><surname>Saheli</surname><given-names initials="H">Helia</given-names></name><xref rid="feb470366-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="feb470366-cr-0008" contrib-type="author"><name name-style="western"><surname>Mehrabi</surname><given-names initials="A">Arezou</given-names></name><xref rid="feb470366-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib></contrib-group><aff id="feb470366-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Biomaterials and Tissue Engineering Group, Department of Biomedical Engineering, To.C.</named-content>
+<institution>Islamic Azad University</institution>
+<city>Tonekabon</city>
+<country country="IR">Iran</country>
+</aff><aff id="feb470366-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medical Biotechnology and Nanotechnology, Faculty of Medicine</named-content>
+<institution>Mashhad University of Medical Sciences</institution>
+<city>Mashhad</city>
+<country country="IR">Iran</country>
+</aff><aff id="feb470366-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Group of Molecular and Industrial Biotechnology, Department of Chemical Engineering</named-content>
+<institution>Universität Politècnica de Catalunya</institution>
+<city>Terrassa</city>
+<country country="ES">Spain</country>
+</aff><aff id="feb470366-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Hematopoietic Stem Cell Research Center</named-content>
+<institution>Shahid Beheshti University of Medical Sciences</institution>
+<city>Tehran</city>
+<country country="IR">Iran</country>
+</aff><aff id="feb470366-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicine, To.C.</named-content>
+<institution>Islamic Azad University</institution>
+<city>Tonekabon</city>
+<country country="IR">Iran</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+E. Biazar, Tissue Engineering Group, Department of Biomedical Engineering, To.C., Islamic Azad University, Tonekabon, Iran<break/>
+E‐mail: <email>es.biazar@iau.ac.ir</email>; <email>kia_esm@yahoo.com</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>09</day><month>11</month><year>2026</year></pub-date><issue-id pub-id-type="pmc-issue-id">269456</issue-id><elocation-id>10.1002/2211-5463.70366</elocation-id><history>
+<date date-type="rev-recd"><day>28</day><month>10</month><year>2026</year></date>
+<date date-type="received"><day>01</day><month>10</month><year>2026</year></date>
+<date date-type="accepted"><day>02</day><month>11</month><year>2026</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>09</day><month>11</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>10</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-10 09:50:11.247"><day>10</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">FEBS Open Bio</italic> published by John Wiley &amp; Sons Ltd on behalf of Federation of European Biochemical Societies.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="FEB4-9999-0.pdf"><?pdf-name FEB4-9999-0.pdf?><?pdf-size 1364967?><?pdf-md5 0d0b7cc91fe11cb02616da1a8081563e?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:b4c3/13746351/0d0b7cc91fe1/FEB4-9999-0.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:FEB4-9999-0.pdf"/><abstract><p>One innovative design for tissue‐engineering scaffolds uses 3D printing technology. Here, we used polycaprolactone (PCL) filament as a biocompatible material to design a porous 3D scaffold for bone tissue engineering. After surface modification with silk fibroin, the samples were analyzed using various techniques, including structural characterization, morphological analysis, wettability assessment, cytotoxicity testing, and cell adhesion assays. Scanning electron microscope images showed that the samples were successfully fabricated and exhibited a well‐structured porous architecture. Structural analysis confirmed the presence of a silk fibroin coating on the surfaces of the PCL filaments. Contact angle measurements showed that the control PCL sample, with a contact angle of 73°, decreased to approximately 52° after surface modification with silk fibroin, indicating enhanced hydrophilicity of the scaffolds postmodification. The MTT assay results demonstrated that the modified samples exhibited no cytotoxicity, while electron microscopy images showed good cell adhesion. In general, the surface modification of 3D‐printed PCL scaffolds with silk fibroin represents a promising approach for developing suitable scaffolds for bone tissue engineering applications.</p></abstract><abstract abstract-type="graphical"><p>Coating 3D‐printed PCL scaffolds with silk fibroin can improve biocompatibility and bone cell adhesion.<boxed-text position="anchor" content-type="graphic" id="feb470366-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="FEB4-9999-0-g001.webp"><?image-name FEB4-9999-0-g001.webp?><?image-size 15348?><?image-md5 3a9700c922199e688c59d563723b4c0c?><?image-image-server-status NEVER_LOAD?><?image-original-height 322?><?image-original-width 331?><?image-scaled-height 322?><?image-scaled-width 331?><?image-cloudpmc-urn urn:cdn:blobs/b4c3/13746351/3a9700c92219/FEB4-9999-0-g001.webp?></graphic></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="feb470366-kwd-0001">3D printed scaffold</kwd><kwd id="feb470366-kwd-0002">bone tissue engineering</kwd><kwd id="feb470366-kwd-0003">polycaprolactone</kwd><kwd id="feb470366-kwd-0004">silk fibroin</kwd><kwd id="feb470366-kwd-0005">surface modification</kwd></kwd-group><counts><fig-count count="5"/><table-count count="0"/><page-count count="9"/><word-count count="4911"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>edited-state</meta-name><meta-value>corrected-proof</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.9 mode:remove_FC converted:09.11.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="feb470366-body-0001"><def-list list-content="abbreviations" id="feb470366-dl-0001"><title>Abbreviations</title><def-item><term id="feb470366-li-0001">3D</term><def id="feb470366-li-0002"><p>three‐dimensional</p></def></def-item><def-item><term id="feb470366-li-0003">ALP</term><def id="feb470366-li-0004"><p>alkaline phosphatase</p></def></def-item><def-item><term id="feb470366-li-0005">CAD</term><def id="feb470366-li-0006"><p>computer‐aided design</p></def></def-item><def-item><term id="feb470366-li-0007">CO<sub>2</sub>
+</term><def id="feb470366-li-0008"><p>carbon dioxide</p></def></def-item><def-item><term id="feb470366-li-0009">DMEM‐F12</term><def id="feb470366-li-0010"><p>Dulbecco's Modified Eagle Medium/Nutrient Mixture F‐12</p></def></def-item><def-item><term id="feb470366-li-0011">EDC</term><def id="feb470366-li-0012"><p>1‐ethyl‐3‐[3‐dimethylaminopropyl] carbodiimide</p></def></def-item><def-item><term id="feb470366-li-0013">FBS</term><def id="feb470366-li-0014"><p>fetal bovine serum</p></def></def-item><def-item><term id="feb470366-li-0015">FTIR</term><def id="feb470366-li-0016"><p>Fourier transform infrared (spectroscopy)</p></def></def-item><def-item><term id="feb470366-li-0017">kDa</term><def id="feb470366-li-0018"><p>kilodalton</p></def></def-item><def-item><term id="feb470366-li-0019">LiBr</term><def id="feb470366-li-0020"><p>lithium bromide</p></def></def-item><def-item><term id="feb470366-li-0021">MG63</term><def id="feb470366-li-0022"><p>human osteosarcoma‐derived osteoblast‐like cell line</p></def></def-item><def-item><term id="feb470366-li-0023">MTT</term><def id="feb470366-li-0024"><p>3‐(4,5‐dimethylthiazol‐2‐yl)‐2,5‐diphenyltetrazolium bromide (cell viability assay)</p></def></def-item><def-item><term id="feb470366-li-0025">Na<sub>2</sub>CO<sub>3</sub>
+</term><def id="feb470366-li-0026"><p>sodium carbonate</p></def></def-item><def-item><term id="feb470366-li-0027">NaOH</term><def id="feb470366-li-0028"><p>sodium hydroxide</p></def></def-item><def-item><term id="feb470366-li-0029">NHS</term><def id="feb470366-li-0030"><p>N‐hydroxysuccinimide</p></def></def-item><def-item><term id="feb470366-li-0031">PCL</term><def id="feb470366-li-0032"><p>polycaprolactone</p></def></def-item><def-item><term id="feb470366-li-0033">RUNX2</term><def id="feb470366-li-0034"><p>Runt‐related transcription factor 2</p></def></def-item><def-item><term id="feb470366-li-0035">SD</term><def id="feb470366-li-0036"><p>standard deviation</p></def></def-item><def-item><term id="feb470366-li-0037">SEM</term><def id="feb470366-li-0038"><p>scanning electron microscopy</p></def></def-item><def-item><term id="feb470366-li-0039">SF</term><def id="feb470366-li-0040"><p>silk fibroin</p></def></def-item></def-list><p>In recent years, 3D printing technology has gained significant traction across various sectors, including public interest, academic research, and industrial applications, marking a transformative shift in how products are designed and manufactured. This evolution has transitioned 3D printing from a mere prototyping and modeling tool into a robust manufacturing technique, remarkably poised to revolutionize the medical industry [<xref rid="feb470366-bib-0001" ref-type="bibr">1</xref>, <xref rid="feb470366-bib-0002" ref-type="bibr">2</xref>]. The increasing enthusiasm surrounding 3D printing is not merely a trend; it represents a fundamental change in manufacturing paradigms, especially in the biomedical field, where the technology is being harnessed for applications ranging from organ modeling to the production of customized medical devices [<xref rid="feb470366-bib-0003" ref-type="bibr">3</xref>, <xref rid="feb470366-bib-0004" ref-type="bibr">4</xref>].</p><p>One of the most compelling advantages of 3D printing in medical applications is its ability to produce complex and customized structures directly from digital designs. This capability is particularly beneficial for creating organ models and tissue‐engineering scaffolds with intricate, irregular architectures that are often challenging to fabricate using traditional manufacturing methods [<xref rid="feb470366-bib-0001" ref-type="bibr">1</xref>, <xref rid="feb470366-bib-0005" ref-type="bibr">5</xref>]. For example, producing bio‐models from imaging data enables accurate representations of organs, facilitating surgical planning and education [<xref rid="feb470366-bib-0006" ref-type="bibr">6</xref>]. Moreover, the rapid transition from design to production enabled by 3D printing paves the way for personalized medicine, in which treatments can be tailored to individual patients' anatomical and physiological characteristics [<xref rid="feb470366-bib-0004" ref-type="bibr">4</xref>]. The current applications of 3D printing in the biomedical field can be broadly categorized into three primary areas: bio‐modeling, biomedical devices, and laboratory biomedical platforms. The first area, bio‐modeling, involves creating large biological structures, such as organs, from imaging data. This process not only aids in surgical planning but also enhances the understanding of complex anatomical relationships [<xref rid="feb470366-bib-0001" ref-type="bibr">1</xref>, <xref rid="feb470366-bib-0006" ref-type="bibr">6</xref>]. For example, liver models have been utilized effectively for preoperative planning, allowing surgeons to visualize and strategize before actual procedures [<xref rid="feb470366-bib-0007" ref-type="bibr">7</xref>]. The accuracy of these models is crucial, as they can significantly impact surgical outcomes and patient safety. The second area encompasses biomedical devices for <italic toggle="yes">in vivo</italic> applications, including 3D‐printed tissue engineering scaffolds and prosthetics. These devices are engineered to temporarily or permanently replace damaged tissues or organs within a living organism [<xref rid="feb470366-bib-0001" ref-type="bibr">1</xref>, <xref rid="feb470366-bib-0008" ref-type="bibr">8</xref>]. Developing such scaffolds is particularly important in regenerative medicine, where the goal is to restore the function of damaged tissues by integrating biological materials and cells [<xref rid="feb470366-bib-0009" ref-type="bibr">9</xref>]. Recent advancements in materials science have led to the development of bio‐inks that support cell attachment and growth, thereby enhancing the functionality of 3D‐printed constructs [<xref rid="feb470366-bib-0001" ref-type="bibr">1</xref>, <xref rid="feb470366-bib-0010" ref-type="bibr">10</xref>]. The ability to customize these scaffolds to meet patients' specific needs further underscores the potential of 3D printing in personalized medicine. The third area features laboratory biomedical platforms, such as microfluidic systems, used for molecular diagnostics and functional cell assays [<xref rid="feb470366-bib-0011" ref-type="bibr">11</xref>]. These platforms leverage the precision of 3D printing to create complex fluidic networks that can manipulate small volumes of fluids, enabling high‐throughput screening and analysis [<xref rid="feb470366-bib-0012" ref-type="bibr">12</xref>]. The integration of living cells into these systems allows for more accurate modeling of biological processes, which is essential for drug development and disease modeling [<xref rid="feb470366-bib-0013" ref-type="bibr">13</xref>]. Despite the considerable advancements in biomedical 3D printing aimed at achieving desired 3D architectures, the role of 3D‐printed components is often confined to providing structural support, with their potential as functional biological substrates frequently overlooked [<xref rid="feb470366-bib-0004" ref-type="bibr">4</xref>].</p><p>The study aimed to evaluate the effectiveness of silk fibroin surface modification on 3D‐printed polycaprolactone (PCL) scaffolds, with a focus on enhancing their structural, morphological, and biological properties for tissue engineering applications. This objective includes designing the scaffolds, assessing their structural integrity and hydrophilicity, evaluating cytotoxicity, and analyzing cell adhesion. Ultimately, the study aimed to determine the suitability of these modified scaffolds for future tissue‐engineering applications.</p><sec sec-type="materials-and-methods" id="feb470366-sec-0002"><title>Materials and methods</title><p>This study used a method adapted from Biazar et al. [<xref rid="feb470366-bib-0014" ref-type="bibr">14</xref>] for the extraction of silk fibroin from <italic toggle="yes">Bombyx mori</italic> cocoons. Initially, silk was degummed in a sodium carbonate (Na<sub>2</sub>CO<sub>3</sub>) solution, followed by rinsing to remove sericin proteins. The degummed fibers were then added to a 9.3 M lithium bromide (LiBr) solution and incubated at 60 °C for 4 h. The resulting fibroin solution underwent dialysis against deionized water for 72 h to remove low‐molecular‐weight impurities using a 12 kDa cut‐off dialysis membrane. Finally, the solution was centrifuged at 4000 rpm for 10 min, and the supernatant was refrigerated at 4 °C for the subsequent process [<xref rid="feb470366-bib-0014" ref-type="bibr">14</xref>].</p><sec id="feb470366-sec-0003"><title>Design of porous scaffolds</title><p>A MakerBot Replicator 2 3D printer was used to fabricate three‐dimensional porous scaffolds via an extrusion‐based technique. The printer operates by melting PCL filament, enabling the construction of scaffolds without adhesives and precise control over strut arrangements and pore dimensions. The integrated feeding system uses an E3Dlite extrusion nozzle (0.4 mm diameter) with x‐ and y‐axis movement controlled by stepper motors, while the build platform moves in the z‐direction. The design of the cubic scaffolds was executed using computer‐aided design (CAD) software, specifically SolidWorks and MakerWare. The scaffolds were configured with a layered architecture, measuring 1 cm in diameter and 6.0 mm in height, featuring a strut spacing (d1) of 400 μm. The architecture incorporated an alternating 0° and 90° pattern to create square pores. Fabrication was achieved through a layer‐by‐layer melt extrusion process, with PCL filament extruded at 40 mm·s<sup>−1</sup> from a nozzle maintained at 115 °C (Fig. <xref rid="feb470366-fig-0001" ref-type="fig">1</xref>).</p><fig position="float" fig-type="Fig." id="feb470366-fig-0001" orientation="portrait"><label>Fig. 1</label><caption><p>Schematic illustration of the process of designing a 3D printed scaffold and modifying its surface with silk fibroin.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="FEB4-9999-0-g003.webp"><?image-name FEB4-9999-0-g003.webp?><?image-size 48316?><?image-md5 e9554af18c3db6104f6a046836bb3f70?><?image-image-server-status NEED_LOADING?><?image-original-height 442?><?image-original-width 1064?><?image-scaled-height 442?><?image-scaled-width 1064?><?image-cloudpmc-urn urn:cdn:blobs/b4c3/13746351/e9554af18c3d/FEB4-9999-0-g003.webp?><?thumb-name FEB4-9999-0-g003.gif?><?thumb-size 11374?><?thumb-md5 758ace527690fb7e0f873c3b36cc0a88?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 83?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/b4c3/13746351/758ace527690/FEB4-9999-0-g003.gif?></graphic></fig></sec><sec id="feb470366-sec-0004"><title>Scaffold surface modification</title><p>Initially, the samples were immersed in a 1 <sc>m</sc> sodium hydroxide solution for 24 h [<xref rid="feb470366-bib-0015" ref-type="bibr">15</xref>], followed by incubation in a 2 mL solution containing 5 × 10<sup>−3</sup> g·mL<sup>−1</sup> of each EDC (1‐ethyl‐3‐[3‐dimethylaminopropyl] carbodiimide) and NHS (N‐hydroxysuccinimide) for another 24 h to facilitate cross‐linking. Then, the treated scaffolds were immersed in 3% silk fibroin solution, followed by reaction for 6 h at room temperature. Subsequently, the primed scaffolds were thoroughly washed with distilled water.</p></sec><sec id="feb470366-sec-0005"><title>Morphological surface study</title><p>A SEM (PHILIPS XL 30) was employed to examine the surface morphology of the printed scaffold, which was gold‐coated before imaging at a voltage of 20 kV.</p></sec><sec id="feb470366-sec-0006"><title>
+<styled-content style="fixed-case" toggle="no">FTIR</styled-content> analysis</title><p>Five samples, comprising one control and four modified samples, were analyzed by FTIR using a JASCO 4700 at room temperature, scanning from 450 to 4500 cm<sup>−1</sup>.</p></sec><sec id="feb470366-sec-0007"><title>Contact angle analysis</title><p>Water droplets were placed on a scaffold (five drops at different points on the surface), and their contact angles were recorded using a contact angle measurement device with digital cameras to determine how well a liquid interacts with a solid surface.</p></sec><sec id="feb470366-sec-0008"><title>Cellular studies</title><sec id="feb470366-sec-0009"><title>Culture conditions</title><p>MG63 cells (RRID: CVCL_0426) sourced from the Pasteur Institute of Iran. As certified by the supplier, the cell line was authenticated by short tandem repeat (STR) profiling and confirmed to be free of mycoplasma contamination. Cells were maintained in DMEM‐F12 supplemented with 10% fetal bovine serum (FBS) and 1% penicillin/streptomycin at 37 °C in a humidified incubator with 5% CO<sub>2</sub>. Medium was refreshed every 2 days and cells were subcultured at ~70–80% confluence using 0.25% trypsin–EDTA.</p></sec><sec id="feb470366-sec-0010"><title>Cytotoxicity test</title><p>Cell proliferation was evaluated using the MTT assay with MG63 cells. The cells were cultured in 96‐well plates at a density of 1 × 10<sup>4</sup> cells per well, with assessments of viability and proliferation conducted at 24, 48, and 72 h after seeding.</p></sec><sec id="feb470366-sec-0011"><title>Cell adhesion test</title><p>To assess cell adhesion and morphology, MG63 cells were cultured on 1‐cm disk‐shaped membranes arranged in 24‐well culture plates. Each membrane received 10 000 cells, maintained in DMEM‐F12 medium enriched with 10% FBS and 1% penicillin/streptomycin, at 37 °C in a 5% CO<sub>2</sub> environment. The culture medium was refreshed approximately every 2 days to ensure optimal growth conditions. Evaluation of samples was performed with a phase‐contrast microscope, followed by 2‐h fixation in a 2.5% glutaraldehyde solution. After 5 min of washing with FBS and dehydration with ethanol, the samples were dried, coated with a thin layer of gold for surface conductivity, and examined with an SEM (Philips, Netherlands: XL30) at 25 kV.</p></sec></sec><sec id="feb470366-sec-0012"><title>Statistical analysis</title><p>For quantitative analyses, three replicates were performed. Data were presented as mean ± standard deviation (SD). Statistical significance was assessed using <italic toggle="yes">P</italic>‐values &lt;0.05 for within‐group comparisons and &lt;0.01 for between‐group comparisons, with <italic toggle="yes">t</italic>‐tests and two‐way ANOVA followed by multiple‐comparison tests.</p></sec></sec><sec sec-type="results" id="feb470366-sec-0013"><title>Results</title><p>In this study, SEM was used to assess porosity, pore‐size uniformity, and pore connectivity. As shown in Fig. <xref rid="feb470366-fig-0002" ref-type="fig">2</xref>, the 3D‐printed polymer scaffold exhibited uniform pore sizes, precise design, and good pore connectivity, all of which are crucial for creating an ideal scaffold for tissue engineering. Figure <xref rid="feb470366-fig-0002" ref-type="fig">2B and C</xref> show the modified samples coated with silk fibroin. The coating is clearly visible, and importantly, the structure's morphology remained intact, with the pore size remaining approximately 350 micrometers.</p><fig position="float" fig-type="Fig." id="feb470366-fig-0002" orientation="portrait"><label>Fig. 2</label><caption><p>Scanning electron microscopy (SEM) images of the 3D printed scaffold without the modification (A and B), and modified with silk fibroin (C and D).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="FEB4-9999-0-g005.webp"><?image-name FEB4-9999-0-g005.webp?><?image-size 205064?><?image-md5 c3d214b9d59ead97b7b1ccd7ec392087?><?image-image-server-status NEED_LOADING?><?image-original-height 1006?><?image-original-width 1064?><?image-scaled-height 1006?><?image-scaled-width 1064?><?image-cloudpmc-urn urn:cdn:blobs/b4c3/13746351/c3d214b9d59e/FEB4-9999-0-g005.webp?><?thumb-name FEB4-9999-0-g005.gif?><?thumb-size 24700?><?thumb-md5 fd6d7345265ce50a9890ad69d3179d2b?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 189?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/b4c3/13746351/fd6d7345265c/FEB4-9999-0-g005.gif?></graphic></fig><p>The FTIR spectrum analysis of unmodified PCL fibers in Fig. <xref rid="feb470366-fig-0003" ref-type="fig">3A</xref> reveals characteristic peaks at 2950 and 2820 cm<sup>−1</sup> for C‐H stretching and a C=O stretching peak at 1725 cm<sup>−1</sup>. Additional peaks at 1188 cm<sup>−1</sup> (C–O–H stretching) and 1163 cm<sup>−1</sup> (C–O–C stretching) were also identified.</p><fig position="float" fig-type="Fig." id="feb470366-fig-0003" orientation="portrait"><label>Fig. 3</label><caption><p>(A) The Fourier transform infrared (FTIR) spectroscopy of neat polycaprolactone (PCL) (A), NaOH‐treated PCL (B), and silk fibroin‐modified PCL scaffolds (C), The contact angles of neat PCL (B), NaOH‐treated PCL (C), and silk fibroin‐modified PCL scaffolds (D).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="FEB4-9999-0-g004.webp"><?image-name FEB4-9999-0-g004.webp?><?image-size 44694?><?image-md5 cc5ea6746d90e865179908d88c3c0f7b?><?image-image-server-status NEED_LOADING?><?image-original-height 824?><?image-original-width 1064?><?image-scaled-height 824?><?image-scaled-width 1064?><?image-cloudpmc-urn urn:cdn:blobs/b4c3/13746351/cc5ea6746d90/FEB4-9999-0-g004.webp?><?thumb-name FEB4-9999-0-g004.gif?><?thumb-size 10773?><?thumb-md5 3b6b2933920daf7afb536d1b46157740?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 155?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/b4c3/13746351/3b6b2933920d/FEB4-9999-0-g004.gif?></graphic></fig><p>The modification of PCL fibers with NaOH preserved the characteristic peaks, indicating enhanced hydrophilicity conferred by the ‐OH groups. According to the spectrum of SF (Figure <xref rid="feb470366-fig-0003" ref-type="fig">3A</xref>), the vibration band at 1654.92 cm<sup>−1</sup> demonstrated the presence of amide I (C=O stretching band), and the characteristic vibration bands at 1535.34 and 1238.3 cm<sup>−1</sup> are attributed to amide II (secondary N–H bending) and amide III (C–N and N–H functionalities), respectively.</p><p>The wettability analysis of PCL samples reveals significant changes in hydrophilicity following chemical modifications. The control sample, composed solely of PCL, exhibited a contact angle of 72–74° (Fig. <xref rid="feb470366-fig-0003" ref-type="fig">3B</xref>), indicating low hydrophilicity. However, upon treatment with NaOH, the PCL filament structure altered, enhancing its surface properties. The contact angle of the NaOH‐modified sample decreased to 49° (Fig. <xref rid="feb470366-fig-0003" ref-type="fig">3C</xref>), indicating improved wettability due to the formation of ‐OH groups on the filament surface. Further modifications involved exposing the NaOH‐treated samples to EDC, NHS, and fibroin. This resulted in a contact angle of 52 degrees for the fibroin‐modified scaffold, which, while slightly higher than that of the NaOH‐modified sample, still indicated good hydrophilicity (Fig. <xref rid="feb470366-fig-0003" ref-type="fig">3D</xref>). The increase in contact angle suggests successful cross‐linking of silk fibroin‐coated samples and demonstrates its suitability for further applications.</p><p>Figure <xref rid="feb470366-fig-0004" ref-type="fig">4A</xref> presents MTT assay results, with pure polycaprolactone as the control. The NaOH‐modified PCL filament coated with silk fibroin showed acceptable biocompatibility. Cultured on TCPS (Tissue Culture Polystyrene) plates at three time points, all surface‐modified samples demonstrated good biocompatibility, indicating their potential for biomedical applications.</p><fig position="float" fig-type="Fig." id="feb470366-fig-0004" orientation="portrait"><label>Fig. 4</label><caption><p>(A) MG63 cell viability by MTT assay at 24, 48, and 72 h on neat PCL, NaOH‐modified PCL, fibroin‐modified PCL, and TCPS control. Data are presented as mean ± SD, <italic toggle="yes">n</italic> = 3 independent replicates. Statistical analysis was performed by two‐way ANOVA followed by Tukey's multiple‐comparison test; NS, not significant (<italic toggle="yes">P</italic> &gt; 0.05). Neat polycaprolactone (PCL) (B), NaOH‐treated PCL (C), and silk fibroin‐modified PCL scaffolds (D).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="FEB4-9999-0-g002.webp"><?image-name FEB4-9999-0-g002.webp?><?image-size 79290?><?image-md5 a786cec9e8d930248c3c403fbe1bc867?><?image-image-server-status NEED_LOADING?><?image-original-height 1060?><?image-original-width 1064?><?image-scaled-height 1060?><?image-scaled-width 1064?><?image-cloudpmc-urn urn:cdn:blobs/b4c3/13746351/a786cec9e8d9/FEB4-9999-0-g002.webp?><?thumb-name FEB4-9999-0-g002.gif?><?thumb-size 12913?><?thumb-md5 edf961a3f94b792fa0bf525210b137a7?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 199?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/b4c3/13746351/edf961a3f94b/FEB4-9999-0-g002.gif?></graphic></fig><p>Cell adhesion on various scaffold surfaces was assessed using electron microscopy postculture. Neat polycaprolactone samples showed low cell adhesion, as depicted in Fig. <xref rid="feb470366-fig-0004" ref-type="fig">4B</xref>. In contrast, silk fibroin‐coated samples demonstrated significantly higher cell density and adhesion, illustrated in Fig. <xref rid="feb470366-fig-0004" ref-type="fig">4D</xref>. These findings highlight the substantial influence of surface modification on improving cell adhesion and viability on scaffolds.</p></sec><sec sec-type="discussion" id="feb470366-sec-0014"><title>Discussion</title><p>The surface modification strategy employed in this study, involving NaOH‐induced hydrolysis of PCL followed by EDC/NHS‐mediated covalent immobilization of silk fibroin, represents a rational and effective approach to overcome the inherent hydrophobicity and limited bioactivity of 3D‐printed polycaprolactone scaffolds for bone tissue engineering applications. This method directly addresses a major limitation of melt‐extruded PCL constructs, whose smooth surfaces and high contact angles hinder protein adsorption and initial cell attachment [<xref rid="feb470366-bib-0001" ref-type="bibr">1</xref>, <xref rid="feb470366-bib-0005" ref-type="bibr">5</xref>].</p><p>A significant finding of this work is the preservation of the highly interconnected porous architecture after surface modification. Maintaining pore sizes around 350 μm is particularly advantageous for bone tissue engineering, as this range optimally supports cell attachment and nutrient diffusion/angiogenesis while maintaining adequate mechanical integrity of the scaffold [<xref rid="feb470366-bib-0016" ref-type="bibr">16</xref>, <xref rid="feb470366-bib-0017" ref-type="bibr">17</xref>]. The fact that the aqueous‐based coating process did not cause pore occlusion or structural collapse highlights the gentle and controlled nature of the modification protocol and its compatibility with the precision of extrusion‐based 3D printing. The reduction in water contact angle from approximately 73° in unmodified PCL to 52° after silk fibroin immobilization indicates a clear improvement in surface hydrophilicity. Moderately hydrophilic surfaces in this range are known to enhance the adsorption of cell‐adhesive proteins such as fibronectin and vitronectin from the surrounding medium, thereby facilitating integrin‐mediated cell attachment and spreading [<xref rid="feb470366-bib-0018" ref-type="bibr">18</xref>, <xref rid="feb470366-bib-0019" ref-type="bibr">19</xref>]. The observed increase in hydrophilicity compared with neat PCL, while slightly higher than the NaOH‐treated samples alone, is consistent with the successful covalent attachment of a conformal silk fibroin layer via amide bond formation. The MTT assay results demonstrated that silk fibroin‐modified scaffolds exhibited no cytotoxicity toward MG63 cells over 72 h, indicating excellent biocompatibility of the immobilized protein layer. Silk fibroin, prepared using the established degumming and dissolution protocol, is well recognized for supporting cell viability and metabolic activity due to its favorable biochemical properties [<xref rid="feb470366-bib-0014" ref-type="bibr">14</xref>]. This finding is further supported by recent work from our group on carbodiimide‐crosslinked silk fibroin‐based constructs, which similarly demonstrated high cytocompatibility and promoted cell growth [<xref rid="feb470366-bib-0020" ref-type="bibr">20</xref>].</p><p>Scanning electron microscopy revealed significantly improved cell adhesion and spreading on the silk fibroin‐modified surfaces compared with unmodified PCL. This enhancement can be attributed to the combined effects of increased surface wettability and the presence of bioactive domains within silk fibroin that promote cell–matrix interactions. Similar improvements in cell attachment have been consistently reported when silk fibroin is used as a surface coating or scaffold component in tissue engineering applications [<xref rid="feb470366-bib-0014" ref-type="bibr">14</xref>, <xref rid="feb470366-bib-0020" ref-type="bibr">20</xref>].</p><p>Importantly, the use of the bone cell model in the present work provides a broad initial biocompatibility screen, as MG63 cells are widely recommended for <italic toggle="yes">in vitro</italic> cytotoxicity testing of biomaterials for bone tissue engineering [<xref rid="feb470366-bib-0021" ref-type="bibr">21</xref>, <xref rid="feb470366-bib-0022" ref-type="bibr">22</xref>]. However, dedicated follow‐on studies employing osteoprogenitor populations will be required to confirm upregulation of osteogenic markers, including alkaline phosphatase (ALP) activity, RUNX2 expression, and calcium deposition, and to evaluate the coating's influence on osteogenic lineage commitment [<xref rid="feb470366-bib-0023" ref-type="bibr">23</xref>, <xref rid="feb470366-bib-0024" ref-type="bibr">24</xref>, <xref rid="feb470366-bib-0025" ref-type="bibr">25</xref>].</p><p>While the current <italic toggle="yes">in vitro</italic> results are promising, several aspects require further investigation before clinical translation. Long‐term degradation behavior, mechanical properties under load‐bearing conditions, and performance in dynamic culture systems were not assessed in this study. Moreover, although the covalent attachment strategy ensures coating stability, the influence of the silk fibroin layer on scaffold degradation kinetics and ion release profiles over extended periods remains to be elucidated. Ultimately, <italic toggle="yes">in vivo</italic> evaluation in critical‐sized bone defect models will be essential to determine vascularization, new bone formation, and osseointegration.</p></sec><sec sec-type="conclusions" id="feb470366-sec-0015"><title>Conclusion</title><p>Surface modification offers a materials engineering strategy to tune the surface properties of 3D‐printed PCL scaffolds without compromising their underlying porous architecture. The reduction of the water contact angle from 73° to approximately 52° indicates enhanced surface wettability, which may facilitate interactions between the scaffold surface and the biological environment. These findings, combined with the absence of detectable cytotoxicity and the observed cell attachment, suggest that functionalization with silk fibroin can improve the biological interface of PCL scaffolds while preserving the structural advantages of additive manufacturing. According to these findings, the 3D polycaprolactone scaffolds modified with silk fibroin are potential candidates for tissue engineering.</p></sec><sec sec-type="COI-statement" id="feb470366-sec-0017"><title>Conflicts of interest</title><p>The authors declare no conflicts of interest.</p></sec><sec id="feb470366-sec-0020"><title>Author contributions</title><p>EB conceived and designed the project and supervised and administered the project, SHK performed investigation and methodology, HK performed formal analysis, DZ and AM performed data curation and validation, DZ and RZ wrote the original draft, EB, DZ, AH and HS reviewed and edited the paper, EB and DZ performed visualization.</p></sec></body><back><ack id="feb470366-sec-0016"><title>Acknowledgements</title><p>This research received no external funding.</p></ack><sec sec-type="data-availability" id="feb470366-sec-0019"><title>Data accessibility</title><p>The data used to support the findings of this study are available from the corresponding author upon request.</p></sec><ref-list id="feb470366-bibl-0001" content-type="cited-references"><title>References</title><ref id="feb470366-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="feb470366-cit-0001">
+<string-name name-style="western">
+<surname>Haleem</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Javaid</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khan</surname>
+<given-names>RH</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Suman</surname>
+<given-names>R</given-names>
+</string-name> (<year>2020</year>) <article-title>3D printing applications in bone tissue engineering</article-title>. <source>J Clin Orthop Trauma</source>
+<volume>11</volume>, <fpage>S118</fpage>–<lpage>S124</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jcot.2019.12.002</pub-id><pub-id pub-id-type="pmcid">PMC6977158</pub-id><pub-id pub-id-type="pmid">31992931</pub-id></mixed-citation></ref><ref id="feb470366-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="feb470366-cit-0002">
+<string-name name-style="western">
+<surname>Lyousoufi</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lafeber</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kweekel</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Winter</surname>
+<given-names>BCM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Swen</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Le Brun</surname>
+<given-names>PPH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bijleveld‐Olierook</surname>
+<given-names>ECM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Gelder</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guchelaar</surname>
+<given-names>HJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moes</surname>
+<given-names>D</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2023</year>) <article-title>Development and bioequivalence of 3D‐printed medication at the point‐of‐care: bridging the gap toward personalized medicine</article-title>. <source>Clin Pharmacol Ther</source>
+<volume>113</volume>, <fpage>1125</fpage>–<lpage>1131</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/cpt.2870</pub-id><pub-id pub-id-type="pmid">36762628</pub-id></mixed-citation></ref><ref id="feb470366-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="feb470366-cit-0003">
+<string-name name-style="western">
+<surname>Aragon‐Nino</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Del Castillo‐Pardo‐de Vera</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gutierrez‐Venturini</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pampin‐Martinez</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lopez‐Martinez</surname>
+<given-names>C</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Cebrian‐Carretero</surname>
+<given-names>JL</given-names>
+</string-name> (<year>2024</year>) <article-title>Surface scanned 3D designed customized chinstrap for the treatment of intraoral dehiscence in polytraumatized patient. Technical note</article-title>. <source>J Clin Exp Dent</source>
+<volume>16</volume>, <fpage>e240</fpage>–<lpage>e242</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.4317/jced.61339</pub-id><pub-id pub-id-type="pmcid">PMC10943677</pub-id><pub-id pub-id-type="pmid">38496812</pub-id></mixed-citation></ref><ref id="feb470366-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="feb470366-cit-0004">
+<string-name name-style="western">
+<surname>Bhusnure Omprakash</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mule Shrikrishna</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gholvesachin</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giram padamja</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prof.Gaurav</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shilpi</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jyotighangas</surname>
+</string-name> and <string-name name-style="western">
+<surname>Rajiv</surname>
+<given-names>S</given-names>
+</string-name> (<year>2022</year>) <article-title>Formulation and evaluation of 3D printed pregabalin tablets targeted for neuropathic pain by Qbd approach for personalized medicine: pharmaceutical science‐3D printed tablets for personalized medicine</article-title>. <source>Int J Life Sci Pharma Res</source>
+<volume>11</volume>, <fpage>1</fpage>–<lpage>13</lpage>.</mixed-citation></ref><ref id="feb470366-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="feb470366-cit-0005">
+<string-name name-style="western">
+<surname>Fathi</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kermani</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Behnamghader</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Banijamali</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mozafari</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baino</surname>
+<given-names>F</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Kargozar</surname>
+<given-names>S</given-names>
+</string-name> (<year>2020</year>) <article-title>Three‐dimensionally printed polycaprolactone/multicomponent bioactive glass scaffolds for potential application in bone tissue engineering</article-title>. <source>Biomedical Glasses</source>
+<volume>6</volume>, <fpage>57</fpage>–<lpage>69</lpage>.</mixed-citation></ref><ref id="feb470366-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="feb470366-cit-0006">
+<string-name name-style="western">
+<surname>Liang</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Han</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>D</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Zheng</surname>
+<given-names>A</given-names>
+</string-name> (<year>2023</year>) <article-title>3D printing technology based on versatile gelatin‐carrageenan gel system for drug formulations</article-title>. <source>Pharmaceutics</source>
+<volume>15</volume>, <elocation-id>1218</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/pharmaceutics15041218</pub-id><pub-id pub-id-type="pmcid">PMC10141357</pub-id><pub-id pub-id-type="pmid">37111703</pub-id></mixed-citation></ref><ref id="feb470366-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="feb470366-cit-0007">
+<string-name name-style="western">
+<surname>Ng</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Iffelsberger</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sofer</surname>
+<given-names>Z</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Pumera</surname>
+<given-names>M</given-names>
+</string-name> (<year>2020</year>) <article-title>Tunable room‐temperature synthesis of ReS2 Bicatalyst on 3D‐ and 2D‐printed electrodes for photo‐ and electrochemical energy applications</article-title>. <source>Adv Funct Mater</source>
+<volume>30</volume>, <elocation-id>1910193</elocation-id>.</mixed-citation></ref><ref id="feb470366-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="feb470366-cit-0008">
+<string-name name-style="western">
+<surname>Persad</surname>
+<given-names>J</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Rocke</surname>
+<given-names>S</given-names>
+</string-name> (<year>2022</year>) <article-title>A survey of 3D printing technologies as applied to printed electronics</article-title>. <source>IEEE Access</source>
+<volume>10</volume>, <fpage>27289</fpage>–<lpage>27319</lpage>.</mixed-citation></ref><ref id="feb470366-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="feb470366-cit-0009">
+<string-name name-style="western">
+<surname>Perales‐Rondon</surname>
+<given-names>JV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rojas</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gao</surname>
+<given-names>W</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Pumera</surname>
+<given-names>M</given-names>
+</string-name> (<year>2023</year>) <article-title>Copper 3D‐printed electrodes for ammonia electrosynthesis via nitrate reduction</article-title>. <source>ACS Sustain Chem Eng</source>
+<volume>11</volume>, <fpage>6923</fpage>–<lpage>6931</lpage>.</mixed-citation></ref><ref id="feb470366-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="feb470366-cit-0010">
+<string-name name-style="western">
+<surname>Wick‐Joliat</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weisshar</surname>
+<given-names>FB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gorbar</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meier</surname>
+<given-names>DM</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Penner</surname>
+<given-names>D</given-names>
+</string-name> (<year>2024</year>) <article-title>CO(2) capture with Polyethylenimine supported on 3D‐printed porous SiO(2) structures</article-title>. <source>Materials</source>
+<volume>17</volume>, <elocation-id>2913</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ma17122913</pub-id><pub-id pub-id-type="pmcid">PMC11205667</pub-id><pub-id pub-id-type="pmid">38930282</pub-id></mixed-citation></ref><ref id="feb470366-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="feb470366-cit-0011">
+<string-name name-style="western">
+<surname>Cheon</surname>
+<given-names>J</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>S</given-names>
+</string-name> (<year>2022</year>) <article-title>Fabrication and demonstration of a 3D‐printing/PDMS integrated microfluidic device</article-title>. <source>Recent Progress Mater</source>
+<volume>04</volume>, <fpage>002</fpage>.</mixed-citation></ref><ref id="feb470366-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="feb470366-cit-0012">
+<string-name name-style="western">
+<surname>Gorlachova</surname>
+<given-names>M</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Mahltig</surname>
+<given-names>B</given-names>
+</string-name> (<year>2021</year>) <article-title>3D‐printing on textiles – an investigation on adhesion properties of the produced composite materials</article-title>. <source>J Polym Res</source>
+<volume>28</volume>, <elocation-id>207</elocation-id>.</mixed-citation></ref><ref id="feb470366-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="feb470366-cit-0013">
+<string-name name-style="western">
+<surname>Daniel</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nmadu</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ali</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Amadi</surname>
+<given-names>S</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Onuegbu</surname>
+<given-names>S</given-names>
+</string-name> (<year>2022</year>) <article-title>Liquid deposition modelling 3D printing of semiconductor tin sulphide (SnS) thin film for application in optoelectronic and electronic devices</article-title>. <source>Rev Mex Fis</source>
+<volume>68</volume>, <fpage>1</fpage>–<lpage>8</lpage>.</mixed-citation></ref><ref id="feb470366-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="feb470366-cit-0014">
+<string-name name-style="western">
+<surname>Biazar</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baradaran‐Rafii</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heidari‐keshel</surname>
+<given-names>S</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Tavakolifard</surname>
+<given-names>S</given-names>
+</string-name> (<year>2015</year>) <article-title>Oriented nanofibrous silk as a natural scaffold for ocular epithelial regeneration</article-title>. <source>J Biomater Sci Polym Ed</source>
+<volume>26</volume>, <fpage>1139</fpage>–<lpage>1151</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/09205063.2015.1078930</pub-id><pub-id pub-id-type="pmid">26324020</pub-id></mixed-citation></ref><ref id="feb470366-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="feb470366-cit-0015">
+<string-name name-style="western">
+<surname>Gupta</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singh</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kar</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dravid</surname>
+<given-names>A</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Bellare</surname>
+<given-names>J</given-names>
+</string-name> (<year>2019</year>) <article-title>Modelling and optimization of NaOH‐etched 3‐D printed PCL for enhanced cellular attachment and growth with minimal loss of mechanical strength</article-title>. <source>Mater Sci Eng C Mater Biol Appl</source>
+<volume>98</volume>, <fpage>602</fpage>–<lpage>611</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.msec.2018.12.084</pub-id><pub-id pub-id-type="pmid">30813063</pub-id></mixed-citation></ref><ref id="feb470366-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="feb470366-cit-0016">
+<string-name name-style="western">
+<surname>Abbasi</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hamlet</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Love</surname>
+<given-names>RM</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>N‐T</given-names>
+</string-name> (<year>2020</year>) <article-title>Porous scaffolds for bone regeneration</article-title>. <source>J Sci Adv Mater Devices</source>
+<volume>5</volume>, <fpage>1</fpage>–<lpage>9</lpage>.</mixed-citation></ref><ref id="feb470366-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="feb470366-cit-0017">
+<string-name name-style="western">
+<surname>Mukasheva</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adilova</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dyussenbinov</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yernaimanova</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abilev</surname>
+<given-names>M</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Akilbekova</surname>
+<given-names>D</given-names>
+</string-name> (<year>2024</year>) <article-title>Optimizing scaffold pore size for tissue engineering: insights across various tissue types</article-title>. <source>Front Bioeng Biotechnol</source>
+<volume>12</volume>, <elocation-id>1444986</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fbioe.2024.1444986</pub-id><pub-id pub-id-type="pmcid">PMC11588461</pub-id><pub-id pub-id-type="pmid">39600888</pub-id></mixed-citation></ref><ref id="feb470366-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="feb470366-cit-0018">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caetano</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ambler</surname>
+<given-names>WS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blaker</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frade</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mandal</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Diver</surname>
+<given-names>C</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Bartolo</surname>
+<given-names>P</given-names>
+</string-name> (<year>2016</year>) <article-title>Enhancing the hydrophilicity and cell attachment of 3D printed PCL/graphene scaffolds for bone tissue engineering</article-title>. <source>Materials</source>
+<volume>9</volume>, <elocation-id>992</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ma9120992</pub-id><pub-id pub-id-type="pmcid">PMC5456956</pub-id><pub-id pub-id-type="pmid">28774112</pub-id></mixed-citation></ref><ref id="feb470366-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="feb470366-cit-0019">
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>ZX</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>YR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>JY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yuan</surname>
+<given-names>FZ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mao</surname>
+<given-names>ZM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>WB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>X</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Yu</surname>
+<given-names>JK</given-names>
+</string-name> (<year>2020</year>) <article-title>Facile strategy on hydrophilic modification of poly(epsilon‐caprolactone) scaffolds for assisting tissue‐engineered meniscus constructs in vitro</article-title>. <source>Front Pharmacol</source>
+<volume>11</volume>, <elocation-id>471</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fphar.2020.00471</pub-id><pub-id pub-id-type="pmcid">PMC7216581</pub-id><pub-id pub-id-type="pmid">32431606</pub-id></mixed-citation></ref><ref id="feb470366-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="feb470366-cit-0020">
+<string-name name-style="western">
+<surname>Rafiei</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ghanbari‐Abdolmaleki</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zeinali</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heidari‐Keshel</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rahimi</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Royanian</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zaeifi</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taheri</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pourtaghi</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khaleghi</surname>
+<given-names>M</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2024</year>) <article-title>Silk fibroin/vitreous humor hydrogel scaffold modified by a carbodiimide crosslinker for wound healing</article-title>. <source>Biopolymers</source>
+<volume>115</volume>, <elocation-id>e23612</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/bip.23612</pub-id><pub-id pub-id-type="pmid">38994706</pub-id></mixed-citation></ref><ref id="feb470366-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="feb470366-cit-0021">
+<string-name name-style="western">
+<surname>Klimek</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Terpilowska</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Michalak</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bernacki</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nurzynska</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cucchiarini</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tarczynska</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gaweda</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Głuszek</surname>
+<given-names>S</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Ginalska</surname>
+<given-names>G</given-names>
+</string-name> (<year>2025</year>) <article-title>Modern approach to testing the biocompatibility of osteochondral scaffolds in accordance with the 3Rs principle–preclinical in vitro, ex vivo, and in vivo studies using the biphasic curdlan‐based biomaterial</article-title>. <source>ACS Biomater Sci Eng</source>
+<volume>11</volume>, <fpage>845</fpage>–<lpage>865</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acsbiomaterials.4c01107</pub-id><pub-id pub-id-type="pmcid">PMC11815629</pub-id><pub-id pub-id-type="pmid">39832791</pub-id></mixed-citation></ref><ref id="feb470366-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="feb470366-cit-0022">
+<string-name name-style="western">
+<surname>Lasocka</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Szulc‐Dabrowska</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Skibniewski</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Skibniewska</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Strupinski</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pasternak</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kmiec</surname>
+<given-names>H</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Kowalczyk</surname>
+<given-names>P</given-names>
+</string-name> (<year>2018</year>) <article-title>Biocompatibility of pristine graphene monolayer: scaffold for fibroblasts</article-title>. <source>Toxicol In Vitro</source>
+<volume>48</volume>, <fpage>276</fpage>–<lpage>285</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tiv.2018.01.028</pub-id><pub-id pub-id-type="pmid">29409908</pub-id></mixed-citation></ref><ref id="feb470366-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="feb470366-cit-0023">
+<string-name name-style="western">
+<surname>Chatree</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sriboonaied</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Phetkong</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wattananit</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chanchao</surname>
+<given-names>C</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Charoenpanich</surname>
+<given-names>A</given-names>
+</string-name> (<year>2023</year>) <article-title>Distinctions in bone matrix nanostructure, composition, and formation between osteoblast‐like cells, MG‐63, and human mesenchymal stem cells, UE7T‐13</article-title>. <source>Heliyon</source>
+<volume>9</volume>, <elocation-id>e15556</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.heliyon.2023.e15556</pub-id><pub-id pub-id-type="pmcid">PMC10160763</pub-id><pub-id pub-id-type="pmid">37153435</pub-id></mixed-citation></ref><ref id="feb470366-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="feb470366-cit-0024">
+<string-name name-style="western">
+<surname>Kang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bishop</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khademhosseini</surname>
+<given-names>A</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Yang</surname>
+<given-names>Y</given-names>
+</string-name> (<year>2012</year>) <article-title>The osteogenic differentiation of human bone marrow MSCs on HUVEC‐derived ECM and beta‐TCP scaffold</article-title>. <source>Biomaterials</source>
+<volume>33</volume>, <fpage>6998</fpage>–<lpage>7007</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.biomaterials.2012.06.061</pub-id><pub-id pub-id-type="pmcid">PMC3427692</pub-id><pub-id pub-id-type="pmid">22795852</pub-id></mixed-citation></ref><ref id="feb470366-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="feb470366-cit-0025">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shi</surname>
+<given-names>ZD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ji</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morales</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaur</surname>
+<given-names>N</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>S</given-names>
+</string-name> (<year>2013</year>) <article-title>Enhanced osteogenesis of human mesenchymal stem cells by periodic heat shock in self‐assembling peptide hydrogel</article-title>. <source>Tissue Eng Part A</source>
+<volume>19</volume>, <fpage>716</fpage>–<lpage>728</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1089/ten.tea.2012.0070</pub-id><pub-id pub-id-type="pmcid">PMC3566674</pub-id><pub-id pub-id-type="pmid">23072422</pub-id></mixed-citation></ref></ref-list></back></article>

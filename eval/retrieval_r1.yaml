@@ -1,0 +1,32 @@
+# Phase 5 retrieval gate (no LLM). Each question paraphrases a finding of a specific paper in the corpus;
+# the check passes for a question if any expected PMCID is in the top-k retrieved chunks.
+- id: R01
+  question: How can titanium dioxide nanofibres on implants be modified to kill bacteria under light while still supporting bone formation?
+  expected_pmcids: [PMC7479592]
+- id: R02
+  question: Does covalently crosslinking oxidised alginate with gelatin improve fibroblast attachment and growth compared with plain alginate?
+  expected_pmcids: [PMC4182442]
+- id: R03
+  question: Can exosomes from bone marrow stem cells protect joints against osteoarthritis by changing how synovial macrophages polarise?
+  expected_pmcids: [PMC7803581]
+- id: R04
+  question: How can ultrasound standing waves be used to align muscle cells and build anisotropic muscle tissue?
+  expected_pmcids: [PMC6386124]
+- id: R05
+  question: How does the donor's age affect bone and fat differentiation of human adipose-derived stem cells?
+  expected_pmcids: [PMC4515302, PMC3895760]
+- id: R06
+  question: What happens to embryonic stem cells treated with BMP-2 in terms of cartilage, bone and fat lineage induction?
+  expected_pmcids: [PMC548146]
+- id: R07
+  question: Why do poloxamer gels flow at room temperature but gel at body temperature, and how is this used for drug delivery?
+  expected_pmcids: [PMC6955690]
+- id: R08
+  question: Do the sex and age of the donor change how bone marrow mesenchymal stromal cells function?
+  expected_pmcids: [PMC3694028]
+- id: R09
+  question: What role do reactive oxygen species play as signalling molecules when expanding and differentiating stem cells in culture?
+  expected_pmcids: [PMC4530287]
+- id: R10
+  question: What is cell electrospinning, and do living cells survive being spun directly into fibres?
+  expected_pmcids: [PMC6940787]

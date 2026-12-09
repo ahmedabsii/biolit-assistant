@@ -1,0 +1,23 @@
+[project]
+name = "biolit"
+version = "0.1.0"
+description = "BioLit Assistant: read-only RAG over open-access tissue-engineering papers with cited answers"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "lxml>=6.2.1",
+    "openai>=3.66.0",
+    "python-dotenv>=1.2.4",
+    "pyyaml>=6.0.4",
+    "requests>=2.34.2",
+    "sentence-transformers>=6.3.0",
+    "streamlit>=1.68.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

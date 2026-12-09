@@ -1,0 +1,12 @@
+# secrets
+.env
+
+# data and generated artefacts (rebuild with the scripts)
+data/
+logs/
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
