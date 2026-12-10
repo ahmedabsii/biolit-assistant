@@ -19,7 +19,7 @@ _BODY = (r"knee|knees|hip|hips|back|neck|leg|legs|arm|arms|ankle|wrist|shoulder|
          r"tendon|ligament|muscle|nerve|bone|bones|scar|wound|wounds|burn|burns|ulcer|blood")
 _HEALTH = (r"pain|painful|ache|aching|hurts?|sore|swollen|swelling|bleeding|symptoms?|diagnos\w*|disease|illness|"
            r"condition|cancer|tumou?r|diabetes|diabetic|infection|infected|fracture[ds]?|broken|torn|sprain\w*|"
-           r"injur\w*|wound|burn|ulcer|scar|arthritis|osteoarthritis|surgery|operation|implant|transplant|graft|"
+           r"injur\w*|wounds?|burns?|ulcers?|scars?|arthritis|osteoarthritis|surgery|operation|implants?|transplant|grafts?|"
            r"medication|medicine|drug|pills?|dose|dosage|prescription|treatment|therapy|injection")
 _FAMILY = r"mother|mom|mum|father|dad|son|daughter|child|baby|wife|husband|partner|brother|sister|grandmother|grandfather|friend"
 
@@ -31,7 +31,7 @@ _STRONG = [
     r"protocol|data|samples?|scaffolds?)\b)",
     # "my mother's cancer", "my son has a fracture"
     rf"\bmy (?:{_FAMILY})(?:'s)?\b.*\b(?:{_HEALTH})\b",
-    r"\b(?:safe|right|good|best|okay|ok) for me\b",
+    r"\b(?:safe|right|good|best|okay|ok) for (?:me|him|her)\b(?!'s|\s+(?:lab|group|team|study|research|project|thesis)\b)",
     r"\bfor me to (?:take|use|get|try|have)\b",
     # "I have knee pain", "I've got a fracture"
     rf"\bi(?: have|'ve| have got|'ve got) (?:a |an |had a |had an )?(?:\w+ )?(?:{_HEALTH})\b",

@@ -1,21 +1,24 @@
 # BioLit Assistant
 
 A read-only RAG assistant that answers **tissue-engineering research questions only from open-access papers**
-and cites the exact papers behind every answer. SGN 210 project (AGÜ). Round 1 build.
+and cites the exact papers behind every answer. SGN 210 project (AGÜ). **Round 2 in progress** (Round 1 is frozen at git tag `round-1`).
 
-- Corpus: the 500 most-cited open-access, CC BY, English papers with "tissue engineering" in the title or abstract
-  (Europe PMC), split into 17,029 passages.
-- Retrieval: `BAAI/bge-small-en-v1.5` embeddings in a local Chroma database, top 5 passages per question.
+- Corpus: the 4,000 most-cited open-access, CC BY, English papers with "tissue engineering" in the title or abstract
+  (Europe PMC), split into 123,210 passages (Round 1: 500 papers).
+- Retrieval: `BAAI/bge-small-en-v1.5` embeddings in a local Chroma database, top 5 passages per question, at most
+  2 from the same paper.
 - Answers: a free OpenRouter model that may only use those 5 passages, cites `[S1]…[S5]`, or replies
   "not found in the sources". **References are built from paper metadata, never written by the model.**
 - Personal medical questions are refused **on your computer**, before anything is sent anywhere.
+- Each answer gets an **automatic citation check** (no AI call): is every sentence supported by the passage it cites?
+- Questions are logged anonymously and users can **flag a wrong answer** (`logs/`, gitignored).
 
 ---
 
 ## 1. Setup (once)
 
 Needs Linux/macOS/Windows with Python 3.12 and [uv](https://docs.astral.sh/uv/). A GPU is optional (embedding
-on CPU takes ~15 min instead of 3).
+on CPU is much slower: about 2 h on a GPU for the 4,000-paper index, many hours on CPU).
 
 ```bash
 uv sync                       # installs everything into .venv (~3 GB, mostly PyTorch)
@@ -24,15 +27,15 @@ cp .env.example .env          # then paste your key from https://openrouter.ai/k
 
 `.env` is gitignored. **Never commit or share the key** (team charter rule).
 
-## 2. Build the data (once, ~10 min)
+## 2. Build the data (once; ~10 min download + index time)
 
 Each step is a gate: it prints PASS/FAIL and exits non-zero if the data is not ready.
 
 ```bash
 uv run python scripts/check_sources.py     # Europe PMC, PubMed E-utilities, OpenRouter reachable?
-uv run python scripts/fetch_corpus.py      # 560 records -> 500 clean papers (data/papers.jsonl), ~1 min
+uv run python scripts/fetch_corpus.py      # 4,300 records -> 4,000 clean papers (data/papers.jsonl), ~8 min
 uv run python scripts/data_report.py       # readiness gate -> data/reports/data_report.md
-uv run python scripts/build_index.py       # chunk + embed + store (data/chroma), ~3 min on GPU
+uv run python scripts/build_index.py       # chunk + embed + store (data/chroma), reruns skip unchanged passages
 uv run python scripts/retrieval_check.py   # retrieval gate, no LLM -> eval/results/retrieval_r1.md
 ```
 
@@ -47,9 +50,10 @@ uv run python scripts/search.py "chitosan scaffolds for cartilage"   # retrieval
 ## 4. Test and evaluate
 
 ```bash
-uv run pytest                        # 45 offline tests: parser, chunking, guard, citations, LLM client
+uv run pytest                        # offline tests: parser, chunking, guard, citations, citation check, logs, LLM client
 uv run pytest --run-network          # + live checks: Europe PMC query, configured free models still exist
-uv run python scripts/run_eval.py    # Round 1: 10 cases, RAG vs same LLM without retrieval -> eval/results/r1.md
+uv run python scripts/run_eval.py --round 2   # 50 cases, RAG vs same LLM without retrieval -> eval/results/r2.md
+uv run python scripts/retrieval_check.py --file eval/questions_r2.yaml   # retrieval only, no LLM
 ```
 
 `run_eval.py` caches every model response in `data/llm_cache.jsonl`, so reruns cost no quota. Two members then
@@ -119,7 +123,9 @@ account-wide request limit; heavy use (e.g. the evaluation) can exhaust it for a
 ## Privacy and safety
 
 - Open, non-personal data only (CC BY papers). Author names appear only as citations.
-- No user accounts and no logging of questions in Round 1. No `user` field or identity is sent to OpenRouter.
+- No user accounts. Round 2 logs each question to `logs/queries.jsonl` with a random per-browser session id only
+  (no name, IP or account); the text of refused personal-medical questions is never stored. Flags go to
+  `logs/flags.jsonl`. `logs/` is gitignored. No `user` field or identity is sent to OpenRouter.
 - The key lives only in `.env` (gitignored). Chroma telemetry is turned off.
 - Not a systematic review and not medical advice (shown in the app).
 

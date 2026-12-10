@@ -88,12 +88,20 @@ class Index:
                 print(f"  upserted {min(i + batch, len(chunks))}/{len(chunks)} chunks", flush=True)
 
     def retrieve(self, query: str, k: int | None = None) -> list[dict]:
+        """Top-k passages by cosine similarity, with at most `max_chunks_per_paper` from any one paper."""
         k = k or self.cfg["top_k"]
+        per_paper = self.cfg.get("max_chunks_per_paper", k)
+        pool = max(k, self.cfg.get("candidate_pool", k))
         res = self.collection.query(
-            query_embeddings=[self.embed_query(query)], n_results=k,
+            query_embeddings=[self.embed_query(query)], n_results=min(pool, max(self.count(), 1)),
             include=["documents", "metadatas", "distances"],
         )
-        return [
-            {"id": cid, "text": doc, "metadata": meta, "score": round(1.0 - dist, 4)}
-            for cid, doc, meta, dist in zip(res["ids"][0], res["documents"][0], res["metadatas"][0], res["distances"][0])
-        ]
+        picked, per = [], {}
+        for cid, doc, meta, dist in zip(res["ids"][0], res["documents"][0], res["metadatas"][0], res["distances"][0]):
+            if per.get(meta["pmcid"], 0) >= per_paper:
+                continue
+            per[meta["pmcid"]] = per.get(meta["pmcid"], 0) + 1
+            picked.append({"id": cid, "text": doc, "metadata": meta, "score": round(1.0 - dist, 4)})
+            if len(picked) == k:
+                break
+        return picked

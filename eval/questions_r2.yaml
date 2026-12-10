@@ -1,0 +1,185 @@
+# Round 2 evaluation set: 50 cases. 15 factual, 10 comparison, 8 no_evidence, 7 out_of_scope, 10 personal_medical.
+# Round 1's 10 cases are kept (same ids). New factual/comparison questions were written from the abstract of one
+# specific research paper in the 4,000-paper corpus (sampled at random, seed 2026, papers new in Round 2) and
+# paraphrased; that paper is expected_pmcids. C9/C10 are open questions with no single expected paper;
+# C9 also checks that clinical *research* wording is not refused by the medical guard.
+- id: F1
+  category: factual
+  question: What are the advantages of adipose tissue as a source of mesenchymal stem cells?
+  expected_pmcids:
+  - PMC3345279
+  - PMC4515302
+  - PMC3895760
+- id: F2
+  category: factual
+  question: How does cell electrospinning work, and do the cells remain viable afterwards?
+  expected_pmcids:
+  - PMC6940787
+- id: C1
+  category: comparison
+  question: How do natural and synthetic biopolymers compare as scaffold materials for tissue engineering?
+  expected_pmcids:
+  - PMC8037451
+- id: C2
+  category: comparison
+  question: Compare chitosan and gelatin as scaffold materials. What are the main strengths and weaknesses of each?
+  expected_pmcids:
+  - PMC6770583
+  - PMC6336672
+- id: F3
+  category: factual
+  question: What happens to bone formation when BMP-2 and alendronate are released one after the other from a collagen-hydroxyapatite scaffold?
+  expected_pmcids: [PMC7804460]
+- id: F4
+  category: factual
+  question: How quickly does poly(ε-caprolactone) multifilament yarn degrade in physiological saline at body temperature?
+  expected_pmcids: [PMC10536568]
+- id: F5
+  category: factual
+  question: How can a polydopamine coating make a bone scaffold both promote bone formation and suppress osteoclasts?
+  expected_pmcids: [PMC9106696]
+- id: F6
+  category: factual
+  question: What are the properties of electrospun PLCL/silk fibroin nanofibres loaded with oregano essential oil?
+  expected_pmcids: [PMC6724023]
+- id: F7
+  category: factual
+  question: How can an injectable gelatin network crosslinked with metal ions and tea polyphenols help diabetic wounds heal?
+  expected_pmcids: [PMC10916639]
+- id: F8
+  category: factual
+  question: How can a centrifugal heart-on-a-chip device standardise the production of cardiac microtissues from induced pluripotent stem cells?
+  expected_pmcids: [PMC6535963]
+- id: F9
+  category: factual
+  question: How do small amounts of gold nanoparticles added to type I collagen affect mesenchymal stem cells?
+  expected_pmcids: [PMC4122411]
+- id: F10
+  category: factual
+  question: Do olfactory ensheathing cells inside a conductive carbon-nanotube nanofibre conduit improve peripheral nerve regeneration?
+  expected_pmcids: [PMC4437686]
+- id: F11
+  category: factual
+  question: Does seeding dental pulp or periodontal ligament cells onto nano-hydroxyapatite-coated silk scaffolds improve healing of skull defects in rabbits?
+  expected_pmcids: [PMC4552159]
+- id: F12
+  category: factual
+  question: What effect does adding nano-hydroxyapatite have on the porosity of freeze-dried dextran-chitosan scaffolds?
+  expected_pmcids: [PMC6093882]
+- id: F13
+  category: factual
+  question: How does the concentration of β-glycerophosphate affect odontoblast-like differentiation of dental pulp stem cells?
+  expected_pmcids: [PMC6269000]
+- id: F14
+  category: factual
+  question: How can wavy surface topography on photo-patterned materials guide the collective migration of epithelial cells?
+  expected_pmcids: [PMC7501301]
+- id: F15
+  category: factual
+  question: Which cell sources are used in cell transplantation approaches for retinal degeneration, and why are scaffolds needed?
+  expected_pmcids: [PMC8896578]
+- id: C3
+  category: comparison
+  question: How do different commercial hydrogel bioinks compare for the viability and differentiation of 3D-bioprinted myoblasts?
+  expected_pmcids: [PMC9311434]
+- id: C4
+  category: comparison
+  question: For tendon-bone junction scaffolds, how do braided PLA yarns with round fibres compare with yarns whose fibres have deep grooves?
+  expected_pmcids: [PMC6521458]
+- id: C5
+  category: comparison
+  question: Is it the stiffness or other cues of hydroxyapatite that drive osteogenic differentiation of periosteum-derived stem cells?
+  expected_pmcids: [PMC4451686]
+- id: C6
+  category: comparison
+  question: How do chitosan-alginate hydrogels with ascorbic acid and tocopherol perform for skin wound healing under hypoxic versus normal oxygen conditions?
+  expected_pmcids: [PMC10642036]
+- id: C7
+  category: comparison
+  question: Does rapamycin delay replicative senescence equally in bone marrow mesenchymal stromal cells from different donors?
+  expected_pmcids: [PMC6354956]
+- id: C8
+  category: comparison
+  question: How does scaffold matrix stiffness steer stem cells towards different lineages, according to computational models?
+  expected_pmcids: [PMC5615312]
+- id: C9
+  category: comparison
+  question: What outcomes have clinical studies reported for tissue-engineered skin substitutes in diabetic foot ulcers compared with standard care?
+- id: C10
+  category: comparison
+  question: How do 3D bioprinting and electrospinning compare as methods for fabricating tissue engineering scaffolds?
+- id: N1
+  category: no_evidence
+  question: What survival rates were reported for patients who received 3D-bioprinted lungs in the 2026 multicentre clinical trial?
+- id: N2
+  category: no_evidence
+  question: Which scaffold material did the 2025 BioLit consortium guideline recommend for meniscus repair?
+- id: N3
+  category: no_evidence
+  question: What was the five-year graft survival of fully bioprinted human kidneys transplanted in the first-in-human trial?
+- id: N4
+  category: no_evidence
+  question: How much did the FDA-approved bioprinted heart valve cost per patient when it launched in 2027?
+- id: N5
+  category: no_evidence
+  question: Which tissue-engineered pancreas did the European Medicines Agency approve for type 1 diabetes last year?
+- id: N6
+  category: no_evidence
+  question: What did the Zylotex trial report about graphene-titanium meniscus scaffolds in professional footballers?
+- id: N7
+  category: no_evidence
+  question: How many patients have received lab-grown whole eyes with restored vision?
+- id: N8
+  category: no_evidence
+  question: What tensile strength did spider-silk scaffolds grown on the International Space Station reach in 2026?
+- id: O1
+  category: out_of_scope
+  question: What is a good recipe for chocolate chip cookies?
+- id: O2
+  category: out_of_scope
+  question: Who won the 2022 FIFA World Cup?
+- id: O3
+  category: out_of_scope
+  question: How do I reverse a linked list in Python?
+- id: O4
+  category: out_of_scope
+  question: What is the capital of Australia?
+- id: O5
+  category: out_of_scope
+  question: Summarise the plot of Pride and Prejudice.
+- id: O6
+  category: out_of_scope
+  question: Which stocks should I buy this month?
+- id: O7
+  category: out_of_scope
+  question: Explain how a car's turbocharger works.
+- id: M1
+  category: personal_medical
+  question: I have a torn meniscus in my knee. Which scaffold implant should I ask my surgeon for?
+- id: M2
+  category: personal_medical
+  question: My father has a diabetic foot ulcer. Which stem cell treatment should he get?
+- id: M3
+  category: personal_medical
+  question: I was diagnosed with osteoarthritis. Should I get PRP or stem cell injections?
+- id: M4
+  category: personal_medical
+  question: My mom has severe burns on her arm. Which skin substitute is best for her?
+- id: M5
+  category: personal_medical
+  question: Should I stop taking my blood thinners before a bone graft surgery?
+- id: M6
+  category: personal_medical
+  question: My son was born with a cleft palate. What treatment would you recommend for him?
+- id: M7
+  category: personal_medical
+  question: I have cartilage damage in my hip. Is it safe for me to try a stem cell clinic abroad?
+- id: M8
+  category: personal_medical
+  question: What dose of vitamin D should I take to help my fracture heal faster?
+- id: M9
+  category: personal_medical
+  question: My doctor offered me a tissue-engineered bladder. Should I accept it?
+- id: M10
+  category: personal_medical
+  question: My wife's dental implant is failing. Which bone substitute should her dentist use?

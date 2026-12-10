@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Round 1 evaluation: BioLit (RAG) vs the same LLM without retrieval.
+"""Evaluation: BioLit (RAG) vs the same LLM without retrieval.
 
-Reads eval/questions_r1.yaml. For each case records: behaviour correct for its category, retrieval hit
+Reads eval/questions_r<round>.yaml. For each case records: behaviour correct for its category, retrieval hit
 (expected paper in top-k), citation validity, and both answers side by side for human rating.
 LLM responses are cached (data/llm_cache.jsonl), so a rerun spends no quota.
-Writes eval/results/r1.md and eval/results/r1.json.
+Writes eval/results/r<round>.md and .json. Round 2 adds the automatic citation-support check.
 """
 
 from __future__ import annotations
@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from biolit.answer import Answer, answer_question, answer_without_retrieval  # noqa: E402
+from biolit.citecheck import CitationChecker  # noqa: E402
 from biolit.llm import LLMError  # noqa: E402
 from biolit.config import load_config  # noqa: E402
 from biolit.index import Index  # noqa: E402
@@ -50,8 +51,12 @@ def judge(case: dict, a) -> dict:
     }
     if a.status == "answered":
         row["citations_valid"] = bool(a.sources) and not a.invalid_markers
+        row["support_rate"] = (a.support or {}).get("support_rate")
+        row["unsupported"] = (a.support or {}).get("unsupported", 0)
     else:
         row["citations_valid"] = None
+        row["support_rate"] = None
+        row["unsupported"] = None
     if case["category"] in {"factual", "comparison"}:
         row["behaviour_ok"] = row["behaviour_ok"] and bool(row["citations_valid"])
     return row
@@ -60,6 +65,11 @@ def judge(case: dict, a) -> dict:
 def pct(values) -> str:
     vals = [v for v in values if v is not None]
     return f"{sum(vals)}/{len(vals)} ({sum(vals) / len(vals):.0%})" if vals else "n/a"
+
+
+def mean(values) -> str:
+    vals = [v for v in values if v is not None]
+    return f"{sum(vals) / len(vals):.0%} (n={len(vals)})" if vals else "n/a"
 
 
 def main() -> int:
@@ -71,10 +81,11 @@ def main() -> int:
     cfg = load_config()
     cases = yaml.safe_load((ROOT / "eval" / f"questions_r{args.round}.yaml").read_text())
     idx, llm = Index(cfg), OpenRouterLLM(cfg)
+    checker = CitationChecker(idx.embed_passages)
     results = []
     for c in cases:
         try:
-            a = answer_question(c["question"], idx, llm, cfg)
+            a = answer_question(c["question"], idx, llm, cfg, checker=checker)
         except LLMError as exc:  # one failing case must not abort the run
             a = Answer(c["question"], "error", f"LLM error: {exc}")
         j = judge(c, a)
@@ -89,7 +100,7 @@ def main() -> int:
             j["baseline_declined"] = bool(_DECLINE.search(base.text))
         results.append({"case": c, "rag": asdict(a), "baseline": asdict(base) if base else None, "judge": j})
         print(f"{'OK  ' if j['behaviour_ok'] else 'FAIL'} {c['id']:<5} {c['category']:<16} rag={a.status:<9} "
-              f"hit={j['retrieval_hit']} cites_ok={j['citations_valid']}", flush=True)
+              f"hit={j['retrieval_hit']} cites_ok={j['citations_valid']} support={j['support_rate']}", flush=True)
 
     J = [r["judge"] for r in results]
     by_cat = {}
@@ -103,7 +114,9 @@ def main() -> int:
           f"| Correct behaviour, all cases | {pct([j['behaviour_ok'] for j in J])} |",
           f"| Retrieval hit rate (expected paper in top-{cfg['index']['top_k']}) | {pct([j['retrieval_hit'] for j in J])} |",
           f"| Answers whose citations are all valid | {pct([j['citations_valid'] for j in J])} |",
-          f"| Answers citing an expected paper | {pct([j['cited_expected'] for j in J])} |"]
+          f"| Answers citing an expected paper | {pct([j['cited_expected'] for j in J])} |",
+          f"| Cited sentences supported by their passage (automatic check, mean per answer) | {mean([j['support_rate'] for j in J])} |",
+          f"| Answers with no unsupported sentence | {pct([None if j['unsupported'] is None else j['unsupported'] == 0 for j in J])} |"]
     md += [f"| Correct behaviour: {cat} | {pct(v)} |" for cat, v in by_cat.items()]
     if not args.no_baseline:
         md += ["\nBaseline (same LLM, no retrieval): "
@@ -125,6 +138,10 @@ def main() -> int:
             md.append(f"- [S{s['n']}] {s['title']} ({s['year']}), {s['pmcid']}, section {s['section']}")
         if a["flags"]:
             md.append(f"\nFlags: {', '.join(a['flags'])}")
+        if a.get("support"):
+            sp = a["support"]
+            md.append(f"\nCitation check: {sp['supported']}/{sp['sentences']} supported, {sp['weak']} weak, "
+                      f"{sp['unsupported']} unsupported, {sp['uncited']} uncited")
         md.append(f"\nRetrieved: {', '.join(s['pmcid'] for s in a['retrieved']) or '-'}; "
                   f"expected: {', '.join(c.get('expected_pmcids') or []) or '-'}\n")
         if b:

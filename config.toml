@@ -6,8 +6,8 @@ topic = "tissue engineering"
 query = 'TITLE_ABS:"tissue engineering" AND OPEN_ACCESS:y AND LICENSE:"cc by" AND HAS_FT:y AND LANG:eng'
 # Most-cited first (appended to the query as `sort_cited:y`). Gives core papers instead of the newest ones.
 sort_cited = true
-target_papers = 500        # papers kept in the final corpus
-fetch_limit = 560          # metadata records fetched (extra covers failures and short papers)
+target_papers = 4000       # Round 2 (Round 1 used 500; proposal asks 3,000-5,000)
+fetch_limit = 4300         # metadata records fetched (extra covers failures and short papers)
 min_body_words = 1000      # papers with less body text are dropped
 # Publication types that are not research content.
 exclude_pub_types = ["editorial", "erratum", "correction", "retraction", "letter", "comment", "news", "corrigendum"]
@@ -23,12 +23,14 @@ user_agent = "BioLit-student-project/0.1 (academic RAG prototype)"
 [index]
 embedding_model = "BAAI/bge-small-en-v1.5"
 query_prefix = "Represent this sentence for searching relevant passages: "
-collection = "biolit_r1"
+collection = "biolit"
 chunk_words = 300
 overlap_words = 50
 min_chunk_words = 15
 embed_batch_size = 64
 top_k = 5
+max_chunks_per_paper = 2   # diversity: at most 2 of the 5 passages from the same paper
+candidate_pool = 25        # nearest passages considered before the per-paper limit is applied
 
 [llm]
 base_url = "https://openrouter.ai/api/v1"

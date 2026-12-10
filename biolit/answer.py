@@ -69,6 +69,8 @@ class Answer:
     cached: bool = False
     invalid_markers: list[str] = field(default_factory=list)
     flags: list[str] = field(default_factory=list)
+    checks: list = field(default_factory=list)    # citecheck.SentenceCheck per sentence (Round 2)
+    support: dict = field(default_factory=dict)   # citecheck.summarise(checks)
 
 
 def to_source(n: int, chunk: dict) -> Source:
@@ -119,7 +121,7 @@ def is_not_found(text: str) -> bool:
     return norm.startswith(NOT_FOUND) or (len(norm) < 120 and NOT_FOUND in norm)
 
 
-def answer_question(question: str, index, llm, cfg: dict) -> Answer:
+def answer_question(question: str, index, llm, cfg: dict, checker=None) -> Answer:
     g = cfg.get("guard", {})
     check = check_question(question, g.get("min_question_chars", 3), g.get("max_question_chars", 500))
     if not check.ok:
@@ -148,7 +150,16 @@ def answer_question(question: str, index, llm, cfg: dict) -> Answer:
     if res.finish_reason == "length":
         flags.append("truncated")
     sources = [retrieved[n - 1] for n in sorted(valid)]
-    return Answer(status="answered", text=text, sources=sources, invalid_markers=invalid, flags=flags, **base)
+    checks, support = [], {}
+    if checker is not None:
+        from biolit.citecheck import summarise
+
+        checks = checker.check(text, {s.n: s.text for s in retrieved})
+        support = summarise(checks)
+        if support.get("unsupported"):
+            flags.append("unsupported_sentences")
+    return Answer(status="answered", text=text, sources=sources, invalid_markers=invalid, flags=flags,
+                  checks=checks, support=support, **base)
 
 
 def answer_without_retrieval(question: str, llm) -> Answer:

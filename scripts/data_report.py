@@ -79,8 +79,10 @@ def main() -> int:
 
     spots = spot_check(EuropePMC(Http(cfg)), papers)
 
+    target = cfg["corpus"]["target_papers"]
+    lo, hi = int(target * 0.9), int(target * 1.1)
     gates = [
-        ("G1 450-550 papers", 450 <= n <= 550, f"{n} papers"),
+        (f"G1 {lo}-{hi} papers", lo <= n <= hi, f"{n} papers"),
         ("G2 required fields 100% complete", all(missing[f] == 0 for f in REQUIRED) and licences == Counter({"cc by": n}),
          ", ".join(f"{f} missing {missing[f]}" for f in REQUIRED) + f"; licences {dict(licences)}"),
         ("G3 fetch+parse failures < 5%", fail_rate < 0.05, f"{failed}/{counts['metadata_records']} = {fail_rate:.1%}"),

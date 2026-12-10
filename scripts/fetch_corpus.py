@@ -51,7 +51,7 @@ def collect_metadata(epmc: EuropePMC, cfg: dict, limit: int) -> tuple[list[dict]
     excluded_types = cfg["corpus"]["exclude_pub_types"]
     kept, skipped, seen = [], [], set()
     log(f"searching Europe PMC: {query}")
-    for rec in epmc.iter_search(query, page_size=200):
+    for rec in epmc.iter_search(query, page_size=500):
         pmcid = rec.get("pmcid")
         if not pmcid or pmcid in seen:
             continue
