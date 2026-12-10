@@ -1,5 +1,7 @@
 # BioLit Assistant
 
+> **Paused mid-Round 2.** See [ROUND2_STATUS.md](ROUND2_STATUS.md) for where we stopped and the next steps.
+
 A read-only RAG assistant that answers **tissue-engineering research questions only from open-access papers**
 and cites the exact papers behind every answer. SGN 210 project (AGÜ). **Round 2 in progress** (Round 1 is frozen at git tag `round-1`).
 
