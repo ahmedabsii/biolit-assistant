@@ -89,8 +89,7 @@ def main() -> None:
     st.caption("Answers tissue-engineering research questions **only** from open-access papers, "
                "and cites the exact papers behind every answer.")
 
-    if not data_path("chroma").exists():
-        fetch_index()
+    fetch_index()  # always: cached once per process, and concurrent first visits wait for the same download
     if not data_path("chroma").exists():
         st.error("The paper index is missing. Run the setup steps in README.md "
                  "(fetch_corpus.py, then build_index.py).")
