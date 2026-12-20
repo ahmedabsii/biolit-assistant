@@ -78,11 +78,19 @@ def render(a: Answer) -> None:
         st.caption(f"Answered by `{a.model}`{' (cached)' if a.cached else ''}")
 
 
+@st.cache_resource(show_spinner="Downloading the paper index (first start only, about a minute)…")
+def fetch_index() -> None:
+    from biolit.remote import ensure_index
+    ensure_index()
+
+
 def main() -> None:
     st.title("BioLit Assistant")
     st.caption("Answers tissue-engineering research questions **only** from open-access papers, "
                "and cites the exact papers behind every answer.")
 
+    if not data_path("chroma").exists():
+        fetch_index()
     if not data_path("chroma").exists():
         st.error("The paper index is missing. Run the setup steps in README.md "
                  "(fetch_corpus.py, then build_index.py).")
