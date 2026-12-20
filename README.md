@@ -106,7 +106,7 @@ question ─► guard.py ──(personal medical? empty? too long?)──► fix
 | Index | 17,029 passages; rebuild is idempotent |
 | Retrieval (no LLM) | 10/10 expected papers retrieved, all at rank 1 |
 | Unit tests | 45 passed |
-| Round 1 evaluation (10 Dec) | 10/10 cases correct: 4 cited answers (all citations valid), 2 no-evidence → "not found", 2 off-topic → "not found", 2 personal-medical → refused locally. Expected paper retrieved in 3/4. Baseline without retrieval wrote reference-like, unverifiable text in 7/10. Details and rating table: `eval/results/r1.md` |
+| Round 1 evaluation (10 Dec) | 10/10 cases correct: 4 cited answers (all citations valid), 2 no-evidence → "not found", 2 off-topic → "not found", 2 personal-medical → refused locally. Expected paper retrieved in 3/4. Reference test (17 Dec, 4 research questions, same model): without BioLit 4 of 15 references matched a real record in Crossref; with BioLit 10 of 10 cited papers matched. Details and rating table: `eval/results/r1.md` |
 
 **Model availability (10 Dec):** the free Gemma models are often rate-limited upstream, so most answers currently
 come from the fallback `nvidia/nemotron-3-ultra-550b-a55b:free` (NVIDIA free endpoints may use prompts for training;
