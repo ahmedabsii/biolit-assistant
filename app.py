@@ -18,6 +18,7 @@ from biolit.config import MissingKeyError, data_path, load_config, openrouter_ke
 from biolit.index import Index  # noqa: E402
 from biolit.llm import LLMError, OpenRouterLLM  # noqa: E402
 from biolit.qlog import log_flag, log_query  # noqa: E402
+from biolit.saved import SAVED_STATUSES, as_text, saved_questions, to_entry  # noqa: E402
 from biolit.ui import hero, link_markers, page, scroll_to_question  # noqa: E402
 
 st.set_page_config(page_title="BioLit Assistant", page_icon="static/cell.webp", layout="centered",
@@ -125,7 +126,12 @@ def render(a: Answer, answer_id: str) -> None:
     if a.model:
         st.caption(f"Answered by `{a.model}`{' (cached)' if a.cached else ''}")
     if a.status in ("answered", "not_found"):
-        flag_form(a, answer_id)
+        with st.container(horizontal=True):
+            if a.status == "answered":
+                # utf-8-sig: Windows programs then show characters such as ± and β correctly
+                st.download_button("Download", as_text(a).encode("utf-8-sig"), file_name=f"BioLit answer {answer_id}.txt",
+                                   mime="text/plain", key=f"dl_{answer_id}", icon=":material/download:", on_click="ignore")
+            flag_form(a, answer_id)
 
 
 def show_question(q: str) -> None:
@@ -171,6 +177,7 @@ def main() -> None:
         st.rerun()
 
     cfg, idx, llm, checker = load_pipeline()
+    saved_slot = st.sidebar.container()  # filled last, once a new answer exists
     sidebar(cfg, manifest, idx.count())
 
     for old_q, a, aid in history:
@@ -192,6 +199,13 @@ def main() -> None:
             log_query(a, st.session_state["session_id"], aid, time.monotonic() - start)
             render(a, aid)
         history.append((q, a, aid))
+
+    newest = next((to_entry(a, aid) for _, a, aid in reversed(history) if a.status in SAVED_STATUSES), None)
+    with saved_slot:
+        opened = saved_questions(newest)
+    if opened:
+        st.session_state["history"] = [opened]
+        st.rerun()
 
 
 main()
