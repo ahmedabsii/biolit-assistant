@@ -125,7 +125,8 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline:3px solid
     [class*="st-key-ex_"] button { min-height:0; padding:.75rem 1rem; }
     [data-testid="stChatMessage"] { padding:1.15rem; }
     [data-testid="stChatMessage"]:not(:has(.bl-user)) > img:first-child, [data-testid="stChatMessage"]:not(:has(.bl-user)) > div:first-child:not([data-testid="stChatMessageContent"]) { display:none; }
-    .st-key-new_chat { left:178px; }
+    [data-testid="stExpandSidebarButton"]::after { content:"Questions"; }   /* leaves room for the host's own icons */
+    .st-key-new_chat { left:146px; }
     .st-key-ask { padding-bottom:4.1rem; }
     .bl-note { text-align:left; padding:.2rem 112px .5rem 1rem; font-size:.72rem !important; }  /* the free host puts its badge bottom right */
 }
