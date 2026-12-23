@@ -4,7 +4,7 @@ import json
 
 from biolit.answer import Answer, Source
 from biolit.citecheck import SentenceCheck
-from biolit.saved import from_entry, to_entry
+from biolit.saved import as_text, from_entry, to_entry
 
 SRC = Source(1, "PMC1", "Title", "Smith A.", 2020, "J", "10.1/1", "https://europepmc.org/1", "Results", 0.9, "Text")
 
@@ -28,3 +28,11 @@ def test_damaged_or_foreign_entries_are_ignored():
     for raw in ["", "nope", "[]", "{}", json.dumps({**good, "id": "<b>"}), json.dumps(bad_url), json.dumps(refused),
                 json.dumps({"id": "a", "answer": {"text": "x"}}), "x" * 300_000]:
         assert from_entry(raw) is None
+
+
+def test_download_has_question_answer_and_full_reference():
+    a = answer()
+    a.support = {"sentences": 1, "supported": 1}
+    text = as_text(a)
+    assert "Q?" in text and "Works [S1]." in text and "[S1] Smith A (2020). Title. J. https://doi.org/10.1/1" in text
+    assert "1 of 1 sentences" in text and "Not medical advice" in text

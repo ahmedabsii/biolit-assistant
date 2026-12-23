@@ -18,7 +18,7 @@ from biolit.config import MissingKeyError, data_path, load_config, openrouter_ke
 from biolit.index import Index  # noqa: E402
 from biolit.llm import LLMError, OpenRouterLLM  # noqa: E402
 from biolit.qlog import log_flag, log_query  # noqa: E402
-from biolit.saved import SAVED_STATUSES, saved_questions, to_entry  # noqa: E402
+from biolit.saved import SAVED_STATUSES, as_text, saved_questions, to_entry  # noqa: E402
 from biolit.ui import hero, link_markers, page, scroll_to_question  # noqa: E402
 
 st.set_page_config(page_title="BioLit Assistant", page_icon="static/cell.webp", layout="centered",
@@ -126,7 +126,12 @@ def render(a: Answer, answer_id: str) -> None:
     if a.model:
         st.caption(f"Answered by `{a.model}`{' (cached)' if a.cached else ''}")
     if a.status in ("answered", "not_found"):
-        flag_form(a, answer_id)
+        with st.container(horizontal=True):
+            if a.status == "answered":
+                # utf-8-sig: Windows programs then show characters such as ± and β correctly
+                st.download_button("Download", as_text(a).encode("utf-8-sig"), file_name=f"BioLit answer {answer_id}.txt",
+                                   mime="text/plain", key=f"dl_{answer_id}", icon=":material/download:", on_click="ignore")
+            flag_form(a, answer_id)
 
 
 def show_question(q: str) -> None:

@@ -43,6 +43,21 @@ def from_entry(raw: str) -> tuple[str, Answer, str] | None:
         return None
 
 
+def as_text(answer: Answer) -> str:
+    """The answer with its full references, as a plain text file that any editor or word processor opens."""
+    lines = ["BioLit Assistant", "", "Question", answer.question, "", "Answer", answer.text]
+    if answer.sources:
+        lines += ["", "Sources"]
+        for s in answer.sources:
+            lines += [f"[S{s.n}] {s.reference}", f"     Section: {s.section}. {s.url}"]
+    if answer.support.get("sentences"):
+        lines += ["", f"Automatic citation check: {answer.support['supported']} of {answer.support['sentences']} sentences "
+                      "supported by their cited passage."]
+    lines += ["", "Written by an AI model" + (f" ({answer.model})" if answer.model else "") + " from open-access papers. Read "
+              "the cited papers before relying on it. Not medical advice."]
+    return "\n".join(lines) + "\n"
+
+
 _HTML = """<h2>Your questions</h2><p class="note"></p><ul></ul><button class="clear" type="button"></button>"""
 
 _CSS = """
