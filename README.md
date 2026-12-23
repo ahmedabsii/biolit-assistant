@@ -109,7 +109,7 @@ question ─► guard.py ──(personal medical? empty? too long?)──► fix
 | Sentences supported by their cited passage (automatic check) | 91% on average; no sentence rated unsupported |
 | Medical filter on questions it had not seen | 15/20 personal questions caught, 20/20 research questions allowed. The missed wordings were then added, except one left to the second layer |
 | References that match a real paper (Round 1 test, 4 questions) | AI alone 4 of 15; BioLit 10 of 10. The larger Round 2 test is running |
-| Automated tests | 134 passed |
+| Automated tests | 135 passed |
 
 Known limits:
 
@@ -131,8 +131,8 @@ Known limits:
 ## Privacy and safety
 
 - Open, non-personal data only (CC BY papers). Author names appear only as citations.
-- No user accounts. "Your questions" is kept only in the visitor's own browser (localStorage, newest 100) and can be deleted there;
-  declined health questions are never saved. The server receives a saved answer only when the visitor reopens it.
+- No user accounts. "Your questions" is kept only in the visitor's own browser (localStorage, newest 100 conversations) and can be deleted there;
+  declined health questions are never saved. The server receives a saved conversation only when the visitor reopens it.
 - Round 2 logs each question to `logs/queries.jsonl` with a random per-browser session id only
   (no name, IP or account); the text of refused personal-medical questions is never stored. Flags go to
   `logs/flags.jsonl`. `logs/` is gitignored. In the online app these files are temporary: the free host can erase them on restart. No `user` field or identity is sent to OpenRouter.

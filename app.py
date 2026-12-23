@@ -18,7 +18,7 @@ from biolit.config import MissingKeyError, data_path, load_config, openrouter_ke
 from biolit.index import Index  # noqa: E402
 from biolit.llm import LLMError, OpenRouterLLM  # noqa: E402
 from biolit.qlog import log_flag, log_query  # noqa: E402
-from biolit.saved import SAVED_STATUSES, as_text, saved_questions, to_entry  # noqa: E402
+from biolit.saved import as_text, saved_questions, to_entry  # noqa: E402
 from biolit.ui import hero, link_markers, page, scroll_to_question  # noqa: E402
 
 st.set_page_config(page_title="BioLit Assistant", page_icon="static/cell.webp", layout="centered",
@@ -167,6 +167,7 @@ def main() -> None:
 
     elif st.button("New question", key="new_chat", icon=":material/add:"):
         st.session_state["history"] = []
+        st.session_state.pop("conversation_id", None)
         st.rerun()
 
     cfg, idx, llm, checker = load_pipeline()
@@ -193,14 +194,16 @@ def main() -> None:
             # Recorded before drawing: a click while the answer is being drawn stops this run, and must not lose it.
             # `to_save` is apart from `history` because "New question" empties that at once.
             history.append((q, a, aid))
-            if a.status in SAVED_STATUSES:
-                st.session_state["to_save"] = [*st.session_state.get("to_save", []), to_entry(a, aid)][-3:]
+            cid = st.session_state.setdefault("conversation_id", uuid.uuid4().hex[:12])
+            if entry := to_entry(cid, history):
+                others = [e for e in st.session_state.get("to_save", []) if e["id"] != cid]
+                st.session_state["to_save"] = [*others, entry][-3:]
             render(a, aid)
 
     with saved_slot:
         opened = saved_questions(st.session_state.get("to_save", []))
     if opened:
-        st.session_state["history"] = [opened]
+        st.session_state["conversation_id"], st.session_state["history"] = opened  # new questions continue it
         st.rerun()
 
 
