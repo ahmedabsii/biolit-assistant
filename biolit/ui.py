@@ -66,7 +66,7 @@ header[data-testid="stHeader"] * { pointer-events:none; } header[data-testid="st
     letter-spacing:-.045em; color:var(--ink); margin:0; padding:0; text-wrap:balance; }
 .bl-hero p { font-size:clamp(1.05rem,1.6vw,1.28rem); line-height:1.5; color:var(--ink); max-width:46ch; margin:1.3rem auto 0;
     text-wrap:balance; }
-.st-key-new_chat { position:fixed; top:12px; right:16px; width:auto !important; z-index:1000000; }
+.st-key-new_chat { position:fixed; top:12px; left:164px; width:auto !important; z-index:1000000; }
 .st-key-new_chat button { border-radius:999px; background:var(--card); border:0; box-shadow:0 6px 18px rgba(140,48,24,.18); }
 .bl-brand { position:fixed; top:14px; left:64px; z-index:7; font-family:Bricolage,sans-serif;
     font-weight:700; font-size:1.15rem; letter-spacing:-.02em; color:var(--ink); background:rgba(255,246,240,.92);
@@ -122,6 +122,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline:3px solid
     [data-testid="stChatMessage"] { padding:1.15rem; }
     [data-testid="stChatMessage"]:not(:has(.bl-user)) > img:first-child, [data-testid="stChatMessage"]:not(:has(.bl-user)) > div:first-child:not([data-testid="stChatMessageContent"]) { display:none; }
     .bl-brand { display:none; }
+    .st-key-new_chat { left:60px; }
     .st-key-ask { padding-bottom:3.7rem; }
 }
 @media (prefers-reduced-motion:reduce) { .bl-bg img { animation:none; transform:rotate(var(--a,0deg)); } }
