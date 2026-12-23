@@ -35,18 +35,24 @@ candidate_pool = 25        # nearest passages considered before the per-paper li
 [llm]
 base_url = "https://openrouter.ai/api/v1"
 # Tried in order. Free models are removed without notice: check_sources.py reports if one disappears.
-# Nemotron first: Gemma free is often rate-limited upstream, and failed attempts also count towards the daily quota.
+# Free models fail at times (Gemma: upstream rate limits; Nemotron: outages), so there are three to fall back on.
 # Note: NVIDIA free endpoints may use prompts for training; prompts contain only the question + CC BY passages
 # (the medical filter refuses personal health questions before any AI call).
 models = [
-  "nvidia/nemotron-3-ultra-550b-a55b:free",
   "google/gemma-4-31b-it:free",
-  "openrouter/free",
+  "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "z-ai/glm-5.3:free",
+  "nvidia/nemotron-3.5-super-vl:free",
+  "prime-intellect/intellect-4:free",
 ]
+cooldown_s = 60            # a model that was rate-limited is skipped for this long
+# These cannot turn reasoning off: they get low effort and extra tokens, and the reasoning is not returned.
+reasoning_models = ["z-ai/glm-5.3:free"]
 temperature = 0
 max_tokens = 2000         # headroom: some free models still reason before answering
 max_requests_per_min = 15
-max_retries_per_model = 2
+max_retries_per_model = 1  # failed attempts can count towards the daily quota: move on to the next model instead
+timeout_s = 75
 
 [guard]
 min_question_chars = 3

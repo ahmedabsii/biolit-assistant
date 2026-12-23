@@ -13,6 +13,7 @@ import argparse
 import json
 import re
 import sys
+import time
 from dataclasses import asdict
 from pathlib import Path
 
@@ -23,7 +24,7 @@ sys.path.insert(0, str(ROOT))
 
 from biolit.answer import Answer, answer_question, answer_without_retrieval  # noqa: E402
 from biolit.citecheck import CitationChecker  # noqa: E402
-from biolit.llm import LLMError  # noqa: E402
+from biolit.llm import DailyLimitError, LLMError  # noqa: E402
 from biolit.config import load_config  # noqa: E402
 from biolit.index import Index  # noqa: E402
 from biolit.llm import OpenRouterLLM  # noqa: E402
@@ -76,6 +77,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--round", type=int, default=1)
     ap.add_argument("--no-baseline", action="store_true")
+    ap.add_argument("--patience", type=int, default=0, help="if every model is busy, wait 90 s and retry, up to N times")
     args = ap.parse_args()
 
     cfg = load_config()
@@ -85,7 +87,20 @@ def main() -> int:
     results = []
     for c in cases:
         try:
-            a = answer_question(c["question"], idx, llm, cfg, checker=checker)
+            for left in range(args.patience, -1, -1):
+                try:
+                    a = answer_question(c["question"], idx, llm, cfg, checker=checker)
+                    break
+                except DailyLimitError:
+                    raise
+                except LLMError as exc:
+                    print(f"  {c['id']}: all models busy ({str(exc)[:400]}); {left} retries left", flush=True)
+                    if not left:
+                        raise
+                    time.sleep(90)
+        except DailyLimitError as exc:  # rerun tomorrow: finished answers are cached
+            print(f"STOPPED at {c['id']}: {exc} Nothing written.")
+            return 2
         except LLMError as exc:  # one failing case must not abort the run
             a = Answer(c["question"], "error", f"LLM error: {exc}")
         j = judge(c, a)

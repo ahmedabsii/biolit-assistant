@@ -98,3 +98,8 @@ def test_model_refuses_personal_question_the_filter_missed():
     llm = FakeLLM("Personal medical question.")
     a = answer_question("Grandfather is 80 with a bad heart valve. Mechanical or tissue engineered?", FakeIndex(), llm, CFG)
     assert a.status == "refused" and a.sources == [] and a.retrieved == [] and "refused_by_model" in a.flags
+
+
+def test_citation_links_only_use_metadata_urls():
+    from biolit.ui import link_markers
+    assert link_markers("A [S1]. B [S4].", {1: "https://europepmc.org/x"}) == "A [\\[S1\\]](https://europepmc.org/x). B [S4]."
