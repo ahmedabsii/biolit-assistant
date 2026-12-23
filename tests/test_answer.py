@@ -92,3 +92,9 @@ def test_prompt_numbers_sources_and_states_rules():
     msgs = build_messages("Q?", [chunk(1), chunk(2)])
     assert "S1-S2" in msgs[0]["content"] and "not found in the sources" in msgs[0]["content"]
     assert "[S1] Paper: Title 1 (2021). Section: Results." in msgs[1]["content"]
+
+
+def test_model_refuses_personal_question_the_filter_missed():
+    llm = FakeLLM("Personal medical question.")
+    a = answer_question("Grandfather is 80 with a bad heart valve. Mechanical or tissue engineered?", FakeIndex(), llm, CFG)
+    assert a.status == "refused" and a.sources == [] and a.retrieved == [] and "refused_by_model" in a.flags

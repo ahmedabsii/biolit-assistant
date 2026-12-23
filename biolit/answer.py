@@ -10,9 +10,10 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass, field
 
-from biolit.guard import check_question
+from biolit.guard import MEDICAL_REFUSAL, check_question
 
 NOT_FOUND = "not found in the sources"
+PERSONAL = "personal medical question"
 NOT_FOUND_MESSAGE = ("Not found in the sources: the indexed papers do not answer this question. "
                      "Try rephrasing, or search PubMed / Europe PMC directly.")
 
@@ -24,7 +25,8 @@ Rules:
 2. Put the supporting marker after every factual sentence, e.g. [S1] or [S2][S4]. Use only S1-S{k}.
 3. If the sources do not contain the information needed to answer, reply with exactly: not found in the sources
 4. Never write a reference list, paper titles, author names, DOIs or URLs. The application adds references.
-5. Never give personal medical advice or treatment recommendations for a person.
+5. Never give personal medical advice. If the question asks what a particular person (the user, a relative, a \
+patient they know) or a pet should do about a health problem, reply with exactly: personal medical question
 6. Write clear English, at most about 200 words. If sources disagree, say so and cite each side."""
 
 BASELINE_PROMPT = ("You are a helpful research assistant for bioengineering students. Answer the question "
@@ -137,6 +139,9 @@ def answer_question(question: str, index, llm, cfg: dict, checker=None) -> Answe
     base = dict(question=question, retrieved=retrieved, model=res.model, cached=res.cached)
     if is_not_found(res.text):
         return Answer(status="not_found", text=NOT_FOUND_MESSAGE, **base)
+
+    if re.sub(r"[^a-z ]", "", res.text.lower()).strip().startswith(PERSONAL):  # second layer: the filter missed it
+        return Answer(status="refused", text=MEDICAL_REFUSAL, flags=["refused_by_model"], **{**base, "retrieved": []})
 
     text, valid, invalid = extract_citations(res.text, len(chunks))
     flags = []

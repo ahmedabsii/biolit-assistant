@@ -35,12 +35,12 @@ candidate_pool = 25        # nearest passages considered before the per-paper li
 [llm]
 base_url = "https://openrouter.ai/api/v1"
 # Tried in order. Free models are removed without notice: check_sources.py reports if one disappears.
-# Gemma free is often rate-limited upstream (shared Google AI Studio pool), so other free models follow.
+# Nemotron first: Gemma free is often rate-limited upstream, and failed attempts also count towards the daily quota.
 # Note: NVIDIA free endpoints may use prompts for training; prompts contain only the question + CC BY passages
-# (personal medical questions never leave the machine).
+# (the medical filter refuses personal health questions before any AI call).
 models = [
-  "google/gemma-4-31b-it:free",
   "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "google/gemma-4-31b-it:free",
   "openrouter/free",
 ]
 temperature = 0
