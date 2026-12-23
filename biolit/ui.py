@@ -124,6 +124,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline:3px solid
     .bl-brand { display:none; }
     .st-key-new_chat { left:60px; }
     .st-key-ask { padding-bottom:3.7rem; }
+    .bl-note { text-align:left; padding-right:118px; font-size:.76rem; }  /* the free host puts its badge bottom right */
 }
 @media (prefers-reduced-motion:reduce) { .bl-bg img { animation:none; transform:rotate(var(--a,0deg)); } }
 </style>
