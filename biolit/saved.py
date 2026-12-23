@@ -1,6 +1,6 @@
 """Saved questions: kept in the visitor's own browser (localStorage), never on the server.
 
-The page component below owns the list. Python hands it the newest answer to store and receives one entry back only
+The page component below owns the list. Python hands it the latest answers to store and receives one entry back only
 when the visitor clicks it. An entry comes from the browser, so `from_entry` checks it like any other input.
 """
 
@@ -93,8 +93,8 @@ function write(list) {
 export default function ({ data, parentElement, setTriggerValue }) {
   const $ = s => parentElement.querySelector(s), ul = $("ul"), note = $(".note"), clear = $(".clear");
   let ok = true;
-  const e = data && data.save;
-  if (e && !handled.has(e.id)) {
+  for (const e of (data && data.save) || []) {   // oldest first
+    if (handled.has(e.id)) continue;
     handled.add(e.id);
     const same = x => x.question.trim().toLowerCase() === e.question.trim().toLowerCase();
     ok = write([{ ...e, saved: Date.now() }, ...read().filter(x => x.id !== e.id && !same(x))]);
@@ -131,7 +131,7 @@ def _component():
     return st.components.v2.component("biolit_saved_questions", html=_HTML, css=_CSS, js=_JS)
 
 
-def saved_questions(newest: dict | None) -> tuple[str, Answer, str] | None:
-    """Show the list, store `newest` in the browser, and return the entry the visitor clicked, if any."""
-    result = _component()(data={"save": newest}, key="saved_questions", on_open_change=lambda: None)
+def saved_questions(recent: list[dict]) -> tuple[str, Answer, str] | None:
+    """Show the list, store `recent` answers (oldest first) in the browser, and return the entry the visitor clicked, if any."""
+    result = _component()(data={"save": recent}, key="saved_questions", on_open_change=lambda: None)
     return from_entry(result.open) if result.open else None

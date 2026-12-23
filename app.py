@@ -197,12 +197,15 @@ def main() -> None:
                     a = Answer(q, "error", f"The language model is unavailable right now: {exc}")
             aid = uuid.uuid4().hex[:12]
             log_query(a, st.session_state["session_id"], aid, time.monotonic() - start)
+            # Recorded before drawing: a click while the answer is being drawn stops this run, and must not lose it.
+            # `to_save` is apart from `history` because "New question" empties that at once.
+            history.append((q, a, aid))
+            if a.status in SAVED_STATUSES:
+                st.session_state["to_save"] = [*st.session_state.get("to_save", []), to_entry(a, aid)][-3:]
             render(a, aid)
-        history.append((q, a, aid))
 
-    newest = next((to_entry(a, aid) for _, a, aid in reversed(history) if a.status in SAVED_STATUSES), None)
     with saved_slot:
-        opened = saved_questions(newest)
+        opened = saved_questions(st.session_state.get("to_save", []))
     if opened:
         st.session_state["history"] = [opened]
         st.rerun()
