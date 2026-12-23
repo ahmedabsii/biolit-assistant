@@ -24,6 +24,10 @@ class LLMError(RuntimeError):
     pass
 
 
+class DailyLimitError(LLMError):
+    """The account's free requests for today are used up: no model will answer until the reset."""
+
+
 @dataclass
 class LLMResult:
     text: str
@@ -72,6 +76,7 @@ class OpenRouterLLM:
         self._interval = 60.0 / max(self.cfg["max_requests_per_min"], 1)
         self._last = 0.0
         self._lock = threading.Lock()
+        self._busy_until: dict[str, float] = {}
         self.calls = 0  # live API calls made (not cache hits)
 
     @property
@@ -79,7 +84,8 @@ class OpenRouterLLM:
         if self._client is None:
             from openai import OpenAI
 
-            self._client = OpenAI(base_url=self.cfg["base_url"], api_key=openrouter_key(), max_retries=0, timeout=120)
+            self._client = OpenAI(base_url=self.cfg["base_url"], api_key=openrouter_key(), max_retries=0,
+                                  timeout=self.cfg.get("timeout_s", 75))
         return self._client
 
     def _pace(self) -> None:
@@ -91,10 +97,17 @@ class OpenRouterLLM:
 
     def chat(self, messages: list[dict], use_cache: bool = True) -> LLMResult:
         errors: list[str] = []
+        if use_cache:  # a saved answer from any configured model beats a new call
+            for model in self.models:
+                if hit := self.cache.get(self.cache.key(model, messages, self.params)):
+                    return LLMResult(hit["text"], hit["model"], True, hit.get("finish_reason"))
+        now = time.monotonic()
+        free = [m for m in self.models if self._busy_until.get(m, 0) <= now]
         for model in self.models:
             key = self.cache.key(model, messages, self.params)
-            if use_cache and (hit := self.cache.get(key)):
-                return LLMResult(hit["text"], hit["model"], True, hit.get("finish_reason"))
+            if model not in (free or self.models):  # recently rate-limited; if all are, try them anyway
+                errors.append(f"{model}: skipped, rate limited moments ago")
+                continue
             for attempt in range(self.cfg["max_retries_per_model"]):
                 try:
                     text, finish = self._call(model, messages)
@@ -116,9 +129,15 @@ class OpenRouterLLM:
         self._pace()
         self.calls += 1
         try:
-            resp = self.client.chat.completions.create(model=model, messages=messages, extra_body=self.extra_body,
-                                                       **self.params)
+            extra, params = self.extra_body, self.params
+            if model in self.cfg.get("reasoning_models", []):
+                extra = {"reasoning": {"effort": "low", "exclude": True}}
+                params = {**params, "max_tokens": params["max_tokens"] * 3}
+            resp = self.client.chat.completions.create(model=model, messages=messages, extra_body=extra, **params)
         except openai.RateLimitError as exc:
+            if "per-day" in str(exc):
+                raise DailyLimitError("the free AI requests for today are used up. They reset at 00:00 UTC.") from exc
+            self._busy_until[model] = time.monotonic() + self.cfg.get("cooldown_s", 0)
             # Free models are usually limited upstream for minutes: waiting rarely helps, the next model does.
             raise _NextModel(f"429 rate limited (retry after {_retry_after(exc)}s)") from exc
         except openai.NotFoundError as exc:

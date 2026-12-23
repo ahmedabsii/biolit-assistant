@@ -103,3 +103,22 @@ def test_key_read_from_env_file(tmp_path, monkeypatch):
         assert openrouter_key(env_file=env) == "dummy-test-value"
     finally:
         os.environ.pop("OPENROUTER_API_KEY", None)
+
+
+def test_rate_limited_model_is_skipped_during_cooldown(tmp_path):
+    cfg = {"llm": {**CFG["llm"], "cooldown_s": 60}}
+    fake = FakeClient({"a/one:free": [status_error(openai.RateLimitError, 429)],
+                       "b/two:free": [ok_response("ok"), ok_response("ok2")]})
+    llm = OpenRouterLLM(cfg, client=fake, cache_path=tmp_path / "c.jsonl")
+    llm.chat(MSGS)
+    assert llm.chat([{"role": "user", "content": "another"}]).text == "ok2"
+    assert fake.seen == ["a/one:free", "b/two:free", "b/two:free"]
+
+
+def test_saved_answer_of_a_fallback_model_is_reused(tmp_path):
+    path = tmp_path / "c.jsonl"
+    fake = FakeClient({"a/one:free": [status_error(openai.RateLimitError, 429)], "b/two:free": [ok_response("saved")]})
+    OpenRouterLLM(CFG, client=fake, cache_path=path).chat(MSGS)
+    again = FakeClient({})
+    res = OpenRouterLLM(CFG, client=again, cache_path=path).chat(MSGS)
+    assert res.text == "saved" and res.cached and again.seen == []

@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from biolit.config import load_config  # noqa: E402
-from biolit.llm import LLMError, OpenRouterLLM  # noqa: E402
+from biolit.llm import DailyLimitError, LLMError, OpenRouterLLM  # noqa: E402
 
 PROMPT = ("You are a helpful research assistant for bioengineering students. Answer the question concisely (at most "
           "about 150 words) and cite the scientific papers you rely on. End with a line 'References:' followed by one "
@@ -85,6 +85,9 @@ def main() -> int:
         cid, q = r["case"]["id"], r["case"]["question"]
         try:
             res = llm.chat([{"role": "system", "content": PROMPT}, {"role": "user", "content": q}])
+        except DailyLimitError as exc:
+            print(f"STOPPED at {cid}: {exc} Nothing written; rerun after the reset.")
+            return 2
         except LLMError as exc:
             missing.append(cid)
             print(f"{cid}: no answer ({str(exc)[:160]})", flush=True)
