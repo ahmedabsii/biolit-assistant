@@ -146,15 +146,23 @@ def fetch_index() -> None:
     ensure_index()
 
 
+def receive() -> None:
+    """Runs before the page is redrawn: reading the box during the redraw loses a question sent just before it locks."""
+    if q := st.session_state.get("typed"):
+        st.session_state.setdefault("waiting", []).append(q)
+
+
 def main() -> None:
     fetch_index()  # always: cached once per process, and concurrent first visits wait for the same download
     manifest = load_manifest()
     papers = manifest.get("counts", {}).get("papers", "?")
     history = st.session_state.setdefault("history", [])
     st.session_state.setdefault("session_id", uuid.uuid4().hex[:12])  # random, not linked to identity
-    with st.container(key="ask"):
-        typed = st.chat_input("Ask a tissue-engineering research question")
-    q = typed or st.session_state.pop("example", None)
+    # Questions not answered yet. One stays here until its answer is ready, so nothing that interrupts a run can lose it.
+    waiting = st.session_state.setdefault("waiting", [])
+    with st.container(key="ask"):  # locked while an answer is being written
+        st.chat_input("Ask a tissue-engineering research question", key="typed", on_submit=receive, disabled=bool(waiting))
+    q = waiting[0] if waiting else None
     page(calm=bool(history or q), papers=papers)
 
     if not data_path("chroma").exists():
@@ -169,16 +177,22 @@ def main() -> None:
 
     if not (history or q):
         if picked := hero(papers):
-            st.session_state["example"] = picked
+            waiting.append(picked)
             st.rerun()
 
     elif st.button("New question", key="new_chat", icon=":material/add:"):
         st.session_state["history"] = []
         st.session_state.pop("conversation_id", None)
+        waiting.clear()
         st.rerun()
 
     cfg, idx, llm, checker = load_pipeline()
-    saved_slot = st.sidebar.container()  # filled last, once a new answer exists
+    with st.sidebar:
+        opened = saved_questions(st.session_state.get("to_save", []))
+    if opened:
+        st.session_state["conversation_id"], st.session_state["history"] = opened  # new questions continue it
+        waiting.clear()
+        st.rerun()
     sidebar(cfg, manifest, idx.count())
 
     for old_q, a, aid in history:
@@ -196,22 +210,19 @@ def main() -> None:
                     a = answer_question(q, idx, llm, cfg, checker=checker)
                 except LLMError as exc:
                     a = Answer(q, "error", f"The language model is unavailable right now: {exc}")
+                except Exception:
+                    waiting.pop(0)  # do not repeat a question that crashes
+                    raise
             aid = uuid.uuid4().hex[:12]
             log_query(a, st.session_state["session_id"], aid, time.monotonic() - start)
-            # Recorded before drawing: a click while the answer is being drawn stops this run, and must not lose it.
-            # `to_save` is apart from `history` because "New question" empties that at once.
             history.append((q, a, aid))
+            waiting.pop(0)
             cid = st.session_state.setdefault("conversation_id", uuid.uuid4().hex[:12])
             if entry := to_entry(cid, history):
+                # kept apart from `history`: clicking "New question" at once must not lose an answer
                 others = [e for e in st.session_state.get("to_save", []) if e["id"] != cid]
                 st.session_state["to_save"] = [*others, entry][-3:]
-            render(a, aid)
-
-    with saved_slot:
-        opened = saved_questions(st.session_state.get("to_save", []))
-    if opened:
-        st.session_state["conversation_id"], st.session_state["history"] = opened  # new questions continue it
-        st.rerun()
+        st.rerun()  # draws the answer, saves it in the browser and unlocks the question box
 
 
 main()
