@@ -17,7 +17,7 @@ from biolit.citecheck import CitationChecker  # noqa: E402
 from biolit.config import MissingKeyError, data_path, load_config, openrouter_key  # noqa: E402
 from biolit.index import Index  # noqa: E402
 from biolit.llm import LLMError, OpenRouterLLM  # noqa: E402
-from biolit.qlog import log_flag, log_query  # noqa: E402
+from biolit.qlog import log_query  # noqa: E402
 from biolit.saved import as_text, saved_questions, to_entry  # noqa: E402
 from biolit.ui import hero, link_markers, page, scroll_to_question  # noqa: E402
 
@@ -25,8 +25,6 @@ st.set_page_config(page_title="BioLit Assistant", page_icon="static/cell.webp", 
                    initial_sidebar_state="collapsed")
 ASSISTANT = "static/spheroid.webp"
 
-FLAG_REASONS = ["Claim not supported by the cited paper", "Wrong or misleading science",
-                "Missed relevant information", "Should have said 'not found'", "Other"]
 CHECK_ICON = {"supported": ":material/check_circle:", "weak": ":material/error:", "unsupported": ":material/cancel:",
               "uncited": ":material/help:"}
 
@@ -86,21 +84,6 @@ def render_checks(a: Answer) -> None:
             st.markdown(f"{CHECK_ICON[c.status]} **{c.status}**{score}{extra}: {c.text}")
 
 
-def flag_form(a: Answer, answer_id: str) -> None:
-    done = st.session_state.setdefault("flagged", set())
-    if answer_id in done:
-        st.caption("Thanks, this answer was flagged for review.")
-        return
-    with st.popover("Flag wrong answer", icon=":material/flag:"):
-        with st.form(f"flag_{answer_id}"):
-            reason = st.radio("What is wrong?", FLAG_REASONS)
-            comment = st.text_area("Details (optional, no personal data)", max_chars=1000)
-            if st.form_submit_button("Send flag"):
-                log_flag(a, st.session_state["session_id"], answer_id, reason, comment)
-                done.add(answer_id)
-                st.rerun()
-
-
 def render(a: Answer, answer_id: str) -> None:
     if a.status == "refused":
         st.warning(a.text)
@@ -125,13 +108,10 @@ def render(a: Answer, answer_id: str) -> None:
                 st.caption(s.text[:700] + ("…" if len(s.text) > 700 else ""))
     if a.model:
         st.caption(f"Answered by `{a.model}`{' (cached)' if a.cached else ''}")
-    if a.status in ("answered", "not_found"):
-        with st.container(horizontal=True):
-            if a.status == "answered":
-                # utf-8-sig: Windows programs then show characters such as ± and β correctly
-                st.download_button("Download", as_text(a).encode("utf-8-sig"), file_name=f"BioLit answer {answer_id}.txt",
-                                   mime="text/plain", key=f"dl_{answer_id}", icon=":material/download:", on_click="ignore")
-            flag_form(a, answer_id)
+    if a.status == "answered":
+        # utf-8-sig: Windows programs then show characters such as ± and β correctly
+        st.download_button("Download", as_text(a).encode("utf-8-sig"), file_name=f"BioLit answer {answer_id}.txt",
+                           mime="text/plain", key=f"dl_{answer_id}", icon=":material/download:", on_click="ignore")
 
 
 def show_question(q: str) -> None:

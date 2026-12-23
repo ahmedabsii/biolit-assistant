@@ -13,7 +13,7 @@ and cites the exact papers behind every answer. SGN 210 project (AGÜ). This is 
   "not found in the sources". **References are built from paper metadata, never written by the model.**
 - Personal medical questions are refused by a filter **before anything is sent to the AI**. The AI is also told to decline any the filter misses.
 - Each answer gets an **automatic citation check** (no AI call): is every sentence supported by the passage it cites?
-- Questions are logged anonymously and users can **flag a wrong answer** (`logs/`, gitignored).
+- Questions are logged anonymously (`logs/`, gitignored).
 
 ---
 
@@ -109,7 +109,7 @@ question ─► guard.py ──(personal medical? empty? too long?)──► fix
 | Sentences supported by their cited passage (automatic check) | 91% on average; no sentence rated unsupported |
 | Medical filter on questions it had not seen | 15/20 personal questions caught, 20/20 research questions allowed. The missed wordings were then added, except one left to the second layer |
 | References that match a real paper (Round 1 test, 4 questions) | AI alone 4 of 15; BioLit 10 of 10. The larger Round 2 test is running |
-| Automated tests | 135 passed |
+| Automated tests | 134 passed |
 
 Known limits:
 
@@ -134,8 +134,8 @@ Known limits:
 - No user accounts. "Your questions" is kept only in the visitor's own browser (localStorage, newest 100 conversations) and can be deleted there;
   declined health questions are never saved. The server receives a saved conversation only when the visitor reopens it.
 - Round 2 logs each question to `logs/queries.jsonl` with a random per-browser session id only
-  (no name, IP or account); the text of refused personal-medical questions is never stored. Flags go to
-  `logs/flags.jsonl`. `logs/` is gitignored. In the online app these files are temporary: the free host can erase them on restart. No `user` field or identity is sent to OpenRouter.
+  (no name, IP or account); the text of refused personal-medical questions is never stored.
+  `logs/` is gitignored. In the online app this file is temporary: the free host can erase it on restart. No `user` field or identity is sent to OpenRouter.
 - The key lives only in `.env` (gitignored). Chroma telemetry is turned off.
 - Not a systematic review and not medical advice (shown in the app).
 
