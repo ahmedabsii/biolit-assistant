@@ -1,4 +1,4 @@
-"""Query and feedback logs (Round 2). JSON lines in logs/ (gitignored). No names, IPs or accounts:
+"""Query log (Round 2). JSON lines in logs/ (gitignored). No names, IPs or accounts:
 only a random per-browser session id. Text of refused personal-medical questions is never stored."""
 
 from __future__ import annotations
@@ -41,21 +41,4 @@ def log_query(answer, session: str, answer_id: str, latency_s: float, log_dir: P
         "latency_s": round(latency_s, 2),
     }
     _append((log_dir or LOG_DIR) / "queries.jsonl", row)
-    return row
-
-
-def log_flag(answer, session: str, answer_id: str, reason: str, comment: str = "",
-             log_dir: Path | None = None) -> dict:
-    row = {
-        "ts": _now(),
-        "session": session,
-        "answer_id": answer_id,
-        "reason": reason,
-        "comment": comment.strip()[:1000],
-        "question": answer.question,
-        "answer": answer.text,
-        "cited": [s.pmcid for s in answer.sources],
-        "model": answer.model,
-    }
-    _append((log_dir or LOG_DIR) / "flags.jsonl", row)
     return row
