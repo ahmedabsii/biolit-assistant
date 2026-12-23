@@ -66,13 +66,13 @@ header[data-testid="stHeader"] * { pointer-events:none; } header[data-testid="st
     letter-spacing:-.045em; color:var(--ink); margin:0; padding:0; text-wrap:balance; }
 .bl-hero p { font-size:clamp(1.05rem,1.6vw,1.28rem); line-height:1.5; color:var(--ink); max-width:46ch; margin:1.3rem auto 0;
     text-wrap:balance; }
-.st-key-new_chat { position:fixed; top:12px; left:164px; width:auto !important; z-index:1000000; }
+.st-key-new_chat { position:fixed; top:12px; left:206px; width:auto !important; z-index:1000000; }
 .st-key-new_chat button { border-radius:999px; background:var(--card); border:0; box-shadow:0 6px 18px rgba(140,48,24,.18); }
-.bl-brand { position:fixed; top:14px; left:64px; z-index:7; font-family:Bricolage,sans-serif;
-    font-weight:700; font-size:1.15rem; letter-spacing:-.02em; color:var(--ink); background:rgba(255,246,240,.92);
-    border-radius:999px; padding:.3rem 1.1rem; box-shadow:0 6px 18px rgba(140,48,24,.14); }
+[data-testid="stExpandSidebarButton"] { width:auto !important; padding:.45rem .9rem !important; border-radius:999px; background:var(--card) !important;
+    box-shadow:0 6px 18px rgba(140,48,24,.18); color:var(--ink) !important; }
+[data-testid="stExpandSidebarButton"]::after { content:"Your questions"; margin-left:.4rem; font:500 .9rem Figtree,sans-serif; white-space:nowrap; }
 .bl-note { position:fixed; left:0; right:0; bottom:0; z-index:6; margin:0; padding:.35rem 1rem .75rem; text-align:center;
-    font-size:.82rem; line-height:1.35; color:var(--ink); pointer-events:none; }
+    font-size:.82rem !important; line-height:1.35 !important; color:var(--ink); pointer-events:none; }
 
 /* example questions */
 [class*="st-key-ex_"] button { width:100%; height:100%; min-height:6.6rem; justify-content:flex-start; text-align:left;
@@ -110,6 +110,10 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline:3px solid
 [data-testid="stAlertContainer"] * { color:var(--ink); }
 [data-testid="stSidebar"] { background:#FFF3EB; }
 
+@media (min-width:761px) {   /* side panel open: move the pinned parts over with the page */
+    .stApp:not(:has([data-testid="stExpandSidebarButton"])) :is(.st-key-ask, .bl-note) { left:300px; }
+    .stApp:not(:has([data-testid="stExpandSidebarButton"])) .st-key-new_chat { left:320px; }
+}
 @media (max-width:1180px) { .bl-bg.calm img { opacity:.28; } }
 @media (max-width:760px) {
     [data-testid="stMainBlockContainer"] { padding-top:3.8rem; }
@@ -121,10 +125,9 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline:3px solid
     [class*="st-key-ex_"] button { min-height:0; padding:.75rem 1rem; }
     [data-testid="stChatMessage"] { padding:1.15rem; }
     [data-testid="stChatMessage"]:not(:has(.bl-user)) > img:first-child, [data-testid="stChatMessage"]:not(:has(.bl-user)) > div:first-child:not([data-testid="stChatMessageContent"]) { display:none; }
-    .bl-brand { display:none; }
-    .st-key-new_chat { left:60px; }
-    .st-key-ask { padding-bottom:3.7rem; }
-    .bl-note { text-align:left; padding-right:118px; font-size:.76rem; }  /* the free host puts its badge bottom right */
+    .st-key-new_chat { left:178px; }
+    .st-key-ask { padding-bottom:4.1rem; }
+    .bl-note { text-align:left; padding:.2rem 112px .5rem 1rem; font-size:.72rem !important; }  /* the free host puts its badge bottom right */
 }
 @media (prefers-reduced-motion:reduce) { .bl-bg img { animation:none; transform:rotate(var(--a,0deg)); } }
 </style>
@@ -132,11 +135,10 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline:3px solid
 
 
 def page(calm: bool, papers: int | str) -> None:
-    """Styles, floating objects, brand and the always-visible notice. `calm` = a conversation is open."""
+    """Styles, floating objects, and the always-visible notice. `calm` = a conversation is open."""
     imgs = "".join(f'<img class="{o.split(" ", 1)[1]}" src="app/static/{o.split()[0]}.webp" alt="">' for o in OBJECTS)
     count = f"{papers:,}" if isinstance(papers, int) else papers
-    brand = '<div class="bl-brand">BioLit</div>' if calm else ""
-    st.markdown(CSS + f'<div class="bl-bg{" calm" if calm else ""}" aria-hidden="true">{imgs}</div>{brand}'
+    st.markdown(CSS + f'<div class="bl-bg{" calm" if calm else ""}" aria-hidden="true">{imgs}</div>'
                 f'<p class="bl-note">Searches {count} open-access papers only. Not medical advice. '
                 'Please don’t enter personal data.</p>', unsafe_allow_html=True)
 

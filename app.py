@@ -18,6 +18,7 @@ from biolit.config import MissingKeyError, data_path, load_config, openrouter_ke
 from biolit.index import Index  # noqa: E402
 from biolit.llm import LLMError, OpenRouterLLM  # noqa: E402
 from biolit.qlog import log_flag, log_query  # noqa: E402
+from biolit.saved import SAVED_STATUSES, saved_questions, to_entry  # noqa: E402
 from biolit.ui import hero, link_markers, page, scroll_to_question  # noqa: E402
 
 st.set_page_config(page_title="BioLit Assistant", page_icon="static/cell.webp", layout="centered",
@@ -164,6 +165,7 @@ def main() -> None:
         st.rerun()
 
     cfg, idx, llm, checker = load_pipeline()
+    saved_slot = st.sidebar.container()  # filled last, once a new answer exists
     sidebar(cfg, manifest, idx.count())
 
     for old_q, a, aid in history:
@@ -185,6 +187,13 @@ def main() -> None:
             log_query(a, st.session_state["session_id"], aid, time.monotonic() - start)
             render(a, aid)
         history.append((q, a, aid))
+
+    newest = next((to_entry(a, aid) for _, a, aid in reversed(history) if a.status in SAVED_STATUSES), None)
+    with saved_slot:
+        opened = saved_questions(newest)
+    if opened:
+        st.session_state["history"] = [opened]
+        st.rerun()
 
 
 main()
