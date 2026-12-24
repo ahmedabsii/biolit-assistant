@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Do the references exist? The AI model alone vs the same model inside BioLit.
 
-For every factual/comparison question the model alone is asked to answer and list its references in full. Each one is
-looked up in Crossref. BioLit's cited papers (from eval/results/r<round>.json) are looked up in the same way.
+For every factual/comparison question, the model that wrote BioLit's answer is asked the same question alone and must
+list its references in full. Each one is looked up in Crossref. BioLit's cited papers (from eval/results/r<round>.json) are looked up in the same way.
 A reference is "matched" when a Crossref record has nearly the same title, the same first author and a year within 1.
 Not matched means no such record was found: the paper may be invented or real with wrong details.
 Writes eval/results/references_r<round>.md and .json. LLM answers are cached; finished questions cost no quota.
@@ -83,6 +83,7 @@ def main() -> int:
     rows, missing = [], []
     for r in cases:
         cid, q = r["case"]["id"], r["case"]["question"]
+        llm.models = [r["rag"]["model"]]  # the same model on both sides: free models differ a lot in this test
         try:
             res = llm.chat([{"role": "system", "content": PROMPT}, {"role": "user", "content": q}])
         except DailyLimitError as exc:
@@ -112,8 +113,7 @@ def main() -> int:
 
     md = [f"# Do the references exist? (Round {args.round})\n", (__doc__ or "").split("\n\n")[1].replace("\n", " ") + "\n",
           f"- Questions: {len(rows)} of {len(cases)}" + (f" (no answer from the model: {', '.join(missing)})" if missing else ""),
-          f"- Models: alone {', '.join(sorted({r['model'] for r in rows}))}; "
-          f"BioLit {', '.join(sorted({r['biolit_model'] for r in rows}))}\n",
+          f"- Same model on both sides of each question: {', '.join(sorted({r['model'] for r in rows}))}\n",
           "| | References that matched a real record |", "|---|---|",
           f"| The AI model alone | {total('alone')} |", f"| The model with BioLit | {total('biolit')} |",
           "\n## Every reference\n", "| Question | Side | Reference as given | Matched | Closest Crossref record |", "|---|---|---|---|---|"]
