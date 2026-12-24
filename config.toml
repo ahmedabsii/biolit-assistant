@@ -35,7 +35,7 @@ candidate_pool = 25        # nearest passages considered before the per-paper li
 [llm]
 base_url = "https://openrouter.ai/api/v1"
 # Tried in order. Free models are removed without notice: check_sources.py reports if one disappears.
-# Free models fail at times (Gemma: upstream rate limits; Nemotron: outages), so there are three to fall back on.
+# Free models fail at times (Gemma: upstream rate limits; Nemotron: outages), so there are several to fall back on.
 # Note: NVIDIA free endpoints may use prompts for training; prompts contain only the question + CC BY passages
 # (the medical filter refuses personal health questions before any AI call).
 models = [
@@ -47,7 +47,7 @@ models = [
 ]
 cooldown_s = 60            # a model that was rate-limited is skipped for this long
 # These cannot turn reasoning off: they get low effort and extra tokens, and the reasoning is not returned.
-reasoning_models = ["z-ai/glm-5.3:free"]
+reasoning_models = ["z-ai/glm-5.3:free", "prime-intellect/intellect-4:free"]
 temperature = 0
 max_tokens = 2000         # headroom: some free models still reason before answering
 max_requests_per_min = 15
