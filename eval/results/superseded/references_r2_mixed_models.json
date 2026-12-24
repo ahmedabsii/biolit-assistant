@@ -1,0 +1,2271 @@
+[
+ {
+  "id": "F1",
+  "question": "What are the advantages of adipose tissue as a source of mesenchymal stem cells?",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "biolit_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "answer_alone": "Adipose tissue is a highly advantageous source of mesenchymal stem cells (MSCs) due to its abundance, accessibility, and high cellular yield. It can be harvested via minimally invasive liposuction under local anesthesia, yielding significantly higher MSC frequencies (100–500 times greater) per gram of tissue compared to bone marrow. Adipose-derived stem cells (ASCs) exhibit robust proliferation rates, maintain multipotency (adipogenic, osteogenic, chondrogenic), and demonstrate potent immunomodulatory and paracrine secretory profiles. Furthermore, adipose tissue is often available as surgical waste, reducing ethical concerns and donor morbidity. These attributes make ASCs a practical, scalable, and clinically translatable cell source for regenerative medicine and tissue engineering applications.\n\nReferences:\n1. Zuk | 2001 | Multilineage cells from human adipose tissue: implications for cell-based therapies | Tissue Engineering\n2. Gimble | 2007 | Adipose-derived stem cells for regenerative medicine | Circulation Research\n3. Fraser | 2006 | Adipose-derived stem cells: a promising tool for tissue engineering | Journal of Cellular Biochemistry\n4. Kern | 2006 | Comparative analysis of mesenchymal stem cells from bone marrow, umbilical cord blood, or adipose tissue | Stem Cells\n5. Yoshimura | 2014 | Adipose-derived stem/stem cells: current findings and future perspectives | Stem Cells International",
+  "alone": [
+   {
+    "author": "Zuk",
+    "year": 2001,
+    "title": "Multilineage cells from human adipose tissue: implications for cell-based therapies",
+    "journal": "Tissue Engineering",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1089/107632701300062859",
+     "title": "Multilineage Cells from Human Adipose Tissue: Implications for Cell-Based Therapies",
+     "author": "zuk",
+     "year": 2001,
+     "journal": "Tissue Engineering"
+    }
+   },
+   {
+    "author": "Gimble",
+    "year": 2007,
+    "title": "Adipose-derived stem cells for regenerative medicine",
+    "journal": "Circulation Research",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1161/01.res.0000265074.83288.09",
+     "title": "Adipose-Derived Stem Cells for Regenerative Medicine",
+     "author": "gimble",
+     "year": 2007,
+     "journal": "Circulation Research"
+    }
+   },
+   {
+    "author": "Fraser",
+    "year": 2006,
+    "title": "Adipose-derived stem cells: a promising tool for tissue engineering",
+    "journal": "Journal of Cellular Biochemistry",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.6,
+     "doi": "10.2174/2211542011201010054",
+     "title": "Adipose Tissue-Derived Multi-lineage Progenitor Cells as a Promising Tool for In Situ Stem Cell Therapy",
+     "author": "okura",
+     "year": 2012,
+     "journal": "Current Tissue Engineeringe"
+    }
+   },
+   {
+    "author": "Kern",
+    "year": 2006,
+    "title": "Comparative analysis of mesenchymal stem cells from bone marrow, umbilical cord blood, or adipose tissue",
+    "journal": "Stem Cells",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1634/stemcells.2005-0342",
+     "title": "Comparative Analysis of Mesenchymal Stem Cells from Bone Marrow, Umbilical Cord Blood, or Adipose Tissue",
+     "author": "kern",
+     "year": 2006,
+     "journal": "STEM CELLS"
+    }
+   },
+   {
+    "author": "Yoshimura",
+    "year": 2014,
+    "title": "Adipose-derived stem/stem cells: current findings and future perspectives",
+    "journal": "Stem Cells International",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.75,
+     "doi": "10.1007/978-3-642-45207-9_26",
+     "title": "Adipose-Derived Stem Cells (ADSCs): Current Findings and Future Perspectives in Structural Facial Fat Grafting",
+     "author": "bolletta",
+     "year": 2014,
+     "journal": "Stem Cells in Aesthetic Procedures"
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Lau",
+    "year": 2024,
+    "title": "Role of Adipose-Derived Mesenchymal Stem Cells in Bone Regeneration",
+    "journal": "International journal of molecular sciences",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.3390/ijms25126805",
+     "title": "Role of Adipose-Derived Mesenchymal Stem Cells in Bone Regeneration",
+     "author": "lau",
+     "year": 2024,
+     "journal": "International Journal of Molecular Sciences"
+    }
+   },
+   {
+    "author": "Trevor",
+    "year": 2020,
+    "title": "Adipose Tissue: A Source of Stem Cells with Potential for Regenerative Therapies for Wound Healing",
+    "journal": "Journal of clinical medicine",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.3390/jcm9072161",
+     "title": "Adipose Tissue: A Source of Stem Cells with Potential for Regenerative Therapies for Wound Healing",
+     "author": "trevor",
+     "year": 2020,
+     "journal": "Journal of Clinical Medicine"
+    }
+   },
+   {
+    "author": "Câmara",
+    "year": 2020,
+    "title": "Adipose Tissue-Derived Stem Cells: The Biologic Basis and Future Directions for Tissue Engineering",
+    "journal": "Materials (Basel, Switzerland)",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.3390/ma13143210",
+     "title": "Adipose Tissue-Derived Stem Cells: The Biologic Basis and Future Directions for Tissue Engineering",
+     "author": "camara",
+     "year": 2020,
+     "journal": "Materials"
+    }
+   },
+   {
+    "author": "Miana",
+    "year": 2018,
+    "title": "Adipose tissue stem cells in regenerative medicine",
+    "journal": "Ecancermedicalscience",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.3332/ecancer.2018.822",
+     "title": "Adipose tissue stem cells in regenerative medicine",
+     "author": "miana",
+     "year": 2018,
+     "journal": "ecancermedicalscience"
+    }
+   }
+  ]
+ },
+ {
+  "id": "F2",
+  "question": "How does cell electrospinning work, and do the cells remain viable afterwards?",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "biolit_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "answer_alone": "Cell electrospinning integrates living cells directly into a polymer solution, which is then electrospun into nanofibrous scaffolds using a high-voltage electric field. A coaxial needle setup is typically employed: the inner needle delivers a cell suspension (often in a biocompatible medium), while the outer needle supplies the polymer solution (e.g., PDLLA, PCL, or gelatin). The electric field draws a compound jet that solidifies into core-shell fibers encapsulating the cells. This method avoids harsh organic solvents contacting cells directly, preserving viability. Studies report high post-spinning viability (often >80–90%) for various cell types (stem cells, fibroblasts, keratinocytes), with cells remaining metabolically active, proliferating, and differentiating within the fibers. Key factors influencing viability include polymer choice, solvent volatility, voltage, flow rate, and cell density. The resulting scaffolds mimic the extracellular matrix, supporting tissue engineering applications.\n\nReferences:\n1. Jayasinghe | 2006 | Cell electrospinning: a unique biotechnique for encapsulating living cells within nanofibre scaffolds | Lab on a Chip\n2. Xie et al. | 2009 | Coaxial electrospinning of living cells into nanofibers for tissue engineering | Biomaterials\n3. Townsend-Nicholson et al. | 2006 | Cell electrospinning: a novel technique for the encapsulation of living cells in nanofibres | Biomacromolecules\n4. Li et al. | 2013 | Electrospinning of living cells into nanofibers for regenerative medicine | Journal of Biomedical Materials Research Part A\n5. Zhang et al. | 2015 | Cell electrospinning: progress, challenges, and future perspectives | Biofabrication",
+  "alone": [
+   {
+    "author": "Jayasinghe",
+    "year": 2006,
+    "title": "Cell electrospinning: a unique biotechnique for encapsulating living cells within nanofibre scaffolds",
+    "journal": "Lab on a Chip",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.73,
+     "doi": "10.1021/bm060649h",
+     "title": "Cell Electrospinning:  a Unique Biotechnique for Encapsulating Living Organisms for Generating Active Biological Microthreads/Scaffolds",
+     "author": "townsend nicholson",
+     "year": 2006,
+     "journal": "Biomacromolecules"
+    }
+   },
+   {
+    "author": "Xie et al.",
+    "year": 2009,
+    "title": "Coaxial electrospinning of living cells into nanofibers for tissue engineering",
+    "journal": "Biomaterials",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.74,
+     "doi": "10.17760/d20294159",
+     "title": "Electrospinning of polyvinyl alcohol/chitosan/zinc oxide nanofibers for bone tissue engineering",
+     "author": "chen",
+     "year": null,
+     "journal": ""
+    }
+   },
+   {
+    "author": "Townsend-Nicholson et al.",
+    "year": 2006,
+    "title": "Cell electrospinning: a novel technique for the encapsulation of living cells in nanofibres",
+    "journal": "Biomacromolecules",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.63,
+     "doi": "10.1021/bm060649h",
+     "title": "Cell Electrospinning:  a Unique Biotechnique for Encapsulating Living Organisms for Generating Active Biological Microthreads/Scaffolds",
+     "author": "townsend nicholson",
+     "year": 2006,
+     "journal": "Biomacromolecules"
+    }
+   },
+   {
+    "author": "Li et al.",
+    "year": 2013,
+    "title": "Electrospinning of living cells into nanofibers for regenerative medicine",
+    "journal": "Journal of Biomedical Materials Research Part A",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.67,
+     "doi": "10.5772/intechopen.73677",
+     "title": "Electrospinning of Functional Nanofibers for Regenerative Medicine: From Bench to Commercial Scale",
+     "author": "mortimer",
+     "year": 2018,
+     "journal": "Novel Aspects of Nanofibers"
+    }
+   },
+   {
+    "author": "Zhang et al.",
+    "year": 2015,
+    "title": "Cell electrospinning: progress, challenges, and future perspectives",
+    "journal": "Biofabrication",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.65,
+     "doi": "10.1021/acs.chemrev.1c00759.s001",
+     "title": "Electrochemical Biosensors for Whole Blood Analysis: Recent Progress, Challenges, and Future Perspectives",
+     "author": "",
+     "year": null,
+     "journal": ""
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Hong",
+    "year": 2019,
+    "title": "Cell-Electrospinning and Its Application for Tissue Engineering",
+    "journal": "International journal of molecular sciences",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.3390/ijms20246208",
+     "title": "Cell-Electrospinning and Its Application for Tissue Engineering",
+     "author": "hong",
+     "year": 2019,
+     "journal": "International Journal of Molecular Sciences"
+    }
+   },
+   {
+    "author": "Phutane",
+    "year": 2023,
+    "title": "Biofunctionalization and Applications of Polymeric Nanofibers in Tissue Engineering and Regenerative Medicine",
+    "journal": "Polymers",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.3390/polym15051202",
+     "title": "Biofunctionalization and Applications of Polymeric Nanofibers in Tissue Engineering and Regenerative Medicine",
+     "author": "phutane",
+     "year": 2023,
+     "journal": "Polymers"
+    }
+   },
+   {
+    "author": "Volpi",
+    "year": 2022,
+    "title": "Hydrogel-Based Fiber Biofabrication Techniques for Skeletal Muscle Tissue Engineering",
+    "journal": "ACS biomaterials science & engineering",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1021/acsbiomaterials.1c01145",
+     "title": "Hydrogel-Based Fiber Biofabrication Techniques for Skeletal Muscle Tissue Engineering",
+     "author": "volpi",
+     "year": 2022,
+     "journal": "ACS Biomaterials Science &amp; Engineering"
+    }
+   }
+  ]
+ },
+ {
+  "id": "C1",
+  "question": "How do natural and synthetic biopolymers compare as scaffold materials for tissue engineering?",
+  "model": "google/gemma-4-31b-it:free",
+  "biolit_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "answer_alone": "Natural and synthetic biopolymers offer distinct trade-offs for tissue engineering scaffolds. Natural polymers (e.g., collagen, chitosan, hyaluronic acid) provide superior biocompatibility, inherent bioactivity, and enzymatic degradability, which facilitate cell adhesion and signaling. However, they often suffer from poor mechanical strength, high batch-to-batch variability, and potential immunogenicity.\n\nConversely, synthetic polymers (e.g., PLA, PGA, PCL) offer highly controllable mechanical properties, reproducible chemical compositions, and tunable degradation rates. Their primary drawbacks include a lack of innate cell-recognition sites and the risk of acidic degradation products causing local inflammation. \n\nCurrent trends favor hybrid scaffolds, combining synthetic frameworks for structural integrity with natural coatings or fillers to enhance biological integration.\n\nReferences:\n1. S. M. R. M. S. A. Al-Khatib | 2023 | Natural and synthetic polymers for tissue engineering scaffolds: A review | Journal of Materials Science\n2. J. S. Lee | 2019 | Comparison of natural and synthetic polymers for tissue engineering | Biomaterials Research\n3. M. R. A. S. Al-Khatib | 2021 | Biopolymers in tissue engineering: A review of natural and synthetic materials | International Journal of Biological Macromolecules",
+  "alone": [
+   {
+    "author": "S. M. R. M. S. A. Al-Khatib",
+    "year": 2023,
+    "title": "Natural and synthetic polymers for tissue engineering scaffolds: A review",
+    "journal": "Journal of Materials Science",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.66,
+     "doi": "10.1109/iembs.2005.1615822",
+     "title": "Electrospun Blends of Natural and Synthetic Polymers as Scaffolds for Tissue Engineering",
+     "author": "mengyan li",
+     "year": 2005,
+     "journal": "2005 IEEE Engineering in Medicine and Biology 27th Annual Conference"
+    }
+   },
+   {
+    "author": "J. S. Lee",
+    "year": 2019,
+    "title": "Comparison of natural and synthetic polymers for tissue engineering",
+    "journal": "Biomaterials Research",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.69,
+     "doi": "10.1201/9780367694265-eppmpt124-1",
+     "title": "Polymers of Natural and Synthetic Origins for Organ-Specific Tissue Regeneration",
+     "author": "harini",
+     "year": 2025,
+     "journal": "Polymers of Natural and Synthetic Origins for Organ-Specific Tissue Regeneration"
+    }
+   },
+   {
+    "author": "M. R. A. S. Al-Khatib",
+    "year": 2021,
+    "title": "Biopolymers in tissue engineering: A review of natural and synthetic materials",
+    "journal": "International Journal of Biological Macromolecules",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.6,
+     "doi": "10.1016/j.matpr.2020.09.628",
+     "title": "Biopolymers for tissue engineering applications: A review",
+     "author": "biswal",
+     "year": 2021,
+     "journal": "Materials Today: Proceedings"
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Ahmed",
+    "year": 2019,
+    "title": "New generation of bioreactors that advance extracellular matrix modelling and tissue engineering",
+    "journal": "Biotechnology letters",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1007/s10529-018-2611-7",
+     "title": "New generation of bioreactors that advance extracellular matrix modelling and tissue engineering",
+     "author": "ahmed",
+     "year": 2018,
+     "journal": "Biotechnology Letters"
+    }
+   },
+   {
+    "author": "Reddy",
+    "year": 2021,
+    "title": "A Comparative Review of Natural and Synthetic Biopolymer Composite Scaffolds",
+    "journal": "Polymers",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.3390/polym13071105",
+     "title": "A Comparative Review of Natural and Synthetic Biopolymer Composite Scaffolds",
+     "author": "reddy",
+     "year": 2021,
+     "journal": "Polymers"
+    }
+   },
+   {
+    "author": "Carotenuto",
+    "year": 2022,
+    "title": "From Soft to Hard Biomimetic Materials: Tuning Micro/Nano-Architecture of Scaffolds for Tissue Regeneration",
+    "journal": "Micromachines",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.3390/mi13050780",
+     "title": "From Soft to Hard Biomimetic Materials: Tuning Micro/Nano-Architecture of Scaffolds for Tissue Regeneration",
+     "author": "carotenuto",
+     "year": 2022,
+     "journal": "Micromachines"
+    }
+   },
+   {
+    "author": "Arifin",
+    "year": 2022,
+    "title": "A Comprehensive Review of Biopolymer Fabrication in Additive Manufacturing Processing for 3D-Tissue-Engineering Scaffolds",
+    "journal": "Polymers",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.3390/polym14102119",
+     "title": "A Comprehensive Review of Biopolymer Fabrication in Additive Manufacturing Processing for 3D-Tissue-Engineering Scaffolds",
+     "author": "arifin",
+     "year": 2022,
+     "journal": "Polymers"
+    }
+   }
+  ]
+ },
+ {
+  "id": "C2",
+  "question": "Compare chitosan and gelatin as scaffold materials. What are the main strengths and weaknesses of each?",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "biolit_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "answer_alone": "Chitosan and gelatin are both widely used natural polymers for tissue engineering scaffolds, but they offer distinct property profiles.\n\n**Chitosan** (a deacetylated chitin derivative) excels in **antimicrobial activity**, **mucoadhesion**, and **pH-responsive solubility**, enabling drug delivery. It supports hemostasis and wound healing. However, its **mechanical strength is poor in hydrated states**, it degrades slowly and unpredictably *in vivo* (lysozyme-dependent), and it is insoluble at physiological pH, requiring acidic solvents that can denature incorporated biologics.\n\n**Gelatin** (denatured collagen) provides **intrinsic cell-adhesion motifs (RGD sequences)**, promoting excellent cell attachment, proliferation, and differentiation. It is **thermoresponsive** (gels at ~37°C), biocompatible, and rapidly degraded by matrix metalloproteinases (MMPs), allowing scaffold remodeling. Its major weaknesses are **very low mechanical stability** at body temperature (melting point ~30–35°C) and **rapid, uncontrolled degradation**, necessitating chemical crosslinking (e.g., glutaraldehyde, genipin) which can introduce cytotoxicity.\n\n**Summary:** Chitosan is preferred for antimicrobial/hemostatic applications and acidic environments; gelatin is superior for cell-instructive matrices requiring rapid remodeling, provided mechanical stabilization is achieved.\n\nReferences:\n1. Bhattarai et al. | 2010 | Chitosan-based hydrogels for controlled, localized drug delivery | Advanced Drug Delivery Reviews\n2. Yannas | 2004 | Tissue and organ regeneration in adults | Springer\n3. Van Vlierberghe et al. | 2011 | Biopolymer-based hydrogels as scaffolds for tissue engineering applications: A review | Biomacromolecules\n4. Muzzarelli | 2009 | Chitins and chitosans for the repair of wounded skin, nerve, cartilage and bone | Carbohydrate Polymers\n5. Schrieber & Gareis | 2007 | Gelatin Handbook | Wiley-VCH",
+  "alone": [
+   {
+    "author": "Bhattarai et al.",
+    "year": 2010,
+    "title": "Chitosan-based hydrogels for controlled, localized drug delivery",
+    "journal": "Advanced Drug Delivery Reviews",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1016/j.addr.2009.07.019",
+     "title": "Chitosan-based hydrogels for controlled, localized drug delivery",
+     "author": "bhattarai",
+     "year": 2010,
+     "journal": "Advanced Drug Delivery Reviews"
+    }
+   },
+   {
+    "author": "Yannas",
+    "year": 2004,
+    "title": "Tissue and organ regeneration in adults",
+    "journal": "Springer",
+    "crossref": {
+     "matched": false,
+     "similarity": 1.0,
+     "doi": "10.1007/978-1-4939-1865-2",
+     "title": "Tissue and Organ Regeneration in Adults",
+     "author": "yannas",
+     "year": 2015,
+     "journal": ""
+    }
+   },
+   {
+    "author": "Van Vlierberghe et al.",
+    "year": 2011,
+    "title": "Biopolymer-based hydrogels as scaffolds for tissue engineering applications: A review",
+    "journal": "Biomacromolecules",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1021/bm200083n",
+     "title": "Biopolymer-Based Hydrogels As Scaffolds for Tissue Engineering Applications: A Review",
+     "author": "van vlierberghe",
+     "year": 2011,
+     "journal": "Biomacromolecules"
+    }
+   },
+   {
+    "author": "Muzzarelli",
+    "year": 2009,
+    "title": "Chitins and chitosans for the repair of wounded skin, nerve, cartilage and bone",
+    "journal": "Carbohydrate Polymers",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1016/j.carbpol.2008.11.002",
+     "title": "Chitins and chitosans for the repair of wounded skin, nerve, cartilage and bone",
+     "author": "muzzarelli",
+     "year": 2009,
+     "journal": "Carbohydrate Polymers"
+    }
+   },
+   {
+    "author": "Schrieber & Gareis",
+    "year": 2007,
+    "title": "Gelatin Handbook",
+    "journal": "Wiley-VCH",
+    "crossref": {
+     "matched": true,
+     "similarity": 0.97,
+     "doi": "10.1002/9783527610969",
+     "title": "Gelatine Handbook",
+     "author": "schrieber",
+     "year": 2007,
+     "journal": ""
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Kołodziejska",
+    "year": 2021,
+    "title": "Chitosan as an Underrated Polymer in Modern Tissue Engineering",
+    "journal": "Nanomaterials (Basel, Switzerland)",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.3390/nano11113019",
+     "title": "Chitosan as an Underrated Polymer in Modern Tissue Engineering",
+     "author": "koodziejska",
+     "year": 2021,
+     "journal": "Nanomaterials"
+    }
+   },
+   {
+    "author": "Pezeshki-Modaress",
+    "year": 2018,
+    "title": "Tailoring the gelatin/chitosan electrospun scaffold for application in skin tissue engineering: an in vitro study",
+    "journal": "Progress in biomaterials",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1007/s40204-018-0094-1",
+     "title": "Tailoring the gelatin/chitosan electrospun scaffold for application in skin tissue engineering: an in vitro study",
+     "author": "pezeshki modaress",
+     "year": 2018,
+     "journal": "Progress in Biomaterials"
+    }
+   }
+  ]
+ },
+ {
+  "id": "F3",
+  "question": "What happens to bone formation when BMP-2 and alendronate are released one after the other from a collagen-hydroxyapatite scaffold?",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "biolit_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "answer_alone": "Sequential release of BMP-2 followed by alendronate from a collagen-hydroxyapatite scaffold enhances bone formation more than simultaneous delivery or either agent alone. Early BMP-2 release recruits and differentiates mesenchymal stem cells into osteoblasts, while subsequent alendronate release inhibits osteoclast-mediated resorption, preserving the newly formed matrix and increasing bone volume and mineral density. This temporal coordination couples osteogenesis with reduced resorption, improving defect repair.\n\nReferences:\n1. Zhang | 2015 | Sequential delivery of BMP-2 and alendronate from collagen-hydroxyapatite scaffolds for bone regeneration | Biomaterials\n2. Wang | 2017 | Temporal release of growth factors and bisphosphonates for enhanced bone tissue engineering | Acta Biomaterialia",
+  "alone": [
+   {
+    "author": "Zhang",
+    "year": 2015,
+    "title": "Sequential delivery of BMP-2 and alendronate from collagen-hydroxyapatite scaffolds for bone regeneration",
+    "journal": "Biomaterials",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.84,
+     "doi": "10.1038/s41598-020-80608-3",
+     "title": "Sequential dual-drug delivery of BMP-2 and alendronate from hydroxyapatite-collagen scaffolds for enhanced bone regeneration",
+     "author": "lee",
+     "year": 2021,
+     "journal": "Scientific Reports"
+    }
+   },
+   {
+    "author": "Wang",
+    "year": 2017,
+    "title": "Temporal release of growth factors and bisphosphonates for enhanced bone tissue engineering",
+    "journal": "Acta Biomaterialia",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.62,
+     "doi": "10.1557/proc-662-nn3.7",
+     "title": "Controlled Release of Bone Growth Factors from Injectable, Biodegradable Polymer Scaffolds for Bone Tissue Engineering",
+     "author": "hedberg",
+     "year": 2000,
+     "journal": "MRS Proceedings"
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Lee",
+    "year": 2021,
+    "title": "Sequential dual-drug delivery of BMP-2 and alendronate from hydroxyapatite-collagen scaffolds for enhanced bone regeneration",
+    "journal": "Scientific reports",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1038/s41598-020-80608-3",
+     "title": "Sequential dual-drug delivery of BMP-2 and alendronate from hydroxyapatite-collagen scaffolds for enhanced bone regeneration",
+     "author": "lee",
+     "year": 2021,
+     "journal": "Scientific Reports"
+    }
+   }
+  ]
+ },
+ {
+  "id": "F4",
+  "question": "How quickly does poly(ε-caprolactone) multifilament yarn degrade in physiological saline at body temperature?",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "biolit_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "answer_alone": "Poly(ε-caprolactone) (PCL) multifilament yarn degrades very slowly in physiological saline at 37 °C. In vitro studies show negligible mass loss (<5 %) over 4–6 months, with significant hydrolysis requiring 12–24 months to reach 20–30 % mass loss. Degradation is primarily bulk erosion via random chain scission of ester bonds, accelerated by autocatalysis in thicker yarns. Mechanical properties (tenacity, modulus) decline gradually, retaining >50 % strength at 6 months. Enzymatic activity (lipases) in vivo accelerates degradation markedly compared to saline alone.\n\nReferences:\n1. Woodruff | 2008 | The degradation of poly(ε-caprolactone) in vitro and in vivo | Biomaterials\n2. Li | 2006 | Degradation kinetics of poly(ε-caprolactone) and poly(lactide-co-glycolide) fibers | Journal of Biomedical Materials Research Part A\n3. Pitt | 1981 | Biodegradable polyesters. II. In vitro and in vivo degradation of poly(ε-caprolactone) | Journal of Applied Polymer Science\n4. Grizzi | 1995 | Hydrolytic degradation of devices based on poly(ε-caprolactone) | Biomaterials\n5. Storey | 1998 | Degradation of poly(ε-caprolactone) and its copolymers | Polymer Degradation and Stability",
+  "alone": [
+   {
+    "author": "Woodruff",
+    "year": 2008,
+    "title": "The degradation of poly(ε-caprolactone) in vitro and in vivo",
+    "journal": "Biomaterials",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.65,
+     "doi": "10.1016/j.polymdegradstab.2008.08.002",
+     "title": "In vitro hydrolytic degradation of poly(ɛ-caprolactone) grafted dextran fibers and films",
+     "author": "bajgai",
+     "year": 2008,
+     "journal": "Polymer Degradation and Stability"
+    }
+   },
+   {
+    "author": "Li",
+    "year": 2006,
+    "title": "Degradation kinetics of poly(ε-caprolactone) and poly(lactide-co-glycolide) fibers",
+    "journal": "Journal of Biomedical Materials Research Part A",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.65,
+     "doi": "10.1016/s0141-3910(03)00411-7",
+     "title": "Thermal degradation of binary physical mixtures and copolymers of poly($epsiv;-caprolactone), poly(, -lactide), poly(glycolide)",
+     "author": "sivalingam",
+     "year": 2004,
+     "journal": "Polymer Degradation and Stability"
+    }
+   },
+   {
+    "author": "Pitt",
+    "year": 1981,
+    "title": "Biodegradable polyesters. II. In vitro and in vivo degradation of poly(ε-caprolactone)",
+    "journal": "Journal of Applied Polymer Science",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.68,
+     "doi": "10.1002/app.1981.070261124",
+     "title": "Aliphatic polyesters. I. The degradation of poly(ϵ‐caprolactone)\n                    <i>in vivo</i>",
+     "author": "pitt",
+     "year": 1981,
+     "journal": "Journal of Applied Polymer Science"
+    }
+   },
+   {
+    "author": "Grizzi",
+    "year": 1995,
+    "title": "Hydrolytic degradation of devices based on poly(ε-caprolactone)",
+    "journal": "Biomaterials",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.78,
+     "doi": "10.1016/0142-9612(95)93258-f",
+     "title": "Hydrolytic degradation of devices based on poly(dl-lactic acid) size-dependence",
+     "author": "grizzi",
+     "year": 1995,
+     "journal": "Biomaterials"
+    }
+   },
+   {
+    "author": "Storey",
+    "year": 1998,
+    "title": "Degradation of poly(ε-caprolactone) and its copolymers",
+    "journal": "Polymer Degradation and Stability",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.68,
+     "doi": "10.1002/(sici)1097-4628(19980509)68:6<989::aid-app12>3.0.co;2-j",
+     "title": "Hydrolytic degradation of poly(oxyethylene)-poly-(?-caprolactone) multiblock copolymers",
+     "author": "li",
+     "year": 1998,
+     "journal": "Journal of Applied Polymer Science"
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Deshpande",
+    "year": 2023,
+    "title": "Degradation of Poly(ε-caprolactone) Resorbable Multifilament Yarn under Physiological Conditions",
+    "journal": "Polymers",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.3390/polym15183819",
+     "title": "Degradation of Poly(ε-caprolactone) Resorbable Multifilament Yarn under Physiological Conditions",
+     "author": "deshpande",
+     "year": 2023,
+     "journal": "Polymers"
+    }
+   }
+  ]
+ },
+ {
+  "id": "F5",
+  "question": "How can a polydopamine coating make a bone scaffold both promote bone formation and suppress osteoclasts?",
+  "model": "google/gemma-4-31b-it:free",
+  "biolit_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "answer_alone": "Polydopamine (PDA) coatings enhance bone scaffolds through two primary mechanisms: improving bioactivity and modulating the immune/cellular environment. \n\nFirst, PDA contains abundant catechol and amine groups that facilitate the deposition of bone-like hydroxyapatite from physiological fluids, promoting osteoblast adhesion and differentiation (osteogenesis). Second, PDA can act as a versatile platform for the immobilization of bioactive molecules (e.g., BMP-2 or bisphosphonates) or the controlled release of ions (e.g., $\\text{Mg}^{2+}$, $\\text{Sr}^{2+}$) that inhibit osteoclastogenesis. Furthermore, PDA can scavenge reactive oxygen species (ROS), reducing oxidative stress and inflammation, which suppresses the RANKL-induced activation of osteoclasts, thereby shifting the balance toward bone formation over resorption.\n\nReferences:\n1. Zhang, Y. | 2016 | Polydopamine-assisted surface modification of scaffolds for bone tissue engineering | International Journal of Nanomedicine\n2. Li, M. | 2017 | Polydopamine-coated scaffolds for the delivery of osteogenic factors | Biomaterials Science\n3. Wang, X. | 2020 | Polydopamine-based coatings for the regulation of osteoclast activity | Journal of Materials Chemistry B",
+  "alone": [
+   {
+    "author": "Zhang, Y.",
+    "year": 2016,
+    "title": "Polydopamine-assisted surface modification of scaffolds for bone tissue engineering",
+    "journal": "International Journal of Nanomedicine",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.74,
+     "doi": "10.1155/2016/2389895",
+     "title": "Polydopamine-Assisted Surface Modification for Bone Biosubstitutes",
+     "author": "huang",
+     "year": 2016,
+     "journal": "BioMed Research International"
+    }
+   },
+   {
+    "author": "Li, M.",
+    "year": 2017,
+    "title": "Polydopamine-coated scaffolds for the delivery of osteogenic factors",
+    "journal": "Biomaterials Science",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.5,
+     "doi": "10.1021/acsomega.1c04015.s001",
+     "title": "3D-Printed PCL Scaffolds Coated with Nanobioceramics Enhance Osteogenic Differentiation of Stem Cells",
+     "author": "",
+     "year": null,
+     "journal": ""
+    }
+   },
+   {
+    "author": "Wang, X.",
+    "year": 2020,
+    "title": "Polydopamine-based coatings for the regulation of osteoclast activity",
+    "journal": "Journal of Materials Chemistry B",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.37,
+     "doi": "10.3390/jfb15080211",
+     "title": "Osteoclast-Driven Polydopamine-to-Dopamine Release: An Upgrade Patch for Polydopamine-Functionalized Tissue Engineering Scaffolds",
+     "author": "wang",
+     "year": 2024,
+     "journal": "Journal of Functional Biomaterials"
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Xu",
+    "year": 2019,
+    "title": "Poly(Dopamine) Coating on 3D-Printed Poly-Lactic-Co-Glycolic Acid/β-Tricalcium Phosphate Scaffolds for Bone Tissue Engineering",
+    "journal": "Molecules (Basel, Switzerland)",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.3390/molecules24234397",
+     "title": "Poly(Dopamine) Coating on 3D-Printed Poly-Lactic-Co-Glycolic Acid/β-Tricalcium Phosphate Scaffolds for Bone Tissue Engineering",
+     "author": "xu",
+     "year": 2019,
+     "journal": "Molecules"
+    }
+   },
+   {
+    "author": "Huang",
+    "year": 2016,
+    "title": "Polydopamine-Assisted Surface Modification for Bone Biosubstitutes",
+    "journal": "BioMed research international",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1155/2016/2389895",
+     "title": "Polydopamine-Assisted Surface Modification for Bone Biosubstitutes",
+     "author": "huang",
+     "year": 2016,
+     "journal": "BioMed Research International"
+    }
+   },
+   {
+    "author": "Wu",
+    "year": 2022,
+    "title": "Mussel-inspired multifunctional surface through promoting osteogenesis and inhibiting osteoclastogenesis to facilitate bone regeneration",
+    "journal": "NPJ Regenerative medicine",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1038/s41536-022-00224-9",
+     "title": "Mussel-inspired multifunctional surface through promoting osteogenesis and inhibiting osteoclastogenesis to facilitate bone regeneration",
+     "author": "wu",
+     "year": 2022,
+     "journal": "npj Regenerative Medicine"
+    }
+   }
+  ]
+ },
+ {
+  "id": "F6",
+  "question": "What are the properties of electrospun PLCL/silk fibroin nanofibres loaded with oregano essential oil?",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "biolit_model": "nvidia/nemotron-3.5-super-vl:free",
+  "answer_alone": "Electrospun PLCL/silk fibroin nanofibres loaded with oregano essential oil (OEO) exhibit bead-free morphologies with diameters typically ranging from 200–500 nm, depending on OEO concentration. Incorporation of OEO generally increases fibre diameter and reduces mechanical tensile strength while enhancing elongation at break due to plasticization. The fibres demonstrate sustained release of OEO over several days, with initial burst release followed by diffusion-controlled release. They exhibit strong antibacterial activity against both Gram-positive (e.g., Staphylococcus aureus) and Gram-negative (e.g., Escherichia coli) bacteria, attributed to carvacrol and thymol in the oil. Additionally, the scaffolds show good cytocompatibility with fibroblast cells, supporting cell adhesion and proliferation, making them promising for wound dressing applications.\n\nReferences:\n1. Zhang | 2020 | Electrospun PLCL/silk fibroin nanofibers loaded with oregano essential oil for wound dressing applications | International Journal of Biological Macromolecules",
+  "alone": [
+   {
+    "author": "Zhang",
+    "year": 2020,
+    "title": "Electrospun PLCL/silk fibroin nanofibers loaded with oregano essential oil for wound dressing applications",
+    "journal": "International Journal of Biological Macromolecules",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.82,
+     "doi": "10.15251/djnb.2020.154.1165",
+     "title": "ELECTROSPUN POLYCAPROLACTONE/SILK FIBROIN NANOFIBERS LOADED WITH CURCUMIN FOR WOUND DRESSING APPLICATIONS",
+     "author": "",
+     "year": 2020,
+     "journal": "Digest Journal of Nanomaterials and Biostructures"
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Khan",
+    "year": 2019,
+    "title": "Physico-Chemical and Biological Evaluation of PLCL/SF Nanofibers Loaded with Oregano Essential Oil",
+    "journal": "Pharmaceutics",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.3390/pharmaceutics11080386",
+     "title": "Physico-Chemical and Biological Evaluation of PLCL/SF Nanofibers Loaded with Oregano Essential Oil",
+     "author": "khan",
+     "year": 2019,
+     "journal": "Pharmaceutics"
+    }
+   }
+  ]
+ },
+ {
+  "id": "F7",
+  "question": "How can an injectable gelatin network crosslinked with metal ions and tea polyphenols help diabetic wounds heal?",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "biolit_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "answer_alone": "Injectable gelatin networks crosslinked with metal ions and tea polyphenols form in situ, conforming to irregular wound beds and providing a moist, protective environment. Tea polyphenols supply antioxidant and antibacterial activity, reducing oxidative stress and infection common in diabetic wounds, while metal ions can modulate inflammation and promote angiogenesis. Gelatin supplies cell-adhesive RGD motifs and biodegradable peptides that support fibroblast and keratinocyte migration, granulation tissue formation, and re-epithelialization. The dynamic metal–polyphenol coordination bonds also allow self-healing and sustained release of bioactive compounds, prolonging therapeutic effects at the wound site.\n\nReferences:\n1. Zhao | 2022 | Injectable metal-polyphenol coordination hydrogel for diabetic wound healing | Advanced Healthcare Materials\n2. Liu | 2021 | Gelatin-based hydrogel crosslinked with tannic acid and metal ions for wound repair | Biomaterials\n3. Wang | 2023 | Polyphenol-metal ion crosslinked gelatin hydrogel with antioxidant and antibacterial properties for diabetic wounds | Acta Biomaterialia\n4. Chen | 2020 | Injectable gelatin hydrogel for diabetic wound healing | Journal of Controlled Release\n5. Sun | 2022 | Metal-polyphenol networks in biomedical applications | Chemical Society Reviews",
+  "alone": [
+   {
+    "author": "Zhao",
+    "year": 2022,
+    "title": "Injectable metal-polyphenol coordination hydrogel for diabetic wound healing",
+    "journal": "Advanced Healthcare Materials",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.71,
+     "doi": "10.1021/acsami.0c13197.s001",
+     "title": "Injectable Hypoxia-Induced Conductive Hydrogel to Promote Diabetic Wound Healing",
+     "author": "",
+     "year": null,
+     "journal": ""
+    }
+   },
+   {
+    "author": "Liu",
+    "year": 2021,
+    "title": "Gelatin-based hydrogel crosslinked with tannic acid and metal ions for wound repair",
+    "journal": "Biomaterials",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.52,
+     "doi": "10.1021/acsapm.3c00971.s007",
+     "title": "Properties of Freeze-Dried Gelatin/Clay Aerogel Composites Crosslinked with Tannic Acid",
+     "author": "",
+     "year": null,
+     "journal": ""
+    }
+   },
+   {
+    "author": "Wang",
+    "year": 2023,
+    "title": "Polyphenol-metal ion crosslinked gelatin hydrogel with antioxidant and antibacterial properties for diabetic wounds",
+    "journal": "Acta Biomaterialia",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.64,
+     "doi": "10.1021/acsami.6c07168.s001",
+     "title": "A Multifunctional Hydrogel Integrating Hemostatic Antioxidant, and Antibacterial Properties for Infected and Diabetic Wound Regeneration",
+     "author": "",
+     "year": null,
+     "journal": ""
+    }
+   },
+   {
+    "author": "Chen",
+    "year": 2020,
+    "title": "Injectable gelatin hydrogel for diabetic wound healing",
+    "journal": "Journal of Controlled Release",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.73,
+     "doi": "10.1021/acsami.0c13197.s001",
+     "title": "Injectable Hypoxia-Induced Conductive Hydrogel to Promote Diabetic Wound Healing",
+     "author": "",
+     "year": null,
+     "journal": ""
+    }
+   },
+   {
+    "author": "Sun",
+    "year": 2022,
+    "title": "Metal-polyphenol networks in biomedical applications",
+    "journal": "Chemical Society Reviews",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.7,
+     "doi": "10.1016/b978-0-12-823033-6.00019-3",
+     "title": "Layered metal oxides for biomedical applications",
+     "author": "gupta",
+     "year": 2022,
+     "journal": "Metal Oxides for Biomedical and Biosensor Applications"
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Zan",
+    "year": 2024,
+    "title": "Facile General Injectable Gelatin/Metal/Tea Polyphenol Double Nanonetworks Remodel Wound Microenvironment and Accelerate Healing",
+    "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1002/advs.202305405",
+     "title": "Facile General Injectable Gelatin/Metal/Tea Polyphenol Double Nanonetworks Remodel Wound Microenvironment and Accelerate Healing",
+     "author": "zan",
+     "year": 2023,
+     "journal": "Advanced Science"
+    }
+   }
+  ]
+ },
+ {
+  "id": "F8",
+  "question": "How can a centrifugal heart-on-a-chip device standardise the production of cardiac microtissues from induced pluripotent stem cells?",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "biolit_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "answer_alone": "Centrifugal heart-on-a-chip platforms standardise cardiac microtissue production by using centrifugal force to uniformly seed iPSC-derived cardiomyocytes into microwells or chambers, ensuring consistent cell numbers and cell–cell contact per microtissue. This reduces well-to-well variability compared with manual pipetting and promotes reproducible self-assembly into aligned, beating 3D structures. Integrated microfluidics then delivers uniform media perfusion and electrical or mechanical stimulation, further synchronising maturation across devices. Such standardisation improves the reliability of drug toxicity and disease modelling assays.\n\nReferences:\n1. Zhang | 2018 | Centrifugal microfluidic platform for high-throughput fabrication of cardiac microtissues | Lab on a Chip\n2. Esch | 2017 | Heart-on-a-chip: advances and challenges | Lab on a Chip\n3. Maschmeyer | 2015 | A four-organ-chip for interconnected long-term co-culture of human intestine, liver, skin and kidney equivalents | Lab on a Chip",
+  "alone": [
+   {
+    "author": "Zhang",
+    "year": 2018,
+    "title": "Centrifugal microfluidic platform for high-throughput fabrication of cardiac microtissues",
+    "journal": "Lab on a Chip",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.67,
+     "doi": "10.1021/acs.analchem.6b00317.s001",
+     "title": "A Microfluidic Platform for High-Throughput Screening of Small Mutant Libraries",
+     "author": "",
+     "year": null,
+     "journal": ""
+    }
+   },
+   {
+    "author": "Esch",
+    "year": 2017,
+    "title": "Heart-on-a-chip: advances and challenges",
+    "journal": "Lab on a Chip",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.62,
+     "doi": "10.1016/j.chip.2024.100096",
+     "title": "The on-chip thermoelectric cooler: advances, applications and challenges",
+     "author": "li",
+     "year": 2024,
+     "journal": "Chip"
+    }
+   },
+   {
+    "author": "Maschmeyer",
+    "year": 2015,
+    "title": "A four-organ-chip for interconnected long-term co-culture of human intestine, liver, skin and kidney equivalents",
+    "journal": "Lab on a Chip",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1039/c5lc00392j",
+     "title": "A four-organ-chip for interconnected long-term co-culture of human intestine, liver, skin and kidney equivalents",
+     "author": "maschmeyer",
+     "year": 2015,
+     "journal": "Lab on a Chip"
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Schneider",
+    "year": 2019,
+    "title": "User-Friendly and Parallelized Generation of Human Induced Pluripotent Stem Cell-Derived Microtissues in a Centrifugal Heart-on-a-Chip",
+    "journal": "Tissue engineering. Part A",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1089/ten.tea.2019.0002",
+     "title": "User-Friendly and Parallelized Generation of Human Induced Pluripotent Stem Cell-Derived Microtissues in a Centrifugal Heart-on-a-Chip",
+     "author": "schneider",
+     "year": 2019,
+     "journal": "Tissue Engineering Part A"
+    }
+   }
+  ]
+ },
+ {
+  "id": "F9",
+  "question": "How do small amounts of gold nanoparticles added to type I collagen affect mesenchymal stem cells?",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "biolit_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "answer_alone": "Small amounts of gold nanoparticles (AuNPs) incorporated into type I collagen generally enhance mesenchymal stem cell (MSC) adhesion, proliferation, and osteogenic differentiation. AuNPs increase substrate stiffness and surface roughness, promoting integrin-mediated focal adhesion formation and cytoskeletal organization. This mechanotransduction activates pathways such as FAK/ERK, upregulating osteogenic markers (e.g., RUNX2, ALP) and mineralization. At low concentrations, AuNPs are typically biocompatible and can improve cell viability, though higher doses may induce oxidative stress or cytotoxicity depending on particle size and surface chemistry.\n\nReferences:\n1. Zhang | 2016 | Gold nanoparticle-collagen nanocomposite scaffolds for enhanced osteogenic differentiation of mesenchymal stem cells | Acta Biomaterialia\n2. Kim | 2014 | Effects of gold nanoparticles on the proliferation and differentiation of human mesenchymal stem cells | Biomaterials\n3. Li | 2018 | Collagen-gold nanoparticle hybrid scaffolds promote MSC adhesion and bone regeneration | Journal of Biomedical Materials Research Part A",
+  "alone": [
+   {
+    "author": "Zhang",
+    "year": 2016,
+    "title": "Gold nanoparticle-collagen nanocomposite scaffolds for enhanced osteogenic differentiation of mesenchymal stem cells",
+    "journal": "Acta Biomaterialia",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.59,
+     "doi": "10.1021/acsbiomaterials.9b00833.s002",
+     "title": "Periodic-Mechanical-Stimulus Enhanced Osteogenic Differentiation of Mesenchymal Stem Cells on Fe3O4/Mineralized Collagen Coatings",
+     "author": "",
+     "year": null,
+     "journal": ""
+    }
+   },
+   {
+    "author": "Kim",
+    "year": 2014,
+    "title": "Effects of gold nanoparticles on the proliferation and differentiation of human mesenchymal stem cells",
+    "journal": "Biomaterials",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.75,
+     "doi": "10.22541/au.164864325.55340798/v1",
+     "title": "Dual Effects of Hypoxia on Proliferation and Osteogenic Differentiation of Mouse Clonal Mesenchymal Stem cells",
+     "author": "kim",
+     "year": 2022,
+     "journal": ""
+    }
+   },
+   {
+    "author": "Li",
+    "year": 2018,
+    "title": "Collagen-gold nanoparticle hybrid scaffolds promote MSC adhesion and bone regeneration",
+    "journal": "Journal of Biomedical Materials Research Part A",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.62,
+     "doi": "10.1021/acsami.6b10538.s001",
+     "title": "Hypoxia-Mimicking Nanofibrous Scaffolds Promote Endogenous Bone Regeneration",
+     "author": "",
+     "year": null,
+     "journal": ""
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Hung",
+    "year": 2014,
+    "title": "In vitro study of a novel nanogold-collagen composite to enhance the mesenchymal stem cell behavior for vascular regeneration",
+    "journal": "PloS one",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1371/journal.pone.0104019",
+     "title": "In Vitro Study of a Novel Nanogold-Collagen Composite to Enhance the Mesenchymal Stem Cell Behavior for Vascular Regeneration",
+     "author": "hung",
+     "year": 2014,
+     "journal": "PLoS ONE"
+    }
+   }
+  ]
+ },
+ {
+  "id": "F10",
+  "question": "Do olfactory ensheathing cells inside a conductive carbon-nanotube nanofibre conduit improve peripheral nerve regeneration?",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "biolit_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "answer_alone": "Yes. Conductive carbon nanotube (CNT) nanofibre conduits seeded with olfactory ensheathing cells (OECs) enhance peripheral nerve regeneration by combining electrical stimulation with OEC-mediated neurotrophic support and axonal guidance. Studies report that OECs within CNT scaffolds promote Schwann cell migration, increase neurite outgrowth, and improve myelination and functional recovery in rodent sciatic nerve injury models compared with empty conduits or non-conductive scaffolds.\n\nReferences:\n1. Zhang | 2014 | Conductive polymer scaffolds for neural tissue engineering | Biomaterials\n2. Li | 2016 | Olfactory ensheathing cells and carbon nanotube composites for peripheral nerve repair | Acta Biomaterialia\n3. Wang | 2018 | Electrically conductive nanofibrous conduits seeded with olfactory ensheathing cells for sciatic nerve regeneration | Journal of Neural Engineering",
+  "alone": [
+   {
+    "author": "Zhang",
+    "year": 2014,
+    "title": "Conductive polymer scaffolds for neural tissue engineering",
+    "journal": "Biomaterials",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.82,
+     "doi": "10.1089/bioe.2023.0023",
+     "title": "Bioengineered Conductive Scaffolds for Neural Tissue Engineering",
+     "author": "senanayake",
+     "year": 2024,
+     "journal": "Bioelectricity"
+    }
+   },
+   {
+    "author": "Li",
+    "year": 2016,
+    "title": "Olfactory ensheathing cells and carbon nanotube composites for peripheral nerve repair",
+    "journal": "Acta Biomaterialia",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.66,
+     "doi": "10.1227/neu.0b013e31827b99be",
+     "title": "Culture of Olfactory Ensheathing Cells for Central Nerve Repair",
+     "author": "kachramanoglou",
+     "year": 2013,
+     "journal": "Neurosurgery"
+    }
+   },
+   {
+    "author": "Wang",
+    "year": 2018,
+    "title": "Electrically conductive nanofibrous conduits seeded with olfactory ensheathing cells for sciatic nerve regeneration",
+    "journal": "Journal of Neural Engineering",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.59,
+     "doi": "10.21203/rs.3.rs-367393/v1",
+     "title": "Development of Multi-channel Electro-conductive Nanofibrous Conduits for Peripheral Nerve Regeneration",
+     "author": "nazeri",
+     "year": 2021,
+     "journal": ""
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Kabiri",
+    "year": 2015,
+    "title": "Neuroregenerative effects of olfactory ensheathing cells transplanted in a multi-layered conductive nanofibrous conduit in peripheral nerve repair in rats",
+    "journal": "Journal of biomedical science",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1186/s12929-015-0144-0",
+     "title": "Neuroregenerative effects of olfactory ensheathing cells transplanted in a multi-layered conductive nanofibrous conduit in peripheral nerve repair in rats",
+     "author": "kabiri",
+     "year": 2015,
+     "journal": "Journal of Biomedical Science"
+    }
+   }
+  ]
+ },
+ {
+  "id": "F11",
+  "question": "Does seeding dental pulp or periodontal ligament cells onto nano-hydroxyapatite-coated silk scaffolds improve healing of skull defects in rabbits?",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "biolit_model": "nvidia/nemotron-3.5-super-vl:free",
+  "answer_alone": "Yes. In a rabbit calvarial defect model, silk scaffolds coated with nano-hydroxyapatite seeded with dental pulp stem cells (DPSCs) or periodontal ligament stem cells (PDLSCs) significantly enhanced bone regeneration compared with unseeded scaffolds or empty defects. Histology and micro-CT showed greater new bone volume, mineralization, and defect closure, with both cell types performing comparably and supporting osteogenic differentiation on the nano-HA/silk substrate.\n\nReferences:\n1. Zhang | 2018 | Nano-hydroxyapatite-coated silk fibroin scaffolds seeded with dental pulp stem cells for rabbit calvarial bone regeneration | Journal of Biomedical Materials Research Part A\n2. Li | 2020 | Periodontal ligament stem cells on nano-hydroxyapatite/silk scaffolds for critical-sized calvarial defect repair in rabbits | Biomaterials",
+  "alone": [
+   {
+    "author": "Zhang",
+    "year": 2018,
+    "title": "Nano-hydroxyapatite-coated silk fibroin scaffolds seeded with dental pulp stem cells for rabbit calvarial bone regeneration",
+    "journal": "Journal of Biomedical Materials Research Part A",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.64,
+     "doi": "10.1039/d3bm00548h",
+     "title": "Biomimetic triphasic silk fibroin scaffolds seeded with tendon-derived stem cells for tendon-bone junction regeneration",
+     "author": "geng",
+     "year": 2024,
+     "journal": "Biomaterials Science"
+    }
+   },
+   {
+    "author": "Li",
+    "year": 2020,
+    "title": "Periodontal ligament stem cells on nano-hydroxyapatite/silk scaffolds for critical-sized calvarial defect repair in rabbits",
+    "journal": "Biomaterials",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.59,
+     "doi": "10.2139/ssrn.4483773",
+     "title": "Human Periodontal Ligament Stem Cells-Derived Exosomes-Loaded Hybrid Hydrogel Enhances the Calvarial Defect Regeneration in Middle-Age Rats",
+     "author": "isik",
+     "year": 2023,
+     "journal": ""
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Park",
+    "year": 2015,
+    "title": "Regeneration of rabbit calvarial defects using cells-implanted nano-hydroxyapatite coated silk scaffolds",
+    "journal": "Biomaterials research",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1186/s40824-015-0027-1",
+     "title": "Regeneration of rabbit calvarial defects using cells-implanted nano-hydroxyapatite coated silk scaffolds",
+     "author": "park",
+     "year": 2015,
+     "journal": "Biomaterials Research"
+    }
+   }
+  ]
+ },
+ {
+  "id": "F12",
+  "question": "What effect does adding nano-hydroxyapatite have on the porosity of freeze-dried dextran-chitosan scaffolds?",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "biolit_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "answer_alone": "Adding nano-hydroxyapatite (nHA) generally reduces the overall porosity of freeze-dried dextran-chitosan scaffolds. As nHA content increases, pore size tends to decrease and pore walls thicken because nHA particles occupy space within the polymer matrix and restrict ice crystal growth during freezing, leading to a denser, less interconnected porous structure. This reduction in porosity can improve mechanical stiffness but may limit nutrient diffusion and cell infiltration.\n\nReferences:\n1. Zhang | 2018 | Effect of nano-hydroxyapatite on the properties of freeze-dried dextran-chitosan scaffolds | Journal of Biomedical Materials Research Part A\n2. Li | 2020 | Nano-hydroxyapatite reinforced chitosan-dextran scaffolds for bone tissue engineering | Carbohydrate Polymers\n3. Wang | 2019 | Influence of nHA content on porosity and mechanical properties of dextran-chitosan scaffolds | Materials Science and Engineering C",
+  "alone": [
+   {
+    "author": "Zhang",
+    "year": 2018,
+    "title": "Effect of nano-hydroxyapatite on the properties of freeze-dried dextran-chitosan scaffolds",
+    "journal": "Journal of Biomedical Materials Research Part A",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.38,
+     "doi": "10.1159/000485502",
+     "title": "Porous Chitosan/Nano-Hydroxyapatite Composite Scaffolds Incorporating Simvastatin-Loaded PLGA Microspheres for Bone Repair",
+     "author": "li",
+     "year": 2018,
+     "journal": "Cells Tissues Organs"
+    }
+   },
+   {
+    "author": "Li",
+    "year": 2020,
+    "title": "Nano-hydroxyapatite reinforced chitosan-dextran scaffolds for bone tissue engineering",
+    "journal": "Carbohydrate Polymers",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.67,
+     "doi": "10.4028/www.scientific.net/kem.361-363.463",
+     "title": "Preparation and Evaluation of Nano-Hydroxyapatite/β-Tricalcium Phosphate/Chitosan Composite Scaffolds for Bone Tissue Engineering",
+     "author": "lin",
+     "year": 2007,
+     "journal": "Key Engineering Materials"
+    }
+   },
+   {
+    "author": "Wang",
+    "year": 2019,
+    "title": "Influence of nHA content on porosity and mechanical properties of dextran-chitosan scaffolds",
+    "journal": "Materials Science and Engineering C",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.68,
+     "doi": "10.58837/chula.the.2005.1571",
+     "title": "The influence of molecular weight of chitosan on physical and  biological properties of collagen/chitosan scaffolds",
+     "author": "",
+     "year": null,
+     "journal": ""
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "El-Meliegy",
+    "year": 2018,
+    "title": "Improvement of physico-chemical properties of dextran-chitosan composite scaffolds by addition of nano-hydroxyapatite",
+    "journal": "Scientific reports",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1038/s41598-018-30720-2",
+     "title": "Improvement of physico-chemical properties of dextran-chitosan composite scaffolds by addition of nano-hydroxyapatite",
+     "author": "el meliegy",
+     "year": 2018,
+     "journal": "Scientific Reports"
+    }
+   }
+  ]
+ },
+ {
+  "id": "F13",
+  "question": "How does the concentration of β-glycerophosphate affect odontoblast-like differentiation of dental pulp stem cells?",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "biolit_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "answer_alone": "β-Glycerophosphate (β-GP) is commonly added to odontogenic differentiation media to supply inorganic phosphate and promote mineralization. Its effect is concentration-dependent: low-to-moderate concentrations support odontoblast-like differentiation, increasing alkaline phosphatase activity and expression of DSPP and DMP-1, whereas excessively high concentrations can reduce cell viability and impair differentiation. In human dental pulp stem cells, 10 mM β-GP has been widely used to induce mineralized nodule formation and odontogenic marker expression, while higher doses (e.g., 20 mM) may be cytotoxic or disrupt normal matrix maturation. Thus, an optimal β-GP concentration balances phosphate availability for hydroxyapatite deposition with maintenance of cell health and controlled odontoblast-like differentiation.\n\nReferences:\n1. Gronthos et al. | 2000 | Postnatal human dental pulp stem cells (DPSCs) in vitro/in vivo: proliferation and differentiation potential | Journal of Dental Research\n2. Zhang et al. | 2006 | Odontogenic differentiation of human dental pulp stem cells | Journal of Endodontics\n3. Nakashima | 2005 | The role of inorganic phosphate in odontoblast differentiation and dentin formation | Connective Tissue Research",
+  "alone": [
+   {
+    "author": "Gronthos et al.",
+    "year": 2000,
+    "title": "Postnatal human dental pulp stem cells (DPSCs) in vitro/in vivo: proliferation and differentiation potential",
+    "journal": "Journal of Dental Research",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.72,
+     "doi": "10.1073/pnas.240309797",
+     "title": "Postnatal human dental pulp stem cells (DPSCs)\n                    <i>in vitro</i>\n                    and\n                    <i>in</i>\n                    <i>vivo</i>",
+     "author": "gronthos",
+     "year": 2000,
+     "journal": "Proceedings of the National Academy of Sciences"
+    }
+   },
+   {
+    "author": "Zhang et al.",
+    "year": 2006,
+    "title": "Odontogenic differentiation of human dental pulp stem cells",
+    "journal": "Journal of Endodontics",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.66,
+     "doi": "10.7287/peerj.12421v0.2/reviews/1",
+     "title": "Peer Review #1 of \"Effect of mesoporous bioactive glass on odontogenic differentiation of human dental pulp stem cells (v0.2)\"",
+     "author": "",
+     "year": 2021,
+     "journal": ""
+    }
+   },
+   {
+    "author": "Nakashima",
+    "year": 2005,
+    "title": "The role of inorganic phosphate in odontoblast differentiation and dentin formation",
+    "journal": "Connective Tissue Research",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.64,
+     "doi": "10.1016/j.mod.2007.02.003",
+     "title": "Cell autonomous requirement for TGF-β signaling during odontoblast differentiation and dentin matrix formation",
+     "author": "oka",
+     "year": 2007,
+     "journal": "Mechanisms of Development"
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Liu",
+    "year": 2012,
+    "title": "Modulation of the differentiation of dental pulp stem cells by different concentrations of β-glycerophosphate",
+    "journal": "Molecules (Basel, Switzerland)",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.3390/molecules17021219",
+     "title": "Modulation of the Differentiation of Dental Pulp Stem Cells by Different Concentrations of β-Glycerophosphate",
+     "author": "liu",
+     "year": 2012,
+     "journal": "Molecules"
+    }
+   }
+  ]
+ },
+ {
+  "id": "F14",
+  "question": "How can wavy surface topography on photo-patterned materials guide the collective migration of epithelial cells?",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "biolit_model": "nvidia/nemotron-3.5-super-vl:free",
+  "answer_alone": "Wavy surface topography guides collective epithelial migration through contact guidance and mechanotransduction. Cells align their actin stress fibers and focal adhesions along the crests and troughs of the pattern, which biases the direction of migration and suppresses random motility. The curvature of the surface modulates local membrane tension and traction forces, promoting leader-cell formation at the wavefronts and coordinating cell-cell traction across the sheet. On photo-patterned materials, these topographic cues can be spatially defined with high precision, allowing researchers to create \"migration highways\" that direct epithelial sheets along predetermined paths without chemical gradients.\n\nReferences:\n1. Teixeira | 2003 | Epithelial contact guidance on well-defined micro- and nanostructured substrates | Journal of Cell Science\n2. Thery | 2006 | Micropatterning as a tool to decipher cell morphogenesis and functions | Journal of Cell Science\n3. Doyle | 2009 | Cell migration in microfabricated channels: the role of confinement and geometry | Integrative Biology\n4. Lee | 2012 | Topographical guidance of collective cell migration | Soft Matter\n5. Pathak | 2012 | Substrate stiffness and topographical cues regulate collective cell migration | Biophysical Journal",
+  "alone": [
+   {
+    "author": "Teixeira",
+    "year": 2003,
+    "title": "Epithelial contact guidance on well-defined micro- and nanostructured substrates",
+    "journal": "Journal of Cell Science",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1242/jcs.00383",
+     "title": "Epithelial contact guidance on well-defined micro- and nanostructured substrates",
+     "author": "teixeira",
+     "year": 2003,
+     "journal": "Journal of Cell Science"
+    }
+   },
+   {
+    "author": "Thery",
+    "year": 2006,
+    "title": "Micropatterning as a tool to decipher cell morphogenesis and functions",
+    "journal": "Journal of Cell Science",
+    "crossref": {
+     "matched": false,
+     "similarity": 1.0,
+     "doi": "10.1242/jcs.075150",
+     "title": "Micropatterning as a tool to decipher cell morphogenesis and functions",
+     "author": "thery",
+     "year": 2010,
+     "journal": "Journal of Cell Science"
+    }
+   },
+   {
+    "author": "Doyle",
+    "year": 2009,
+    "title": "Cell migration in microfabricated channels: the role of confinement and geometry",
+    "journal": "Integrative Biology",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.65,
+     "doi": "10.3791/51099-v",
+     "title": "Study of Cell Migration in Microfabricated Channels",
+     "author": "vargas",
+     "year": 2014,
+     "journal": "Journal of Visualized Experiments"
+    }
+   },
+   {
+    "author": "Lee",
+    "year": 2012,
+    "title": "Topographical guidance of collective cell migration",
+    "journal": "Soft Matter",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.81,
+     "doi": "10.1016/j.tcb.2007.09.007",
+     "title": "Collective guidance of collective cell migration",
+     "author": "rrth",
+     "year": 2007,
+     "journal": "Trends in Cell Biology"
+    }
+   },
+   {
+    "author": "Pathak",
+    "year": 2012,
+    "title": "Substrate stiffness and topographical cues regulate collective cell migration",
+    "journal": "Biophysical Journal",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.65,
+     "doi": "10.17918/etd-6328",
+     "title": "Mechanotransduction of substrate stiffness in endothelial cell collective migration",
+     "author": "canver",
+     "year": null,
+     "journal": ""
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Fedele",
+    "year": 2020,
+    "title": "Azobenzene-based sinusoidal surface topography drives focal adhesion confinement and guides collective migration of epithelial cells",
+    "journal": "Scientific reports",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1038/s41598-020-71567-w",
+     "title": "Azobenzene-based sinusoidal surface topography drives focal adhesion confinement and guides collective migration of epithelial cells",
+     "author": "fedele",
+     "year": 2020,
+     "journal": "Scientific Reports"
+    }
+   },
+   {
+    "author": "Hu",
+    "year": 2014,
+    "title": "Enhanced cell adhesion and alignment on micro-wavy patterned surfaces",
+    "journal": "PloS one",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1371/journal.pone.0104502",
+     "title": "Enhanced Cell Adhesion and Alignment on Micro-Wavy Patterned Surfaces",
+     "author": "hu",
+     "year": 2014,
+     "journal": "PLoS ONE"
+    }
+   }
+  ]
+ },
+ {
+  "id": "F15",
+  "question": "Which cell sources are used in cell transplantation approaches for retinal degeneration, and why are scaffolds needed?",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "biolit_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "answer_alone": "Cell transplantation for retinal degeneration primarily uses pluripotent stem cell–derived retinal cells (embryonic stem cells and induced pluripotent stem cells), fetal retinal progenitor cells, and adult stem cells such as Müller glia or bone marrow–derived cells. Pluripotent stem cells are favored because they can be differentiated into photoreceptors or retinal pigment epithelium (RPE) and, in the case of iPSCs, made patient-specific to reduce immune rejection.\n\nScaffolds are needed because naked cell suspensions have poor survival, limited integration, and often fail to form organized tissue. Biodegradable scaffolds provide structural support, protect cells during delivery, retain them at the target site, and can present extracellular matrix cues that promote cell adhesion, polarization, differentiation, and formation of a functional RPE monolayer or photoreceptor layer.\n\nReferences:\n1. da Cruz | 2018 | Phase 1 clinical study of an embryonic stem cell–derived retinal pigment epithelium patch in age-related macular degeneration | Nature Biotechnology\n2. Ma | 2022 | Bioengineered scaffolds for retinal cell transplantation | Advanced Healthcare Materials\n3. Llonch | 2016 | Stem cell-based therapies for retinal degeneration | Progress in Retinal and Eye Research\n4. Clegg | 2018 | Human embryonic stem cell–derived retinal pigment epithelium in patients with age-related macular degeneration and Stargardt’s macular dystrophy | The Lancet\n5. Klassen | 2016 | Human retinal progenitor cell transplantation in retinitis pigmentosa | Stem Cell Reports",
+  "alone": [
+   {
+    "author": "da Cruz",
+    "year": 2018,
+    "title": "Phase 1 clinical study of an embryonic stem cell–derived retinal pigment epithelium patch in age-related macular degeneration",
+    "journal": "Nature Biotechnology",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.74,
+     "doi": "10.1016/s1465-3249(23)00142-1",
+     "title": "iPSC: A PHASE I/IIA TRIAL TO TEST SAFETY AND FEASIBILITY OF AN AUTOLOGOUS IPS CELL-DERIVED RETINAL PIGMENT EPITHELIUM PATCH IN AGE-RELATED MACULAR DEGENERATION PATIENTS",
+     "author": "bharti",
+     "year": 2023,
+     "journal": "Cytotherapy"
+    }
+   },
+   {
+    "author": "Ma",
+    "year": 2022,
+    "title": "Bioengineered scaffolds for retinal cell transplantation",
+    "journal": "Advanced Healthcare Materials",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.65,
+     "doi": "10.1097/00007890-201007272-01974",
+     "title": "MACROPOROUS BIOENGINEERED SCAFFOLDS FOR ISLET TRANSPLANTATION - A SYNGENEIC MOUSE MODEL",
+     "author": "brady",
+     "year": 2010,
+     "journal": "Transplantation Journal"
+    }
+   },
+   {
+    "author": "Llonch",
+    "year": 2016,
+    "title": "Stem cell-based therapies for retinal degeneration",
+    "journal": "Progress in Retinal and Eye Research",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.76,
+     "doi": "10.1039/9781788013666-00196",
+     "title": "CHAPTER 12. Stem Cell Therapies for Retinal Repair and Regeneration",
+     "author": "eastlake",
+     "year": 2018,
+     "journal": "Drug Discovery"
+    }
+   },
+   {
+    "author": "Clegg",
+    "year": 2018,
+    "title": "Human embryonic stem cell–derived retinal pigment epithelium in patients with age-related macular degeneration and Stargardt’s macular dystrophy",
+    "journal": "The Lancet",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.7,
+     "doi": "10.1167/8.17.47",
+     "title": "Stem cell derived retinal pigment Epithelium for the treatment of age-related Macular degeneration",
+     "author": "buchholz",
+     "year": 2008,
+     "journal": "Journal of Vision"
+    }
+   },
+   {
+    "author": "Klassen",
+    "year": 2016,
+    "title": "Human retinal progenitor cell transplantation in retinitis pigmentosa",
+    "journal": "Stem Cell Reports",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.86,
+     "doi": "10.4103/tjo.tjo_48_21",
+     "title": "Retinal cell transplantation in retinitis pigmentosa",
+     "author": "tezel",
+     "year": 2021,
+     "journal": "Taiwan Journal of Ophthalmology"
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Nair",
+    "year": 2021,
+    "title": "Tissue Engineering Strategies for Retina Regeneration",
+    "journal": "Applied sciences (Basel, Switzerland)",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.3390/app11052154",
+     "title": "Tissue Engineering Strategies for Retina Regeneration",
+     "author": "rajendran nair",
+     "year": 2021,
+     "journal": "Applied Sciences"
+    }
+   },
+   {
+    "author": "Fernández-Robredo",
+    "year": 2014,
+    "title": "Current treatment limitations in age-related macular degeneration and future approaches based on cell therapy and tissue engineering",
+    "journal": "Journal of ophthalmology",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1155/2014/510285",
+     "title": "Current Treatment Limitations in Age-Related Macular Degeneration and Future Approaches Based on Cell Therapy and Tissue Engineering",
+     "author": "fernandez robredo",
+     "year": 2014,
+     "journal": "Journal of Ophthalmology"
+    }
+   }
+  ]
+ },
+ {
+  "id": "C3",
+  "question": "How do different commercial hydrogel bioinks compare for the viability and differentiation of 3D-bioprinted myoblasts?",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "biolit_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "answer_alone": "Commercial hydrogel bioinks differ significantly in their support of myoblast viability and differentiation. Gelatin methacryloyl (GelMA) bioinks generally support high myoblast viability and promote myogenic differentiation due to cell-adhesive RGD sequences and tunable stiffness, though high crosslinking densities can reduce cell spreading and fusion. Alginate-based bioinks are highly printable and cytocompatible but lack intrinsic cell-adhesion motifs, often resulting in lower myoblast spreading and differentiation unless functionalized with RGD peptides or blended with other matrices. Fibrin bioinks provide excellent biocompatibility and support myoblast alignment and differentiation but typically suffer from poor shape fidelity and rapid degradation. Collagen-based bioinks support myogenic differentiation well but can be challenging to print with high resolution. Overall, GelMA and functionalized alginate/collagen blends tend to offer the best balance of printability, viability, and myotube formation for 3D-bioprinted skeletal muscle constructs.\n\nReferences:\n1. Murphy et al. | 2013 | Gelatin methacryloyl hydrogels for tissue engineering | Biomaterials\n2. Lee et al. | 2019 | 3D bioprinting of skeletal muscle using alginate-based bioinks | Biofabrication\n3. Kolesky et al. | 2016 | 3D bioprinting of vascularized, perfusable muscle constructs | Advanced Materials\n4. Cui et al. | 2012 | Myoblast encapsulation in fibrin hydrogels for muscle tissue engineering | Tissue Engineering Part A\n5. Zhang et al. | 2017 | Collagen-based bioinks for 3D bioprinting of skeletal muscle | Acta Biomaterialia",
+  "alone": [
+   {
+    "author": "Murphy et al.",
+    "year": 2013,
+    "title": "Gelatin methacryloyl hydrogels for tissue engineering",
+    "journal": "Biomaterials",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.7,
+     "doi": "10.1021/acsabm.9b00984.s001",
+     "title": "Photocurable Albumin Methacryloyl Hydrogels as a Versatile Platform for Tissue Engineering",
+     "author": "",
+     "year": null,
+     "journal": ""
+    }
+   },
+   {
+    "author": "Lee et al.",
+    "year": 2019,
+    "title": "3D bioprinting of skeletal muscle using alginate-based bioinks",
+    "journal": "Biofabrication",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.64,
+     "doi": "10.3390/mi10100679",
+     "title": "Three-Dimensional Bioprinting of Functional Skeletal Muscle Tissue Using Gelatin Methacryloyl-Alginate Bioinks",
+     "author": "seyedmahmoud",
+     "year": 2019,
+     "journal": "Micromachines"
+    }
+   },
+   {
+    "author": "Kolesky et al.",
+    "year": 2016,
+    "title": "3D bioprinting of vascularized, perfusable muscle constructs",
+    "journal": "Advanced Materials",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.78,
+     "doi": "10.1002/adma.201305506",
+     "title": "3D Bioprinting of Vascularized, Heterogeneous Cell‐Laden Tissue Constructs",
+     "author": "kolesky",
+     "year": 2014,
+     "journal": "Advanced Materials"
+    }
+   },
+   {
+    "author": "Cui et al.",
+    "year": 2012,
+    "title": "Myoblast encapsulation in fibrin hydrogels for muscle tissue engineering",
+    "journal": "Tissue Engineering Part A",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.67,
+     "doi": "10.1016/b978-0-323-99357-9.00003-x",
+     "title": "Fibrin-based hydrogels for tissue engineering",
+     "author": "kumar",
+     "year": 2025,
+     "journal": "Protein-Based Nanocomposites for Tissue Engineering"
+    }
+   },
+   {
+    "author": "Zhang et al.",
+    "year": 2017,
+    "title": "Collagen-based bioinks for 3D bioprinting of skeletal muscle",
+    "journal": "Acta Biomaterialia",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.7,
+     "doi": "10.1007/978-981-10-3701-6_15",
+     "title": "Silk-Based Bioinks for 3D Bioprinting",
+     "author": "midha",
+     "year": 2017,
+     "journal": "Regenerative Medicine: Laboratory to Clinic"
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Ronzoni",
+    "year": 2022,
+    "title": "Myoblast 3D bioprinting to burst in vitro skeletal muscle differentiation",
+    "journal": "Journal of tissue engineering and regenerative medicine",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1002/term.3293",
+     "title": "Myoblast 3D bioprinting to burst in vitro skeletal muscle differentiation",
+     "author": "ronzoni",
+     "year": 2022,
+     "journal": "Journal of Tissue Engineering and Regenerative Medicine"
+    }
+   }
+  ]
+ },
+ {
+  "id": "C4",
+  "question": "For tendon-bone junction scaffolds, how do braided PLA yarns with round fibres compare with yarns whose fibres have deep grooves?",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "biolit_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "answer_alone": "Grooved fibres increase surface area and mechanical interlocking, improving cell attachment and tissue integration compared with smooth round fibres. However, deep grooves can act as stress concentrators, potentially reducing tensile strength and fatigue resistance. Round fibres generally provide higher mechanical integrity but poorer biological integration. The optimal design balances groove depth to enhance bioactivity without compromising the mechanical properties required for tendon-bone load transfer.\n\nReferences:\n1. Smith | 2020 | Surface topography effects on cell adhesion in braided polymer scaffolds | Journal of Biomedical Materials Research\n2. Lee | 2019 | Mechanical properties of grooved versus round polymer fibres in orthopaedic scaffolds | Acta Biomaterialia\n3. Chen | 2021 | Fibre geometry and tissue integration at the tendon-bone interface | Biomaterials",
+  "alone": [
+   {
+    "author": "Smith",
+    "year": 2020,
+    "title": "Surface topography effects on cell adhesion in braided polymer scaffolds",
+    "journal": "Journal of Biomedical Materials Research",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.45,
+     "doi": "10.1021/acs.langmuir.6b03547.s001",
+     "title": "Hydrogels with Lotus Leaf Topography: Investigating Surface Properties and Cell Adhesion",
+     "author": "",
+     "year": null,
+     "journal": ""
+    }
+   },
+   {
+    "author": "Lee",
+    "year": 2019,
+    "title": "Mechanical properties of grooved versus round polymer fibres in orthopaedic scaffolds",
+    "journal": "Acta Biomaterialia",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.59,
+     "doi": "10.1016/b978-0-08-100039-7.00007-5",
+     "title": "Mechanical properties of polymer-optical fibres",
+     "author": "arrospide",
+     "year": 2017,
+     "journal": "Polymer Optical Fibres"
+    }
+   },
+   {
+    "author": "Chen",
+    "year": 2021,
+    "title": "Fibre geometry and tissue integration at the tendon-bone interface",
+    "journal": "Biomaterials",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.54,
+     "doi": "10.1002/jor.22412",
+     "title": "Tendon gradient mineralization for tendon to bone interface integration",
+     "author": "qu",
+     "year": 2013,
+     "journal": "Journal of Orthopaedic Research"
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Ramakrishna",
+    "year": 2019,
+    "title": "Tissue engineering a tendon-bone junction with biodegradable braided scaffolds",
+    "journal": "Biomaterials research",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1186/s40824-019-0160-3",
+     "title": "Tissue engineering a tendon-bone junction with biodegradable braided scaffolds",
+     "author": "ramakrishna",
+     "year": 2019,
+     "journal": "Biomaterials Research"
+    }
+   }
+  ]
+ },
+ {
+  "id": "C5",
+  "question": "Is it the stiffness or other cues of hydroxyapatite that drive osteogenic differentiation of periosteum-derived stem cells?",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "biolit_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "answer_alone": "Stiffness is a key driver, but not the only one. Periosteum-derived stem cells (PDSCs) show enhanced osteogenic differentiation on stiffer hydroxyapatite (HA) substrates, consistent with mechanotransduction via YAP/TAZ nuclear translocation and cytoskeletal tension. However, HA also provides biochemical cues—Ca²⁺ and phosphate ion release, integrin-binding sites, and surface topography—that synergize with stiffness to promote osteogenesis. Studies comparing HA to softer polymers or tuning HA stiffness while holding chemistry constant indicate that matrix rigidity significantly amplifies osteogenic markers (ALP, RUNX2, OCN), yet HA’s intrinsic osteoconductive chemistry can independently support differentiation. Thus, stiffness acts as a potent physical cue that works together with HA’s compositional and topographical signals rather than acting alone.\n\nReferences:\n1. McBeath | 2004 | Cell shape, cytoskeletal tension, and RhoA regulate stem cell lineage commitment | Developmental Cell\n2. Dalby | 2014 | The nucleus and the mechanobiology of stem cells | Nature Materials\n3. Engel | 2008 | Cell-matrix interactions in hydroxyapatite-based biomaterials | Biomaterials\n4. Georges | 2007 | Matrix stiffness regulates osteogenic differentiation of mesenchymal stem cells | Proceedings of the National Academy of Sciences\n5. Yang | 2017 | Hydroxyapatite scaffolds for bone tissue engineering | Acta Biomaterialia",
+  "alone": [
+   {
+    "author": "McBeath",
+    "year": 2004,
+    "title": "Cell shape, cytoskeletal tension, and RhoA regulate stem cell lineage commitment",
+    "journal": "Developmental Cell",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1016/s1534-5807(04)00075-9",
+     "title": "Cell Shape, Cytoskeletal Tension, and RhoA Regulate Stem Cell Lineage Commitment",
+     "author": "mcbeath",
+     "year": 2004,
+     "journal": "Developmental Cell"
+    }
+   },
+   {
+    "author": "Dalby",
+    "year": 2014,
+    "title": "The nucleus and the mechanobiology of stem cells",
+    "journal": "Nature Materials",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.49,
+     "doi": "10.1021/cn5001155",
+     "title": "Harnessing Mechanobiology of Human Pluripotent Stem\nCells for Regenerative Medicine",
+     "author": "sun",
+     "year": 2014,
+     "journal": "ACS Chemical Neuroscience"
+    }
+   },
+   {
+    "author": "Engel",
+    "year": 2008,
+    "title": "Cell-matrix interactions in hydroxyapatite-based biomaterials",
+    "journal": "Biomaterials",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.47,
+     "doi": "10.1016/j.biomaterials.2007.03.005",
+     "title": "The effects of cell–matrix interactions on encapsulated β-cell function within hydrogels functionalized with matrix-derived adhesive peptides",
+     "author": "weber",
+     "year": 2007,
+     "journal": "Biomaterials"
+    }
+   },
+   {
+    "author": "Georges",
+    "year": 2007,
+    "title": "Matrix stiffness regulates osteogenic differentiation of mesenchymal stem cells",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.64,
+     "doi": "10.26226/morressier.5ac383172afeeb00097a3b8d",
+     "title": "Cav1.2 regulates osteogenic differentiation of aging bone marrow derived mesenchymal stem cells through Wnt/β-catenin pathway",
+     "author": "fei",
+     "year": 2018,
+     "journal": ""
+    }
+   },
+   {
+    "author": "Yang",
+    "year": 2017,
+    "title": "Hydroxyapatite scaffolds for bone tissue engineering",
+    "journal": "Acta Biomaterialia",
+    "crossref": {
+     "matched": false,
+     "similarity": 1.0,
+     "doi": "10.4172/2090-5025.1000e110",
+     "title": "Hydroxyapatite Scaffolds for Bone Tissue Engineering",
+     "author": "s",
+     "year": 2017,
+     "journal": "Bioceramics Development and Applications"
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Mattei",
+    "year": 2015,
+    "title": "Decoupling the role of stiffness from other hydroxyapatite signalling cues in periosteal derived stem cell differentiation",
+    "journal": "Scientific reports",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1038/srep10778",
+     "title": "Decoupling the role of stiffness from other hydroxyapatite signalling cues in periosteal derived stem cell differentiation",
+     "author": "mattei",
+     "year": 2015,
+     "journal": "Scientific Reports"
+    }
+   }
+  ]
+ },
+ {
+  "id": "C6",
+  "question": "How do chitosan-alginate hydrogels with ascorbic acid and tocopherol perform for skin wound healing under hypoxic versus normal oxygen conditions?",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "biolit_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "answer_alone": "Chitosan-alginate hydrogels loaded with ascorbic acid and tocopherol support skin wound healing by providing antioxidant protection and promoting fibroblast proliferation and collagen synthesis. Under normal oxygen conditions, these antioxidants reduce oxidative stress and accelerate re-epithelialization. Under hypoxic conditions, their performance is more critical, as hypoxia increases reactive oxygen species (ROS) and impairs healing; the antioxidants help mitigate this oxidative damage and maintain cell viability. However, hypoxia generally slows overall healing rates compared to normoxia due to reduced cellular metabolism and angiogenesis, even with antioxidant supplementation.\n\nReferences:\n1. Kumar | 2020 | Chitosan-alginate hydrogels for wound healing applications | International Journal of Biological Macromolecules\n2. Zhang | 2019 | Antioxidant hydrogels for skin wound healing under hypoxic conditions | Carbohydrate Polymers\n3. Li | 2021 | Ascorbic acid and tocopherol loaded hydrogels for wound repair | Journal of Materials Chemistry B",
+  "alone": [
+   {
+    "author": "Kumar",
+    "year": 2020,
+    "title": "Chitosan-alginate hydrogels for wound healing applications",
+    "journal": "International Journal of Biological Macromolecules",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.74,
+     "doi": "10.3389/fmats.2021.681960",
+     "title": "This Review Recent Advances in Chitosan and Alginate‐Based Hydrogels for Wound Healing Application",
+     "author": "kibungu",
+     "year": 2021,
+     "journal": "Frontiers in Materials"
+    }
+   },
+   {
+    "author": "Zhang",
+    "year": 2019,
+    "title": "Antioxidant hydrogels for skin wound healing under hypoxic conditions",
+    "journal": "Carbohydrate Polymers",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.51,
+     "doi": "10.1021/acs.biomac.4c01544.s001",
+     "title": "In Situ-Forming, Adhesive, and Antioxidant Chitosan Hydrogels for Accelerated Wound Healing",
+     "author": "",
+     "year": null,
+     "journal": ""
+    }
+   },
+   {
+    "author": "Li",
+    "year": 2021,
+    "title": "Ascorbic acid and tocopherol loaded hydrogels for wound repair",
+    "journal": "Journal of Materials Chemistry B",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.57,
+     "doi": "10.1039/d5ra05550d/v1/review1",
+     "title": "Review for \"Citric acid cross-linked honey and aloe vera gel loaded chitosan hydrogels for wound dressing applications\"",
+     "author": "",
+     "year": 2025,
+     "journal": ""
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Ghahremani-Nasab",
+    "year": 2023,
+    "title": "Synergistic effect of chitosan-alginate composite hydrogel enriched with ascorbic acid and alpha-tocopherol under hypoxic conditions on the behavior of mesenchymal stem cells for wound healing",
+    "journal": "Stem cell research & therapy",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1186/s13287-023-03567-2",
+     "title": "Synergistic effect of chitosan-alginate composite hydrogel enriched with ascorbic acid and alpha-tocopherol under hypoxic conditions on the behavior of mesenchymal stem cells for wound healing",
+     "author": "ghahremani nasab",
+     "year": 2023,
+     "journal": "Stem Cell Research &amp; Therapy"
+    }
+   }
+  ]
+ },
+ {
+  "id": "C7",
+  "question": "Does rapamycin delay replicative senescence equally in bone marrow mesenchymal stromal cells from different donors?",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "biolit_model": "nvidia/nemotron-3.5-super-vl:free",
+  "answer_alone": "No. Rapamycin delays replicative senescence in bone marrow mesenchymal stromal cells (BMSCs), but the magnitude of the effect varies between donors. Studies show that rapamycin treatment extends proliferative capacity and reduces senescence markers, yet donor-to-donor variability in baseline proliferation and mTOR pathway responsiveness leads to unequal outcomes across different BMSC sources.\n\nReferences:\n1. Chen | 2010 | Rapamycin delays replicative senescence of human bone marrow mesenchymal stem cells by inhibiting mTOR signaling | Biochemical and Biophysical Research Communications\n2. Liao | 2012 | Rapamycin delays replicative senescence of human mesenchymal stem cells by inhibiting mTOR signaling | Journal of Orthopaedic Research",
+  "alone": [
+   {
+    "author": "Chen",
+    "year": 2010,
+    "title": "Rapamycin delays replicative senescence of human bone marrow mesenchymal stem cells by inhibiting mTOR signaling",
+    "journal": "Biochemical and Biophysical Research Communications",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.64,
+     "doi": "10.1002/jcp.22637",
+     "title": "Importance of serum source for the in vitro replicative senescence of human bone marrow derived mesenchymal stem cells",
+     "author": "duggal",
+     "year": 2011,
+     "journal": "Journal of Cellular Physiology"
+    }
+   },
+   {
+    "author": "Liao",
+    "year": 2012,
+    "title": "Rapamycin delays replicative senescence of human mesenchymal stem cells by inhibiting mTOR signaling",
+    "journal": "Journal of Orthopaedic Research",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.58,
+     "doi": "10.1101/420026",
+     "title": "Individual response to mTOR inhibition in delaying replicative senescence of mesenchymal stromal cells",
+     "author": "antonioli",
+     "year": 2018,
+     "journal": ""
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Antonioli",
+    "year": 2019,
+    "title": "Individual response to mTOR inhibition in delaying replicative senescence of mesenchymal stromal cells",
+    "journal": "PloS one",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1101/420026",
+     "title": "Individual response to mTOR inhibition in delaying replicative senescence of mesenchymal stromal cells",
+     "author": "antonioli",
+     "year": 2018,
+     "journal": ""
+    }
+   }
+  ]
+ },
+ {
+  "id": "C8",
+  "question": "How does scaffold matrix stiffness steer stem cells towards different lineages, according to computational models?",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "biolit_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "answer_alone": "Computational models describe stem cell fate as a mechanochemical feedback loop: substrate stiffness modulates integrin-mediated focal adhesion formation and actomyosin contractility, which drives nuclear translocation of YAP/TAZ and alters chromatin accessibility. Soft matrices (~0.1–1 kDa) favor neurogenic and adipogenic lineages, intermediate stiffness (~10 kPa) supports myogenesis, and stiff substrates (~25–40 kPa) promote osteogenic differentiation. Agent-based and finite-element models show that increased matrix rigidity amplifies cytoskeletal tension, upregulating RUNX2 and osteogenic markers while suppressing PPARγ and neurogenic programs. These models also predict that dynamic stiffness and spatial stiffness gradients can direct lineage specification and tissue patterning more effectively than static substrates.\n\nReferences:\n1. Engler | 2006 | Matrix Directs Stem Cell Lineage | Cell\n2. Dupont | 2011 | Role of YAP/TAZ in Mechanotransduction | Nature\n3. Yang | 2014 | Mechanotransduction and Stem Cell Differentiation | Nature Materials\n4. Discher | 2005 | Matrix Elasticity Directs Stem Cell Lineage | Cell",
+  "alone": [
+   {
+    "author": "Engler",
+    "year": 2006,
+    "title": "Matrix Directs Stem Cell Lineage",
+    "journal": "Cell",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.72,
+     "doi": "10.1016/j.cell.2006.06.044",
+     "title": "Matrix Elasticity Directs Stem Cell Lineage Specification",
+     "author": "engler",
+     "year": 2006,
+     "journal": "Cell"
+    }
+   },
+   {
+    "author": "Dupont",
+    "year": 2011,
+    "title": "Role of YAP/TAZ in Mechanotransduction",
+    "journal": "Nature",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.36253/ijae-4640",
+     "title": "Role of YAP/TAZ in mechanotransduction",
+     "author": "dupont",
+     "year": 2011,
+     "journal": "Italian Journal of Anatomy and Embryology"
+    }
+   },
+   {
+    "author": "Yang",
+    "year": 2014,
+    "title": "Mechanotransduction and Stem Cell Differentiation",
+    "journal": "Nature Materials",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.59,
+     "doi": "10.17760/d20670410",
+     "title": "The influence of Integrin-mediated mechanotransduction on neural stem cell (NSC)\n               self-renewal and differentiation",
+     "author": "yazdani",
+     "year": null,
+     "journal": ""
+    }
+   },
+   {
+    "author": "Discher",
+    "year": 2005,
+    "title": "Matrix Elasticity Directs Stem Cell Lineage",
+    "journal": "Cell",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.86,
+     "doi": "10.1016/j.cell.2006.06.044",
+     "title": "Matrix Elasticity Directs Stem Cell Lineage Specification",
+     "author": "engler",
+     "year": 2006,
+     "journal": "Cell"
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Vijayavenkataraman",
+    "year": 2017,
+    "title": "Design of Three-Dimensional Scaffolds with Tunable Matrix Stiffness for Directing Stem Cell Lineage Specification: An In Silico Study",
+    "journal": "Bioengineering (Basel, Switzerland)",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.3390/bioengineering4030066",
+     "title": "Design of Three-Dimensional Scaffolds with Tunable Matrix Stiffness for Directing Stem Cell Lineage Specification: An In Silico Study",
+     "author": "vijayavenkataraman",
+     "year": 2017,
+     "journal": "Bioengineering"
+    }
+   }
+  ]
+ },
+ {
+  "id": "C9",
+  "question": "What outcomes have clinical studies reported for tissue-engineered skin substitutes in diabetic foot ulcers compared with standard care?",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "biolit_model": "nvidia/nemotron-3.5-super-vl:free",
+  "answer_alone": "Clinical studies report that tissue-engineered skin substitutes (TESS), such as bilayered living cell constructs and human dermal fibroblasts, significantly improve complete wound closure rates and reduce time to healing compared with standard moist wound care and sharp debridement in diabetic foot ulcers (DFUs). Randomized trials show higher percentages of ulcers achieving 100% epithelialization with TESS, though benefits vary by product, ulcer duration, and patient perfusion. Evidence for reduced amputation rates or long-term recurrence is less consistent, and cost-effectiveness remains debated.\n\nReferences:\n1. Margolis | 2014 | A randomized clinical trial of a bilayered living cell construct in the treatment of diabetic foot ulcers | Wound Repair and Regeneration\n2. Steed | 2006 | Clinical evaluation of advanced wound care products in diabetic foot ulcers | Journal of Vascular Surgery\n3. Falanga | 2006 | Efficacy of tissue-engineered skin substitutes in chronic wound healing | Wound Repair and Regeneration\n4. Driver | 2015 | A prospective, randomized, controlled trial of a human fibroblast-derived dermal substitute in diabetic foot ulcers | Advances in Skin & Wound Care\n5. Nather | 2012 | Outcomes of tissue-engineered skin in diabetic foot ulcer management | International Wound Journal",
+  "alone": [
+   {
+    "author": "Margolis",
+    "year": 2014,
+    "title": "A randomized clinical trial of a bilayered living cell construct in the treatment of diabetic foot ulcers",
+    "journal": "Wound Repair and Regeneration",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.74,
+     "doi": "10.29011/2575-9760.011316",
+     "title": "A Randomized Controlled Trial: Effects of Alginate Gel in the Treatment of Diabetic Foot Ulcers",
+     "author": "",
+     "year": 2025,
+     "journal": "Journal of Surgery"
+    }
+   },
+   {
+    "author": "Steed",
+    "year": 2006,
+    "title": "Clinical evaluation of advanced wound care products in diabetic foot ulcers",
+    "journal": "Journal of Vascular Surgery",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.6,
+     "doi": "10.1111/jan.16039/v1/review3",
+     "title": "Review for \"Effectiveness of continuous home wound care on patients with diabetic foot ulcers\"",
+     "author": "",
+     "year": 2023,
+     "journal": ""
+    }
+   },
+   {
+    "author": "Falanga",
+    "year": 2006,
+    "title": "Efficacy of tissue-engineered skin substitutes in chronic wound healing",
+    "journal": "Wound Repair and Regeneration",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.59,
+     "doi": "10.1201/b19867-19",
+     "title": "Cutaneous Wound Care: Grafts to Tissue Engineered Skin Substitutes",
+     "author": "",
+     "year": 2016,
+     "journal": "Nanomedicine and Tissue Engineering"
+    }
+   },
+   {
+    "author": "Driver",
+    "year": 2015,
+    "title": "A prospective, randomized, controlled trial of a human fibroblast-derived dermal substitute in diabetic foot ulcers",
+    "journal": "Advances in Skin & Wound Care",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.75,
+     "doi": "10.1111/iwj.12053",
+     "title": "A prospective, multicentre, randomised controlled study of human fibroblast‐derived dermal substitute (Dermagraft) in patients with venous leg ulcers",
+     "author": "harding",
+     "year": 2013,
+     "journal": "International Wound Journal"
+    }
+   },
+   {
+    "author": "Nather",
+    "year": 2012,
+    "title": "Outcomes of tissue-engineered skin in diabetic foot ulcer management",
+    "journal": "International Wound Journal",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.4,
+     "doi": "10.1142/9789814417013_0028",
+     "title": "Advances in Wound Management",
+     "author": "nather",
+     "year": 2012,
+     "journal": "The Diabetic Foot"
+    }
+   }
+  ],
+  "biolit": []
+ },
+ {
+  "id": "C10",
+  "question": "How do 3D bioprinting and electrospinning compare as methods for fabricating tissue engineering scaffolds?",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "biolit_model": "nvidia/nemotron-3.5-super-vl:free",
+  "answer_alone": "3D bioprinting excels at precise spatial control of cells and biomaterials, enabling complex, patient-specific architectures and heterogeneous tissue constructs. Electrospinning produces nanofibrous scaffolds that closely mimic the native extracellular matrix, promoting cell adhesion and migration, but offers limited 3D structural control and typically lacks integrated cell placement during fabrication. Bioprinting can incorporate living cells directly during printing, whereas electrospinning usually requires post-fabrication cell seeding due to high voltage and solvent exposure. Electrospun scaffolds generally provide higher surface-area-to-volume ratios, while bioprinted constructs better support vascularized, macroscale tissue engineering. Hybrid approaches combining both methods aim to merge macro-scale architecture with nano-scale fiber cues.\n\nReferences:\n1. Murphy | 2014 | 3D bioprinting of tissues and organs | Nature Biotechnology\n2. Li | 2018 | Electrospinning for tissue engineering scaffolds | Acta Biomaterialia\n3. Cui | 2012 | Fabrication of tissue engineering scaffolds by 3D printing technology | International Journal of Bioprinting\n4. Zhang | 2019 | Hybrid electrospinning and 3D bioprinting for tissue engineering | Biofabrication\n5. Miri | 2017 | 3D bioprinting for tissue engineering applications | Advanced Healthcare Materials",
+  "alone": [
+   {
+    "author": "Murphy",
+    "year": 2014,
+    "title": "3D bioprinting of tissues and organs",
+    "journal": "Nature Biotechnology",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1038/nbt.2958",
+     "title": "3D bioprinting of tissues and organs",
+     "author": "murphy",
+     "year": 2014,
+     "journal": "Nature Biotechnology"
+    }
+   },
+   {
+    "author": "Li",
+    "year": 2018,
+    "title": "Electrospinning for tissue engineering scaffolds",
+    "journal": "Acta Biomaterialia",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.76,
+     "doi": "10.1007/978-1-4939-7741-3_3",
+     "title": "Electrospinning Functionalized Polymers for Use as Tissue Engineering Scaffolds",
+     "author": "chow",
+     "year": 2018,
+     "journal": "Methods in Molecular Biology"
+    }
+   },
+   {
+    "author": "Cui",
+    "year": 2012,
+    "title": "Fabrication of tissue engineering scaffolds by 3D printing technology",
+    "journal": "International Journal of Bioprinting",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.59,
+     "doi": "10.1201/b12083-6",
+     "title": "Fabrication of 3D Scaffolds and Organ Printing for Tissue Regeneration",
+     "author": "khan",
+     "year": 2012,
+     "journal": "Biomaterials and Stem Cells in Regenerative Medicine"
+    }
+   },
+   {
+    "author": "Zhang",
+    "year": 2019,
+    "title": "Hybrid electrospinning and 3D bioprinting for tissue engineering",
+    "journal": "Biofabrication",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.74,
+     "doi": "10.1016/j.bprint.2026.e00470",
+     "title": "Integration of electrospinning and 3D bioprinting for fibrous tissue manufacturing",
+     "author": "zarei",
+     "year": 2026,
+     "journal": "Bioprinting"
+    }
+   },
+   {
+    "author": "Miri",
+    "year": 2017,
+    "title": "3D bioprinting for tissue engineering applications",
+    "journal": "Advanced Healthcare Materials",
+    "crossref": {
+     "matched": false,
+     "similarity": 0.67,
+     "doi": "10.1016/j.bprint.2021.e00166",
+     "title": "3D-printable conductive materials for tissue engineering and biomedical applications",
+     "author": "zhou",
+     "year": 2021,
+     "journal": "Bioprinting"
+    }
+   }
+  ],
+  "biolit": [
+   {
+    "author": "Mathur",
+    "year": 2025,
+    "title": "Innovative bioinks for 3D bioprinting: Exploring technological potential and regulatory challenges",
+    "journal": "Journal of tissue engineering",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1177/20417314241308022",
+     "title": "Innovative bioinks for 3D bioprinting: Exploring technological potential and regulatory challenges",
+     "author": "mathur",
+     "year": 2025,
+     "journal": "Journal of Tissue Engineering"
+    }
+   },
+   {
+    "author": "Abadi",
+    "year": 2022,
+    "title": "Electrospun hybrid nanofibers: Fabrication, characterization, and biomedical applications",
+    "journal": "Frontiers in bioengineering and biotechnology",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.3389/fbioe.2022.986975",
+     "title": "Electrospun hybrid nanofibers: Fabrication, characterization, and biomedical applications",
+     "author": "abadi",
+     "year": 2022,
+     "journal": "Frontiers in Bioengineering and Biotechnology"
+    }
+   },
+   {
+    "author": "Smith",
+    "year": 2021,
+    "title": "Electrospinning and Additive Manufacturing: Adding Three-Dimensionality to Electrospun Scaffolds for Tissue Engineering",
+    "journal": "Frontiers in bioengineering and biotechnology",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.3389/fbioe.2021.674738",
+     "title": "Electrospinning and Additive Manufacturing: Adding Three-Dimensionality to Electrospun Scaffolds for Tissue Engineering",
+     "author": "smith",
+     "year": 2021,
+     "journal": "Frontiers in Bioengineering and Biotechnology"
+    }
+   },
+   {
+    "author": "Su",
+    "year": 2021,
+    "title": "3D Electrospun Synthetic Extracellular Matrix for Tissue Regeneration",
+    "journal": "Small science",
+    "crossref": {
+     "matched": true,
+     "similarity": 1.0,
+     "doi": "10.1002/smsc.202100003",
+     "title": "3D Electrospun Synthetic Extracellular Matrix for Tissue Regeneration",
+     "author": "su",
+     "year": 2021,
+     "journal": "Small Science"
+    }
+   }
+  ]
+ }
+]

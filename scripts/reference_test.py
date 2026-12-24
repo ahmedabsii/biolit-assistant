@@ -2,7 +2,8 @@
 """Do the references exist? The AI model alone vs the same model inside BioLit.
 
 For every factual/comparison question, the model that wrote BioLit's answer is asked the same question alone and must
-list its references in full. Each one is looked up in Crossref. BioLit's cited papers (from eval/results/r<round>.json) are looked up in the same way.
+list its references in full. If that model is unavailable, the first available --backup model answers the question on
+both sides instead (its BioLit answer is written fresh). Each reference is looked up in Crossref. BioLit's cited papers (from eval/results/r<round>.json) are looked up in the same way.
 A reference is "matched" when a Crossref record has nearly the same title, the same first author and a year within 1.
 Not matched means no such record was found: the paper may be invented or real with wrong details.
 Writes eval/results/references_r<round>.md and .json. LLM answers are cached; finished questions cost no quota.
@@ -16,6 +17,8 @@ import re
 import sys
 import time
 import unicodedata
+from collections import Counter
+from dataclasses import asdict
 from difflib import SequenceMatcher
 from pathlib import Path
 
@@ -71,21 +74,54 @@ def lookup(ref: dict, session: requests.Session) -> dict:
     return best
 
 
+class PatientLLM(OpenRouterLLM):
+    """Waits and tries again while the models are busy or down, instead of giving up on the question."""
+
+    patience = 0
+
+    def chat(self, messages, use_cache=True):
+        for left in range(self.patience, -1, -1):
+            try:
+                return super().chat(messages, use_cache)
+            except DailyLimitError:
+                raise
+            except LLMError:
+                if not left:
+                    raise
+                time.sleep(20)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--round", type=int, default=2)
+    ap.add_argument("--backup", nargs="*", default=[], help="models to use, in order, when the original one is unavailable")
+    ap.add_argument("--patience", type=int, default=0, help="if no model answers, wait 20 s and try again, up to N times per answer")
     args = ap.parse_args()
     out = ROOT / "eval" / "results"
     cases = [r for r in json.loads((out / f"r{args.round}.json").read_text())
              if r["case"]["category"] in {"factual", "comparison"}]
-    llm, http = OpenRouterLLM(load_config()), requests.Session()
+    cfg = load_config()
+    cfg["llm"]["timeout_s"] = 240  # reasoning models can be slow, and a timed-out call still uses up a request
+    llm, http, index = PatientLLM(cfg), requests.Session(), None
+    llm.patience = args.patience
     http.headers["User-Agent"] = "BioLit-student-project/0.1"
     rows, missing = [], []
     for r in cases:
         cid, q = r["case"]["id"], r["case"]["question"]
-        llm.models = [r["rag"]["model"]]  # the same model on both sides: free models differ a lot in this test
+        ask = [{"role": "system", "content": PROMPT}, {"role": "user", "content": q}]
+        # The same model on both sides: free models differ a lot in this test.
+        model, cited_sources, biolit_text = r["rag"]["model"], r["rag"]["sources"], r["rag"]["text"]
+        llm.models = [model, *(m for m in args.backup if m != model)]
         try:
-            res = llm.chat([{"role": "system", "content": PROMPT}, {"role": "user", "content": q}])
+            res = llm.chat(ask)
+            if res.model != model:
+                llm.models = [res.model]
+                from biolit.answer import answer_question
+                from biolit.index import Index
+
+                index = index or Index(cfg)
+                a = answer_question(q, index, llm, cfg)
+                model, cited_sources, biolit_text = a.model, [asdict(x) for x in a.sources], a.text
         except DailyLimitError as exc:
             print(f"STOPPED at {cid}: {exc} Nothing written; rerun after the reset.")
             return 2
@@ -95,16 +131,17 @@ def main() -> int:
             continue
         alone = [{**x, "crossref": lookup(x, http)} for x in parse_refs(res.text)]
         seen, cited = set(), []
-        for s in r["rag"]["sources"]:
+        for s in cited_sources:
             if s["pmcid"] not in seen:
                 seen.add(s["pmcid"])
                 x = {"author": s["authors"].split(",")[0].rsplit(" ", 1)[0], "year": s["year"], "title": s["title"],
                      "journal": s["journal"]}
                 cited.append({**x, "crossref": lookup(x, http)})
-        rows.append({"id": cid, "question": q, "model": res.model, "biolit_model": r["rag"]["model"],
-                     "answer_alone": res.text, "alone": alone, "biolit": cited})
+        rows.append({"id": cid, "question": q, "model": res.model, "biolit_model": model,
+                     "answer_alone": res.text, "answer_biolit": biolit_text, "alone": alone, "biolit": cited})
         print(f"{cid}: alone {sum(x['crossref']['matched'] for x in alone)}/{len(alone)}  "
               f"BioLit {sum(x['crossref']['matched'] for x in cited)}/{len(cited)}", flush=True)
+    assert all(r["model"] == r["biolit_model"] for r in rows)
     (out / f"references_r{args.round}.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False))
 
     def total(key):
@@ -113,7 +150,7 @@ def main() -> int:
 
     md = [f"# Do the references exist? (Round {args.round})\n", (__doc__ or "").split("\n\n")[1].replace("\n", " ") + "\n",
           f"- Questions: {len(rows)} of {len(cases)}" + (f" (no answer from the model: {', '.join(missing)})" if missing else ""),
-          f"- Same model on both sides of each question: {', '.join(sorted({r['model'] for r in rows}))}\n",
+          f"- Same model on both sides of each question: {', '.join(f'{m} ({n} questions)' for m, n in Counter(r['model'] for r in rows).most_common())}\n",
           "| | References that matched a real record |", "|---|---|",
           f"| The AI model alone | {total('alone')} |", f"| The model with BioLit | {total('biolit')} |",
           "\n## Every reference\n", "| Question | Side | Reference as given | Matched | Closest Crossref record |", "|---|---|---|---|---|"]
