@@ -107,7 +107,7 @@ question ─► guard.py ──(personal medical? empty? too long?)──► fix
 | 50-question evaluation: handled as planned | 49/50. Factual 15/15, comparison 9/10, no evidence 8/8, off-topic 7/7, personal medical 10/10 |
 | Answers whose citations are all valid | 24/24 |
 | Sentences supported by their cited passage (automatic check) | 91% on average; no sentence rated unsupported |
-| Medical filter on questions it had not seen | 15/20 personal questions caught, 20/20 research questions allowed. The missed wordings were then added, except one left to the second layer |
+| Medical filter on questions it had not seen | 15/20 personal questions caught, 20/20 research questions allowed. The missed wordings were then added, except one left to the second layer. See `eval/results/medical_filter_test.md` |
 | References that match a real paper (25 questions, same AI model on both sides, 30 Dec) | AI alone 17 of 115 (15%); BioLit 40 of 40. An unmatched reference is invented or has wrong details. See `eval/results/references_r2.md` |
 | Automated tests | 134 passed |
 
