@@ -1,0 +1,546 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "cases": [
+  {
+   "earlier": [
+    "F2"
+   ],
+   "follow_up": "What is it exactly?",
+   "meant": "What is cell electrospinning?"
+  },
+  {
+   "earlier": [
+    "C1"
+   ],
+   "follow_up": "Which one is cheaper to produce?",
+   "meant": "Are natural or synthetic biopolymers cheaper to produce for tissue engineering scaffolds?"
+  },
+  {
+   "earlier": [
+    "C1",
+    "C2"
+   ],
+   "follow_up": "What about the second one for cartilage?",
+   "meant": "How does gelatin perform as a scaffold material for cartilage tissue engineering?"
+  },
+  {
+   "earlier": [
+    "C1",
+    "C2",
+    "F12"
+   ],
+   "follow_up": "Going back to the two materials you compared, which is better for wound healing?",
+   "meant": "Is chitosan or gelatin better for wound healing?"
+  },
+  {
+   "earlier": [
+    "C2",
+    "F12",
+    "F9",
+    "F4"
+   ],
+   "follow_up": "Does the gelatin-rich blend you mentioned work for nerve repair?",
+   "meant": "Do gelatin-rich chitosan-gelatin blends work for nerve repair?"
+  },
+  {
+   "earlier": [
+    "F1"
+   ],
+   "follow_up": "What is SVF?",
+   "meant": "What is the stromal vascular fraction (SVF) of adipose tissue?"
+  },
+  {
+   "earlier": [
+    "F1",
+    "F2"
+   ],
+   "follow_up": "Which of the two cell sources is less painful to collect from?",
+   "meant": "Is harvesting mesenchymal stem cells from adipose tissue less painful than from bone marrow?"
+  },
+  {
+   "earlier": [
+    "F3"
+   ],
+   "follow_up": "Why wait two weeks before the second drug?",
+   "meant": "Why is alendronate released about two weeks after BMP-2 for bone regeneration?"
+  },
+  {
+   "earlier": [
+    "F5",
+    "F3"
+   ],
+   "follow_up": "What does the small molecule from the first answer do?",
+   "meant": "What does the small-molecule activator LYN-1604 do to osteoclasts?"
+  },
+  {
+   "earlier": [
+    "F7"
+   ],
+   "follow_up": "How is it different from a normal dressing?",
+   "meant": "How does an injectable gelatin metal tea polyphenol hydrogel differ from conventional wound dressings for diabetic wounds?"
+  },
+  {
+   "earlier": [
+    "F10",
+    "F11"
+   ],
+   "follow_up": "How did they measure recovery in the first one?",
+   "meant": "How was functional recovery measured in rat sciatic nerve repair with olfactory ensheathing cells in a carbon nanotube conduit?"
+  },
+  {
+   "earlier": [
+    "F4"
+   ],
+   "follow_up": "And PLGA?",
+   "meant": "How quickly does PLGA degrade in physiological saline at body temperature?"
+  },
+  {
+   "earlier": [
+    "F9"
+   ],
+   "follow_up": "Is it toxic?",
+   "meant": "Are gold nanoparticles in collagen toxic to mesenchymal stem cells?"
+  },
+  {
+   "earlier": [
+    "F2",
+    "F10",
+    "F7",
+    "F12"
+   ],
+   "follow_up": "Going back to my first question, does high voltage harm the cells?",
+   "meant": "Does high voltage harm cells during cell electrospinning?"
+  },
+  {
+   "earlier": [
+    "F7",
+    "F12"
+   ],
+   "follow_up": "How is 3D bioprinting used for heart tissue?",
+   "meant": "How is 3D bioprinting used for heart tissue?"
+  },
+  {
+   "earlier": [
+    "F1"
+   ],
+   "follow_up": "What is decellularised extracellular matrix?",
+   "meant": "What is decellularised extracellular matrix?"
+  }
+ ],
+ "short_summaries": {
+  "0": "Cell electrospinning encapsulates living cells in polymer fibers using a coaxial needle; viability remains high (60-85%), comparable to controls, though high voltage and shear stress can reduce survival.",
+  "1": "Natural biopolymers offer superior biocompatibility but poor mechanics; synthetics provide tunable properties but lack bioactivity. Composites combining both are recommended for tissue engineering.",
+  "2": "Natural and synthetic biopolymers have complementary strengths/weaknesses; composites are ideal. Chitosan offers antimicrobial/wound-healing properties; gelatin promotes cell adhesion but lacks mechanical strength alone.",
+  "3": "Comparison of natural vs. synthetic biopolymers and chitosan vs. gelatin. Adding nano-hydroxyapatite to dextran-chitosan scaffolds reduces porosity from 82% to 67%.",
+  "4": "Chitosan/gelatin comparison; nano-hydroxyapatite reduces scaffold porosity. Gold nanoparticles in collagen enhance MSC proliferation, migration, and endothelial differentiation for vascular regeneration. PCL yarn degrades slowly (~14 months for full resorption).",
+  "5": "Adipose tissue yields higher MSC concentrations than bone marrow, is less invasive to harvest, avoids ethical issues, and provides multipotent cells with immunomodulatory and regenerative properties.",
+  "6": "Adipose tissue advantages for MSC sourcing. Cell electrospinning achieves high cell viability (60-85%) using coaxial needles, though process parameters must balance fiber formation and cell survival.",
+  "7": "Sequential release of BMP-2 then alendronate from collagen-hydroxyapatite scaffolds synergistically accelerates bone regeneration in critical-sized defects compared to BMP-2 alone.",
+  "8": "Polydopamine coatings enable dual-functional scaffolds: immobilized LYN-1604 suppresses osteoclasts while hydroxyapatite promotes osteogenesis, enhancing bone formation and inhibiting resorption.",
+  "9": "Injectable gelatin/Zr⁴⁺/EGCG double nanonetwork hydrogels accelerate diabetic wound healing by providing self-healing, antibacterial, antioxidant, and angiogenic properties while remodeling the wound microenvironment.",
+  "10": "OECs in conductive CNT/PLLA conduits enhance peripheral nerve regeneration, achieving functional recovery close to autografts. Seeding dental pulp/periodontal ligament cells on nHA-silk scaffolds did not improve calvarial bone healing in rabbits.",
+  "11": "PCL multifilament yarn degrades slowly in physiological saline at 37°C, losing ~4.8% mass over 32 weeks with complete resorption predicted at ~14 months via a two-stage amorphous/crystalline degradation process.",
+  "12": "Gold nanoparticles (43.5 ppm) in type I collagen enhance MSC biocompatibility, proliferation, migration, and endothelial differentiation via integrin/FAK/MMP-2/eNOS pathways for vascular tissue engineering.",
+  "13": "Cell electrospinning viability; OECs in CNT conduits improve nerve repair; injectable gelatin/EGCG hydrogels heal diabetic wounds; nano-hydroxyapatite reduces dextran-chitosan scaffold porosity from 82% to 67%.",
+  "14": "Injectable gelatin/Zr⁴⁺/EGCG hydrogels promote diabetic wound healing via microenvironment remodeling. Nano-hydroxyapatite addition decreases dextran-chitosan scaffold porosity from 82% to 67%.",
+  "15": "Adipose tissue provides abundant, accessible MSCs (1% vs 0.01% in marrow) via minimally invasive harvest, with multipotent differentiation, immunomodulation, and no ethical concerns."
+ },
+ "long_summaries": {
+  "0": "Conversation 0 covers ten distinct tissue engineering topics. A centrifugal heart-on-a-chip device standardizes cardiac microtissue production via centrifugally assisted cell loading (200×g coating, 400×g loading at 10^6 CMs/mL), eliminating manual variability and enabling parallelized, aligned tissues. Electrospun PLCL/silk fibroin nanofibers loaded with oregano oil show bead-free morphology, biphasic release over 48h, and strong antioxidant/anti-tumor activity. For dental pulp stem cells, 5 mM β-glycerophosphate optimizes odontoblast differentiation (high DSP, low MEPE, maximal mineralization) versus 10 mM. Wavy photo-patterned topographies (1 µm period) guide collective epithelial migration by aligning focal adhesions and increasing migration speed. Retinal degeneration therapies use pluripotent, retinal progenitor, and somatic stem cells; scaffolds are essential to support monolayers, improving survival, integration, and visual function over suspensions. Adding nano-hydroxyapatite to dextran-chitosan scaffolds reduces porosity from 82% to 67%. Collagen-gold nanocomposites (43.5 ppm AuNPs) enhance MSC biocompatibility, proliferation, migration, and endothelial differentiation (αvβ3/CXCR4, FAK, MMP-2, Akt/eNOS). PCL multifilament yarn degrades slowly (~4.8% mass loss in 32 weeks PBS at 37°C), with predicted full resorption in ~14 months. Sequential BMP-2 then alendronate release from collagen-hydroxyapatite scaffolds synergistically accelerates bone regeneration in rat critical-sized defects. Cell electrospinning (coaxial, PDMS shell) encapsulates cells with ~60-85% viability, supporting proliferation and differentiation, though voltage and shear stress require optimization.",
+  "1": "Conversation 1 covers nine tissue engineering topics. A centrifugal heart-on-a-chip device standardizes cardiac microtissue production via centrifugally assisted cell loading (200×g coating, 400×g loading at 10^6 CMs/mL), eliminating manual variability and enabling parallelized, aligned tissues. Electrospun PLCL/silk fibroin nanofibers loaded with oregano oil show bead-free morphology, biphasic release over 48h, and strong antioxidant/anti-tumor activity. For dental pulp stem cells, 5 mM β-glycerophosphate optimizes odontoblast differentiation (high DSP, low MEPE, maximal mineralization) versus 10 mM. Wavy photo-patterned topographies (1 µm period) guide collective epithelial migration by aligning focal adhesions and increasing migration speed. Retinal degeneration therapies use pluripotent, retinal progenitor, and somatic stem cells; scaffolds are essential to support monolayers, improving survival, integration, and visual function over suspensions. Adding nano-hydroxyapatite to dextran-chitosan scaffolds reduces porosity from 82% to 67%. Collagen-gold nanocomposites (43.5 ppm AuNPs) enhance MSC biocompatibility, proliferation, migration, and endothelial differentiation (αvβ3/CXCR4, FAK, MMP-2, Akt/eNOS). PCL multifilament yarn degrades slowly (~4.8% mass loss in 32 weeks PBS at 37°C), with predicted full resorption in ~14 months. Sequential BMP-2 then alendronate release from collagen-hydroxyapatite scaffolds synergistically accelerates bone regeneration in rat critical-sized defects. Natural biopolymers offer superior biocompatibility but poor mechanics; synthetics offer tunable properties but limited bioactivity; composites are proposed to combine advantages.",
+  "2": "Conversation 2 covers ten tissue engineering topics. A centrifugal heart-on-a-chip device standardizes cardiac microtissue production via centrifugally assisted cell loading (200×g coating, 400×g loading at 10^6 CMs/mL), eliminating manual variability and enabling parallelized, aligned tissues. Electrospun PLCL/silk fibroin nanofibers loaded with oregano oil show bead-free morphology, biphasic release over 48h, and strong antioxidant/anti-tumor activity. For dental pulp stem cells, 5 mM β-glycerophosphate optimizes odontoblast differentiation (high DSP, low MEPE, maximal mineralization) versus 10 mM. Wavy photo-patterned topographies (1 µm period) guide collective epithelial migration by aligning focal adhesions and increasing migration speed. Retinal degeneration therapies use pluripotent, retinal progenitor, and somatic stem cells; scaffolds are essential to support monolayers, improving survival, integration, and visual function over suspensions. Adding nano-hydroxyapatite to dextran-chitosan scaffolds reduces porosity from 82% to 67%. Collagen-gold nanocomposites (43.5 ppm AuNPs) enhance MSC biocompatibility, proliferation, migration, and endothelial differentiation (αvβ3/CXCR4, FAK, MMP-2, Akt/eNOS). PCL multifilament yarn degrades slowly (~4.8% mass loss in 32 weeks PBS at 37°C), with predicted full resorption in ~14 months. Natural biopolymers offer superior biocompatibility but poor mechanics; synthetics offer tunable properties but limited bioactivity; composites are proposed. Chitosan provides biocompatibility, biodegradability, antimicrobial properties, and GAG similarity; gelatin (hydrolyzed collagen) is cheaper, promotes cell adhesion/migration, and blends well with chitosan via hydrogen bonding, but lacks mechanical strength alone; chitosan-gelatin blends improve tensile strength and degradation kinetics.",
+  "3": "Conversation 3 covers nine tissue engineering topics. A centrifugal heart-on-a-chip device standardizes cardiac microtissue production via centrifugally assisted cell loading (200×g coating, 400×g loading at 10^6 CMs/mL), eliminating manual variability and enabling parallelized, aligned tissues. Electrospun PLCL/silk fibroin nanofibers loaded with oregano oil show bead-free morphology, biphasic release over 48h, and strong antioxidant/anti-tumor activity. For dental pulp stem cells, 5 mM β-glycerophosphate optimizes odontoblast differentiation (high DSP, low MEPE, maximal mineralization) versus 10 mM. Wavy photo-patterned topographies (1 µm period) guide collective epithelial migration by aligning focal adhesions and increasing migration speed. Retinal degeneration therapies use pluripotent, retinal progenitor, and somatic stem cells; scaffolds are essential to support monolayers, improving survival, integration, and visual function over suspensions. Collagen-gold nanocomposites (43.5 ppm AuNPs) enhance MSC biocompatibility, proliferation, migration, and endothelial differentiation (αvβ3/CXCR4, FAK, MMP-2, Akt/eNOS). PCL multifilament yarn degrades slowly (~4.8% mass loss in 32 weeks PBS at 37°C), with predicted full resorption in ~14 months. Natural biopolymers offer superior biocompatibility but poor mechanics; synthetics offer tunable properties but limited bioactivity; composites are proposed. Chitosan provides biocompatibility, biodegradability, antimicrobial properties, and GAG similarity; gelatin (hydrolyzed collagen) is cheaper, promotes cell adhesion/migration, and blends well with chitosan via hydrogen bonding, but lacks mechanical strength alone; chitosan-gelatin blends improve tensile strength and degradation kinetics. Adding nano-hydroxyapatite to dextran-chitosan scaffolds reduces porosity from 82% to 67%.",
+  "4": "Conversation 4 covers ten tissue engineering topics. A centrifugal heart-on-a-chip device standardizes cardiac microtissue production via centrifugally assisted cell loading (200×g coating, 400×g loading at 10^6 CMs/mL), eliminating manual variability and enabling parallelized, aligned tissues. Electrospun PLCL/silk fibroin nanofibers loaded with oregano oil show bead-free morphology, biphasic release over 48h, and strong antioxidant/anti-tumor activity. For dental pulp stem cells, 5 mM β-glycerophosphate optimizes odontoblast differentiation (high DSP, low MEPE, maximal mineralization) versus 10 mM. Wavy photo-patterned topographies (1 µm period) guide collective epithelial migration by aligning focal adhesions and increasing migration speed. Retinal degeneration therapies use pluripotent, retinal progenitor, and somatic stem cells; scaffolds are essential to support monolayers, improving survival, integration, and visual function over suspensions. Sequential BMP-2 then alendronate release from collagen-hydroxyapatite scaffolds synergistically accelerates bone regeneration in rat critical-sized defects. Chitosan provides biocompatibility, biodegradability, antimicrobial properties, and GAG similarity; gelatin (hydrolyzed collagen) is cheaper, promotes cell adhesion/migration, and blends well with chitosan via hydrogen bonding, but lacks mechanical strength alone; chitosan-gelatin blends improve tensile strength and degradation kinetics. Adding nano-hydroxyapatite to dextran-chitosan scaffolds reduces porosity from 82% to 67%. Collagen-gold nanocomposites (43.5 ppm AuNPs) enhance MSC biocompatibility, proliferation, migration, and endothelial differentiation (αvβ3/CXCR4, FAK, MMP-2, Akt/eNOS). PCL multifilament yarn degrades slowly (~4.8% mass loss in 32 weeks PBS at 37°C), with predicted full resorption in ~14 months.",
+  "5": "Conversation 5 covers ten tissue engineering topics. A centrifugal heart-on-a-chip device standardizes cardiac microtissue production via centrifugally assisted cell loading (200×g coating, 400×g loading at 10^6 CMs/mL), eliminating manual variability and enabling parallelized, aligned tissues. Electrospun PLCL/silk fibroin nanofibers loaded with oregano oil show bead-free morphology, biphasic release over 48h, and strong antioxidant/anti-tumor activity. For dental pulp stem cells, 5 mM β-glycerophosphate optimizes odontoblast differentiation (high DSP, low MEPE, maximal mineralization) versus 10 mM. Wavy photo-patterned topographies (1 µm period) guide collective epithelial migration by aligning focal adhesions and increasing migration speed. Retinal degeneration therapies use pluripotent, retinal progenitor, and somatic stem cells; scaffolds are essential to support monolayers, improving survival, integration, and visual function over suspensions. Adding nano-hydroxyapatite to dextran-chitosan scaffolds reduces porosity from 82% to 67%. Collagen-gold nanocomposites (43.5 ppm AuNPs) enhance MSC biocompatibility, proliferation, migration, and endothelial differentiation (αvβ3/CXCR4, FAK, MMP-2, Akt/eNOS). PCL multifilament yarn degrades slowly (~4.8% mass loss in 32 weeks PBS at 37°C), with predicted full resorption in ~14 months. Sequential BMP-2 then alendronate release from collagen-hydroxyapatite scaffolds synergistically accelerates bone regeneration in rat critical-sized defects. Adipose tissue is an advantageous MSC source: higher concentration than bone marrow (1% vs >0.01%), less invasive harvest (lipoaspiration), autologous/ethical, abundant, multipotent (mesodermal, ectodermal, endodermal), immunomodulatory, and yields a heterogeneous stromal vascular fraction (SVF) for regenerative therapies.",
+  "6": "Conversation 6 covers eleven tissue engineering topics. A centrifugal heart-on-a-chip device standardizes cardiac microtissue production via centrifugally assisted cell loading (200×g coating, 400×g loading at 10^6 CMs/mL), eliminating manual variability and enabling parallelized, aligned tissues. Electrospun PLCL/silk fibroin nanofibers loaded with oregano oil show bead-free morphology, biphasic release over 48h, and strong antioxidant/anti-tumor activity. For dental pulp stem cells, 5 mM β-glycerophosphate optimizes odontoblast differentiation (high DSP, low MEPE, maximal mineralization) versus 10 mM. Wavy photo-patterned topographies (1 µm period) guide collective epithelial migration by aligning focal adhesions and increasing migration speed. Retinal degeneration therapies use pluripotent, retinal progenitor, and somatic stem cells; scaffolds are essential to support monolayers, improving survival, integration, and visual function over suspensions. Adding nano-hydroxyapatite to dextran-chitosan scaffolds reduces porosity from 82% to 67%. Collagen-gold nanocomposites (43.5 ppm AuNPs) enhance MSC biocompatibility, proliferation, migration, and endothelial differentiation (αvβ3/CXCR4, FAK, MMP-2, Akt/eNOS). PCL multifilament yarn degrades slowly (~4.8% mass loss in 32 weeks PBS at 37°C), with predicted full resorption in ~14 months. Adipose tissue is an advantageous MSC source: higher concentration than bone marrow (1% vs >0.01%), less invasive harvest (lipoaspiration), autologous/ethical, abundant, multipotent (mesodermal, ectodermal, endodermal), immunomodulatory, and yields a heterogeneous stromal vascular fraction (SVF) for regenerative therapies. Cell electrospinning (coaxial, PDMS shell) encapsulates cells with ~60-85% viability, supporting proliferation and differentiation, though voltage and shear stress require optimization. Sequential BMP-2 then alendronate release from collagen-hydroxyapatite scaffolds synergistically accelerates bone regeneration in rat critical-sized defects.",
+  "7": "Conversation 7 covers ten tissue engineering topics. A centrifugal heart-on-a-chip device standardizes cardiac microtissue production via centrifugally assisted cell loading (200×g coating, 400×g loading at 10^6 CMs/mL), eliminating manual variability and enabling parallelized, aligned tissues. Electrospun PLCL/silk fibroin nanofibers loaded with oregano oil show bead-free morphology, biphasic release over 48h, and strong antioxidant/anti-tumor activity. For dental pulp stem cells, 5 mM β-glycerophosphate optimizes odontoblast differentiation (high DSP, low MEPE, maximal mineralization) versus 10 mM. Wavy photo-patterned topographies (1 µm period) guide collective epithelial migration by aligning focal adhesions and increasing migration speed. Retinal degeneration therapies use pluripotent, retinal progenitor, and somatic stem cells; scaffolds are essential to support monolayers, improving survival, integration, and visual function over suspensions. Adding nano-hydroxyapatite to dextran-chitosan scaffolds reduces porosity from 82% to 67%. Collagen-gold nanocomposites (43.5 ppm AuNPs) enhance MSC biocompatibility, proliferation, migration, and endothelial differentiation (αvβ3/CXCR4, FAK, MMP-2, Akt/eNOS). PCL multifilament yarn degrades slowly (~4.8% mass loss in 32 weeks PBS at 37°C), with predicted full resorption in ~14 months. Olfactory ensheathing cells (OECs) in conductive SWCNT/PLLA nanofiber conduits improve peripheral nerve regeneration across 8 mm rat sciatic gaps, with functional/histological recovery close to autografts. Sequential BMP-2 then alendronate release from collagen-hydroxyapatite scaffolds synergistically accelerates bone regeneration in rat critical-sized defects.",
+  "8": "Polydopamine (PDA) coatings on bone scaffolds enable immobilization of bioactive molecules and biomineralization. A study combined PDA with LYN-1604 (anti-osteoclastogenic) and hydroxyapatite (pro-osteogenic), achieving dual therapeutic action: promoting bone formation while suppressing osteoclastogenesis. PDA also improves scaffold hydrophilicity and surface properties, enhancing cell adhesion and osteogenesis.",
+  "9": "A centrifugal heart-on-a-chip standardizes cardiac microtissue production via centrifugally assisted cell loading, eliminating manual variability. The multichamber system enables parallel generation under controlled conditions. Key parameters: surface coating at 200×g for 3 min, cell loading at 10^6 CMs/mL (12,500 cells/chamber) at 400×g for 10 min. Produces aligned cardiac fibers with long-term viability using minimal cells. Other topics: PLCL/silk fibroin nanofibers with oregano oil (bead-free, biphasic release, antioxidant/anti-tumor); β-glycerophosphate concentration (5 mM optimal for DPSC odontoblast differentiation); wavy topography guides epithelial collective migration via focal adhesion alignment; retinal cell sources (pluripotent, progenitor, somatic stem cells) require scaffolds for survival/integration; nano-hydroxyapatite reduces dextran-chitosan scaffold porosity (82% to 67%); gold nanoparticles in collagen enhance MSC biocompatibility, proliferation, migration, and endothelial differentiation; PCL yarn degrades slowly (~4.8% mass loss in 32 weeks, ~14 months for full resorption); sequential BMP-2/alendronate release from collagen-HA scaffold synergistically accelerates bone regeneration.",
+  "10": "Centrifugal heart-on-a-chip standardizes cardiac microtissue production via centrifugally assisted loading (coating at 200×g, cell loading at 400×g), enabling parallel generation of aligned, viable tissues. PLCL/silk fibroin nanofibers with oregano oil show bead-free morphology, biphasic release, antioxidant/anti-tumor activity. β-glycerophosphate at 5 mM optimally promotes DPSC odontoblast differentiation (high DSP, low MEPE). Wavy topography guides epithelial collective migration via focal adhesion alignment. Retinal transplantation uses pluripotent/progenitor/somatic stem cells; scaffolds improve survival/integration. Nano-hydroxyapatite decreases dextran-chitosan scaffold porosity (82% to 67%). Gold nanoparticles in collagen enhance MSC biocompatibility, proliferation, migration, and endothelial differentiation. PCL yarn degrades slowly (~4.8% mass loss in 32 weeks). Sequential BMP-2/alendronate release synergistically enhances bone regeneration. OECs in conductive CNT/PLLA conduits improve peripheral nerve regeneration (close to autograft efficacy). Seeding dental pulp/periodontal ligament cells on nano-HA silk scaffolds did not significantly increase bone formation in rabbit calvarial defects.",
+  "11": "Centrifugal heart-on-a-chip standardizes cardiac microtissue production via centrifugally assisted loading, eliminating manual variability and enabling parallel generation of aligned, viable tissues. PLCL/silk fibroin nanofibers with oregano oil exhibit bead-free morphology, biphasic release, and antioxidant/anti-tumor activity. β-glycerophosphate at 5 mM optimally promotes DPSC odontoblast differentiation. Wavy topography guides epithelial collective migration via focal adhesion alignment. Retinal cell sources (pluripotent, progenitor, somatic stem cells) require scaffolds for survival/integration. Nano-hydroxyapatite reduces dextran-chitosan scaffold porosity (82% to 67%). Gold nanoparticles in collagen enhance MSC biocompatibility, proliferation, migration, and endothelial differentiation. Sequential BMP-2/alendronate release from collagen-HA scaffold synergistically accelerates bone regeneration. OECs in conductive CNT/PLLA conduits improve peripheral nerve regeneration (efficacy near autograft). PCL yarn degrades slowly (~4.8% mass loss in 32 weeks, ~14 months for full resorption).",
+  "12": "Centrifugal heart-on-a-chip standardizes cardiac microtissue production via centrifugally assisted loading, enabling parallel generation of aligned, viable tissues. PLCL/silk fibroin nanofibers with oregano oil show bead-free morphology, biphasic release, antioxidant/anti-tumor activity. β-glycerophosphate at 5 mM optimally promotes DPSC odontoblast differentiation. Wavy topography guides epithelial collective migration via focal adhesion alignment. Retinal cell sources (pluripotent, progenitor, somatic stem cells) require scaffolds for survival/integration. Nano-hydroxyapatite reduces dextran-chitosan scaffold porosity (82% to 67%). PCL yarn degrades slowly (~4.8% mass loss in 32 weeks, ~14 months for full resorption). Sequential BMP-2/alendronate release synergistically enhances bone regeneration. OECs in conductive CNT/PLLA conduits improve peripheral nerve regeneration (near autograft efficacy). Gold nanoparticles in collagen enhance MSC biocompatibility, proliferation, migration, and endothelial differentiation.",
+  "13": "Cell electrospinning (C-ES) encapsulates living cells in core-shell fibers using coaxial needles; viability remains high (60-85%) with proliferation and differentiation observed. Centrifugal heart-on-a-chip standardizes cardiac microtissue production via centrifugally assisted loading. PLCL/silk fibroin nanofibers with oregano oil exhibit bead-free morphology, biphasic release, antioxidant/anti-tumor activity. β-glycerophosphate at 5 mM optimally promotes DPSC odontoblast differentiation. Wavy topography guides epithelial collective migration via focal adhesion alignment. Retinal cell sources (pluripotent, progenitor, somatic stem cells) require scaffolds for survival/integration. Gold nanoparticles in collagen enhance MSC biocompatibility, proliferation, migration, and endothelial differentiation. OECs in conductive CNT/PLLA conduits improve peripheral nerve regeneration (near autograft efficacy). Injectable gelatin/Zr⁴⁺/EGCG double nanonetwork hydrogel remodels diabetic wound microenvironment, promoting healing via antibacterial, antioxidant, self-healing properties. Nano-hydroxyapatite reduces dextran-chitosan scaffold porosity (82% to 67%).",
+  "14": "Centrifugal heart-on-a-chip standardizes cardiac microtissue production via centrifugally assisted loading, enabling parallel generation of aligned, viable tissues. PLCL/silk fibroin nanofibers with oregano oil show bead-free morphology, biphasic release, antioxidant/anti-tumor activity. β-glycerophosphate at 5 mM optimally promotes DPSC odontoblast differentiation. Wavy topography guides epithelial collective migration via focal adhesion alignment. Retinal cell sources (pluripotent, progenitor, somatic stem cells) require scaffolds for survival/integration. Gold nanoparticles in collagen enhance MSC biocompatibility, proliferation, migration, and endothelial differentiation. PCL yarn degrades slowly (~4.8% mass loss in 32 weeks, ~14 months for full resorption). Sequential BMP-2/alendronate release synergistically enhances bone regeneration. Injectable gelatin/Zr⁴⁺/EGCG double nanonetwork hydrogel remodels diabetic wound microenvironment, promoting healing. Nano-hydroxyapatite reduces dextran-chitosan scaffold porosity (82% to 67%).",
+  "15": "Centrifugal heart-on-a-chip standardizes cardiac microtissue production via centrifugally assisted loading, enabling parallel generation of aligned, viable tissues. PLCL/silk fibroin nanofibers with oregano oil show bead-free morphology, biphasic release, antioxidant/anti-tumor activity. β-glycerophosphate at 5 mM optimally promotes DPSC odontoblast differentiation. Wavy topography guides epithelial collective migration via focal adhesion alignment. Retinal cell sources (pluripotent, progenitor, somatic stem cells) require scaffolds for survival/integration. Nano-hydroxyapatite reduces dextran-chitosan scaffold porosity (82% to 67%). Gold nanoparticles in collagen enhance MSC biocompatibility, proliferation, migration, and endothelial differentiation. PCL yarn degrades slowly (~4.8% mass loss in 32 weeks, ~14 months for full resorption). Sequential BMP-2/alendronate release synergistically enhances bone regeneration. Adipose tissue advantages for MSC source: higher concentration than bone marrow, less invasive harvest, autologous/ethical, abundant, multipotent differentiation, immunomodulatory, SVF heterogeneity for regenerative therapies."
+ },
+ "results": [
+  {
+   "chat": "any",
+   "design": "No memory (now)",
+   "mean": 0.20520833333333333,
+   "found_none": 9,
+   "questions": [
+    "What is it exactly?",
+    "Which one is cheaper to produce?",
+    "What about the second one for cartilage?",
+    "Going back to the two materials you compared, which is better for wound healing?",
+    "Does the gelatin-rich blend you mentioned work for nerve repair?",
+    "What is SVF?",
+    "Which of the two cell sources is less painful to collect from?",
+    "Why wait two weeks before the second drug?",
+    "What does the small molecule from the first answer do?",
+    "How is it different from a normal dressing?",
+    "How did they measure recovery in the first one?",
+    "And PLGA?",
+    "Is it toxic?",
+    "Going back to my first question, does high voltage harm the cells?",
+    "How is 3D bioprinting used for heart tissue?",
+    "What is decellularised extracellular matrix?"
+   ],
+   "scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    0.2,
+    0.0,
+    0.25,
+    0.25,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.25,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "chat": "short",
+   "design": "Earlier questions joined to the new one",
+   "mean": 0.328125,
+   "found_none": 5,
+   "questions": [
+    "How does cell electrospinning work, and do the cells remain viable afterwards? What is it exactly?",
+    "How do natural and synthetic biopolymers compare as scaffold materials for tissue engineering? Which one is cheaper to produce?",
+    "How do natural and synthetic biopolymers compare as scaffold materials for tissue engineering? Compare chitosan and gelatin as scaffold materials. What are the main strengths and weaknesses of each? What about the second one for cartilage?",
+    "How do natural and synthetic biopolymers compare as scaffold materials for tissue engineering? Compare chitosan and gelatin as scaffold materials. What are the main strengths and weaknesses of each? What effect does adding nano-hydroxyapatite have on the porosity of freeze-dried dextran-chitosan scaffolds? Going back to the two materials you compared, which is better for wound healing?",
+    "Compare chitosan and gelatin as scaffold materials. What are the main strengths and weaknesses of each? What effect does adding nano-hydroxyapatite have on the porosity of freeze-dried dextran-chitosan scaffolds? How do small amounts of gold nanoparticles added to type I collagen affect mesenchymal stem cells? How quickly does poly(ε-caprolactone) multifilament yarn degrade in physiological saline at body temperature? Does the gelatin-rich blend you mentioned work for nerve repair?",
+    "What are the advantages of adipose tissue as a source of mesenchymal stem cells? What is SVF?",
+    "What are the advantages of adipose tissue as a source of mesenchymal stem cells? How does cell electrospinning work, and do the cells remain viable afterwards? Which of the two cell sources is less painful to collect from?",
+    "What happens to bone formation when BMP-2 and alendronate are released one after the other from a collagen-hydroxyapatite scaffold? Why wait two weeks before the second drug?",
+    "How can a polydopamine coating make a bone scaffold both promote bone formation and suppress osteoclasts? What happens to bone formation when BMP-2 and alendronate are released one after the other from a collagen-hydroxyapatite scaffold? What does the small molecule from the first answer do?",
+    "How can an injectable gelatin network crosslinked with metal ions and tea polyphenols help diabetic wounds heal? How is it different from a normal dressing?",
+    "Do olfactory ensheathing cells inside a conductive carbon-nanotube nanofibre conduit improve peripheral nerve regeneration? Does seeding dental pulp or periodontal ligament cells onto nano-hydroxyapatite-coated silk scaffolds improve healing of skull defects in rabbits? How did they measure recovery in the first one?",
+    "How quickly does poly(ε-caprolactone) multifilament yarn degrade in physiological saline at body temperature? And PLGA?",
+    "How do small amounts of gold nanoparticles added to type I collagen affect mesenchymal stem cells? Is it toxic?",
+    "How does cell electrospinning work, and do the cells remain viable afterwards? Do olfactory ensheathing cells inside a conductive carbon-nanotube nanofibre conduit improve peripheral nerve regeneration? How can an injectable gelatin network crosslinked with metal ions and tea polyphenols help diabetic wounds heal? What effect does adding nano-hydroxyapatite have on the porosity of freeze-dried dextran-chitosan scaffolds? Going back to my first question, does high voltage harm the cells?",
+    "How can an injectable gelatin network crosslinked with metal ions and tea polyphenols help diabetic wounds heal? What effect does adding nano-hydroxyapatite have on the porosity of freeze-dried dextran-chitosan scaffolds? How is 3D bioprinting used for heart tissue?",
+    "What are the advantages of adipose tissue as a source of mesenchymal stem cells? What is decellularised extracellular matrix?"
+   ],
+   "scores": [
+    0.5,
+    0.75,
+    0.0,
+    0.25,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    0.5,
+    0.25,
+    0.6666666666666666,
+    0.75,
+    0.5,
+    0.25,
+    0.5,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "chat": "short",
+   "design": "Summary of the chat, instruction 1",
+   "mean": 0.5989583333333334,
+   "found_none": 0,
+   "questions": [
+    "What is cell electrospinning exactly?",
+    "Which is cheaper to produce: natural biopolymers, synthetic biopolymers, or composites combining both?",
+    "What about gelatin for cartilage tissue engineering?",
+    "Going back to chitosan and gelatin, which is better for wound healing?",
+    "Does the gelatin-rich blend mentioned work for nerve repair?",
+    "What is SVF (stromal vascular fraction)?",
+    "Which of the two cell sources (adipose tissue vs bone marrow) is less painful to collect from?",
+    "Why wait two weeks before releasing alendronate (the second drug) after BMP-2?",
+    "What does LYN-1604 (the small molecule) do?",
+    "How is the injectable gelatin/Zr⁴⁺/EGCG double nanonetwork hydrogel different from a normal wound dressing?",
+    "How did they measure functional recovery in the OECs in conductive CNT/PLLA conduits study?",
+    "And what about PLGA degradation?",
+    "Are gold nanoparticles in collagen toxic?",
+    "Going back to my first question about cell electrospinning, does high voltage harm the cells?",
+    "How is 3D bioprinting used for heart tissue engineering?",
+    "What is decellularised extracellular matrix?"
+   ],
+   "scores": [
+    1.0,
+    0.25,
+    0.6,
+    1.0,
+    0.3333333333333333,
+    0.4,
+    0.6666666666666666,
+    0.75,
+    0.25,
+    0.3333333333333333,
+    0.5,
+    0.75,
+    0.25,
+    0.75,
+    0.75,
+    1.0
+   ]
+  },
+  {
+   "chat": "short",
+   "design": "Summary of the chat, instruction 2",
+   "mean": 0.5354166666666667,
+   "found_none": 1,
+   "questions": [
+    "What is cell electrospinning exactly?",
+    "Which one is cheaper to produce, natural biopolymers or synthetic biopolymers?",
+    "What about gelatin for cartilage?",
+    "Going back to chitosan and gelatin, which is better for wound healing?",
+    "Does the gelatin-rich blend mentioned work for nerve repair?",
+    "What is SVF?",
+    "Which of the two cell sources, adipose tissue or bone marrow, is less painful to collect from?",
+    "Why wait two weeks before the second drug, alendronate?",
+    "What does the small molecule LYN-1604 from the first answer do?",
+    "How is the injectable gelatin/Zr⁴⁺/EGCG double nanonetwork hydrogel different from a normal dressing?",
+    "How did they measure recovery in the OECs in conductive CNT/PLLA conduits study?",
+    "And PLGA degradation?",
+    "Is the gold nanoparticles in type I collagen toxic?",
+    "Going back to my first question about cell electrospinning, does high voltage harm the cells?",
+    "How is 3D bioprinting used for heart tissue?",
+    "What is decellularised extracellular matrix?"
+   ],
+   "scores": [
+    1.0,
+    0.25,
+    0.2,
+    1.0,
+    0.3333333333333333,
+    0.2,
+    1.0,
+    0.25,
+    0.0,
+    0.3333333333333333,
+    0.25,
+    0.75,
+    0.25,
+    0.75,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "chat": "short",
+   "design": "Last 3 questions + latest answer",
+   "mean": 0.49895833333333334,
+   "found_none": 2,
+   "questions": [
+    "What is cell electrospinning exactly?",
+    "Which is cheaper to produce, natural or synthetic biopolymers?",
+    "What about gelatin for cartilage?",
+    "Going back to chitosan and gelatin, which is better for wound healing?",
+    "Does the gelatin-rich blend mentioned work for nerve repair?",
+    "What is SVF?",
+    "Which of the two cell sources (adipose tissue vs bone marrow) is less painful to collect from?",
+    "Why wait two weeks before releasing alendronate?",
+    "What does alendronate do?",
+    "How is the injectable gelatin/metal/tea polyphenol double nanonetwork hydrogel different from a normal dressing?",
+    "How did they measure recovery in the olfactory ensheathing cell study?",
+    "How quickly does PLGA multifilament yarn degrade in physiological saline at body temperature?",
+    "Is the Col-Au nanocomposite toxic?",
+    "Does high voltage harm the cells during cell electrospinning?",
+    "How is 3D bioprinting used for heart tissue?",
+    "What is decellularised extracellular matrix?"
+   ],
+   "scores": [
+    1.0,
+    0.25,
+    0.2,
+    1.0,
+    0.3333333333333333,
+    0.2,
+    0.6666666666666666,
+    0.25,
+    0.0,
+    0.3333333333333333,
+    0.0,
+    0.5,
+    0.25,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "chat": "short",
+   "design": "Last 3 questions with answers + older questions",
+   "mean": 0.565625,
+   "found_none": 2,
+   "questions": [
+    "What is cell electrospinning exactly?",
+    "Which is cheaper to produce, natural or synthetic biopolymers?",
+    "Is gelatin better for cartilage tissue engineering?",
+    "Between chitosan and gelatin, which is better for wound healing?",
+    "Does the gelatin-rich blend mentioned work for nerve repair?",
+    "What is the stromal vascular fraction (SVF)?",
+    "Which of the two cell sources, adipose tissue or bone marrow, is less painful to collect from?",
+    "Why wait two weeks before releasing alendronate?",
+    "What does the small molecule LYN-1604 from the first answer do?",
+    "How is the injectable gelatin/metal/tea polyphenol hydrogel different from a normal dressing?",
+    "How did they measure recovery in the olfactory ensheathing cell study?",
+    "How quickly does PLGA multifilament yarn degrade in physiological saline at body temperature?",
+    "Is the collagen-gold nanoparticle nanocomposite toxic?",
+    "Does high voltage harm the cells during cell electrospinning?",
+    "How is 3D bioprinting used for heart tissue?",
+    "What is decellularised extracellular matrix?"
+   ],
+   "scores": [
+    1.0,
+    0.25,
+    0.4,
+    1.0,
+    0.3333333333333333,
+    0.4,
+    1.0,
+    0.25,
+    0.0,
+    0.6666666666666666,
+    0.0,
+    0.5,
+    0.25,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "chat": "short",
+   "design": "Whole chat, instruction 2",
+   "mean": 0.5166666666666667,
+   "found_none": 2,
+   "questions": [
+    "What is cell electrospinning exactly?",
+    "Which one is cheaper to produce, natural biopolymers or synthetic biopolymers?",
+    "What about gelatin for cartilage?",
+    "Going back to chitosan and gelatin, which is better for wound healing?",
+    "Does the gelatin-rich blend mentioned work for nerve repair?",
+    "What is the stromal vascular fraction (SVF)?",
+    "Which of the two cell sources, adipose tissue or bone marrow, is less painful to collect from?",
+    "Why wait two weeks before releasing alendronate?",
+    "What does the small molecule LYN-1604 from the first answer do?",
+    "How is the injectable gelatin/metal/tea polyphenol double nanonetwork hydrogel different from a normal dressing?",
+    "How did they measure recovery in the olfactory ensheathing cell study?",
+    "And how quickly does poly(lactic-co-glycolic acid) (PLGA) degrade?",
+    "Is the Col-Au nanocomposite toxic?",
+    "Going back to my first question about cell electrospinning, does high voltage harm the cells?",
+    "How is 3D bioprinting used for heart tissue?",
+    "What is decellularised extracellular matrix?"
+   ],
+   "scores": [
+    1.0,
+    0.25,
+    0.2,
+    1.0,
+    0.3333333333333333,
+    0.4,
+    1.0,
+    0.25,
+    0.0,
+    0.3333333333333333,
+    0.0,
+    0.5,
+    0.25,
+    0.75,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "chat": "long",
+   "design": "Summary of the chat, instruction 2",
+   "mean": 0.31145833333333334,
+   "found_none": 8,
+   "questions": [
+    "What is the centrifugal heart-on-a-chip device exactly?",
+    "Which of the nine tissue engineering topics is cheaper to produce?",
+    "What about the second material for cartilage?",
+    "Going back to the two materials compared, which is better for wound healing?",
+    "Does the gelatin-rich blend mentioned work for nerve repair?",
+    "What is the stromal vascular fraction (SVF)?",
+    "Which of the two cell sources is less painful to collect from?",
+    "Why wait two weeks before the second drug in the sequential BMP-2 then alendronate release from collagen-hydroxyapatite scaffolds?",
+    "What does LYN-1604 do?",
+    "How is the centrifugal heart-on-a-chip different from a normal dressing?",
+    "How did they measure recovery in the centrifugal heart-on-a-chip?",
+    "And what about PLGA?",
+    "Is the centrifugal heart-on-a-chip toxic?",
+    "Going back to the first question about cell electrospinning, does high voltage harm the cells?",
+    "How is 3D bioprinting used for heart tissue?",
+    "What is decellularised extracellular matrix?"
+   ],
+   "scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3333333333333333,
+    0.4,
+    0.0,
+    0.75,
+    0.25,
+    0.0,
+    0.0,
+    0.25,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "chat": "long",
+   "design": "Whole chat, instruction 2",
+   "mean": 0.5416666666666666,
+   "found_none": 2,
+   "questions": [
+    "What is cell electrospinning exactly?",
+    "Which one of natural biopolymers and synthetic biopolymers is cheaper to produce?",
+    "What about gelatin for cartilage tissue engineering?",
+    "Going back to chitosan and gelatin, which is better for wound healing?",
+    "Does the gelatin-rich blend mentioned work for nerve repair?",
+    "What is the stromal vascular fraction (SVF)?",
+    "Which of the two cell sources, adipose tissue or bone marrow, is less painful to collect from?",
+    "Why wait two weeks before releasing alendronate in the sequential release system?",
+    "What does the small molecule LYN-1604 from the first answer do?",
+    "How is the injectable gelatin/metal/tea polyphenol double nanonetwork hydrogel different from a normal dressing?",
+    "How did they measure recovery in the olfactory ensheathing cell study?",
+    "And how quickly does poly(lactic-co-glycolic acid) (PLGA) multifilament yarn degrade in physiological saline at body temperature?",
+    "Is the Col-Au nanocomposite toxic?",
+    "Going back to the first question about cell electrospinning, does high voltage harm the cells?",
+    "How is 3D bioprinting used for heart tissue?",
+    "What is decellularised extracellular matrix?"
+   ],
+   "scores": [
+    1.0,
+    0.25,
+    0.6,
+    1.0,
+    0.3333333333333333,
+    0.4,
+    1.0,
+    0.25,
+    0.0,
+    0.3333333333333333,
+    0.0,
+    0.25,
+    0.25,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ]
+}
